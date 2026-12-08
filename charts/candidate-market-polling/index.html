@@ -1364,6 +1364,106 @@
         font-size: 10px;
       }
     }
+
+    /* ---- Dec 2026 chart + mobile pass ---- */
+    .metric-tabs { display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; }
+    .metric-tabs button { min-height: 32px; padding: 7px 11px; }
+    .history-head { align-items: end; }
+    #historyDek { max-width: 760px; }
+    .chart-wrap { min-height: 0; padding-top: 12px; overflow: visible; }
+    .chart { width: 100%; height: auto; overflow: visible; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+    .chart-grid { stroke: rgba(22, 22, 21, .1); }
+    .chart-tick { stroke: rgba(22, 22, 21, .35); }
+    .chart-axis { font-size: 10.5px; }
+    .chart-line { stroke-width: 2.4; transition: opacity .15s; }
+    .chart-series.out .chart-line { stroke-dasharray: 5 4; }
+    .chart-series.dim, .chart-end.dim { opacity: .14; }
+    .chart-dot { stroke: var(--panel); stroke-width: 1.5; }
+    .chart-leader { fill: none; stroke-width: 1; opacity: .55; }
+    .chart-label { font: 11.5px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: var(--ink); cursor: pointer; }
+    .chart-label-value { fill: var(--muted); }
+    .chart-cursor { stroke: var(--ink); stroke-width: 1; stroke-dasharray: 2 3; opacity: .45; }
+    .chart-hit { fill: transparent; cursor: crosshair; }
+    .chart-end { cursor: pointer; }
+    .chart-readout { margin-top: 8px; padding-top: 10px; border-top: 1px dashed var(--line); }
+    .readout-head { display: flex; gap: 10px; align-items: baseline; margin-bottom: 8px; font: 11px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; text-transform: uppercase; }
+    .readout-head b { font-size: 13px; }
+    .readout-head span { color: var(--muted); }
+    .readout-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 4px 14px; }
+    .readout-list li.dim { opacity: .4; }
+    .readout-list button { width: 100%; min-height: 30px; display: grid; grid-template-columns: 14px minmax(0, 1fr) auto 50px; gap: 8px; align-items: center; padding: 4px 6px; border: 1px solid transparent; background: transparent; text-align: left; text-transform: none; font: 12px/1.1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .readout-list li.focused button { border-color: var(--ink); background: var(--panel); }
+    .readout-list i { width: 14px; height: 3px; display: block; }
+    .readout-list i.out { background-image: linear-gradient(90deg, transparent 50%, var(--panel) 50%) !important; background-size: 6px 3px; }
+    .readout-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .readout-name em, .mover-name em { font-style: normal; color: var(--muted); font-size: 10px; text-transform: uppercase; }
+    .readout-list strong { font-weight: 700; }
+    .readout-delta { color: var(--muted); text-align: right; font-size: 11px; }
+    .readout-delta.up, .mover-val.up { color: var(--green); }
+    .readout-delta.down, .mover-val.down { color: var(--red); }
+    .readout-foot { margin: 6px 0 0; color: var(--muted); font: 10px/1.2 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; text-transform: uppercase; }
+    .movers { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); }
+    .movers h3 { margin: 0 0 10px; font-size: 18px; text-transform: uppercase; }
+    .movers h3 span { margin-left: 8px; color: var(--muted); font: 11px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0; }
+    .mover-list { display: grid; gap: 6px; }
+    .mover { display: grid; grid-template-columns: 130px minmax(0, 1fr) 54px 130px; gap: 10px; align-items: center; font: 12px/1.1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .mover-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 700; }
+    .mover-track { position: relative; height: 14px; background: rgba(22, 22, 21, .05); }
+    .mover-mid { position: absolute; left: 50%; top: -3px; bottom: -3px; width: 1px; background: rgba(22, 22, 21, .45); }
+    .mover-bar { position: absolute; top: 2px; bottom: 2px; }
+    .mover-bar.up { background: var(--green); }
+    .mover-bar.down { background: var(--red); }
+    .mover-val { text-align: right; font-weight: 700; }
+    .mover-range { color: var(--muted); font-size: 11px; white-space: nowrap; }
+    .mentions-head.compact { margin-bottom: 0; }
+    .signal-strip { grid-template-columns: repeat(var(--cols, 4), minmax(0, 1fr)); }
+    .metrics { grid-template-columns: repeat(var(--cols, 4), minmax(0, 1fr)); }
+    .signal-value small { margin-left: 5px; color: var(--muted); font-size: 9px; }
+    .lead-note { margin: 2px 0 0; font-size: 14px; line-height: 1.35; color: var(--ink); overflow-wrap: anywhere; }
+    .row-more { min-width: 0; }
+    .row-more > summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; padding: 6px 0 2px; color: var(--muted); font: 11px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; text-transform: uppercase; }
+    .row-more > summary::-webkit-details-marker { display: none; }
+    .row-more > summary::before { content: "+"; display: inline-grid; place-items: center; width: 16px; height: 16px; border: 1px solid var(--muted); font-size: 12px; }
+    .row-more[open] > summary::before { content: "−"; }
+    .row-more-body { display: grid; gap: 7px; padding-top: 6px; min-width: 0; }
+    .row.is-out { opacity: .62; }
+    .row.is-out .name a { text-decoration-line: line-through; text-decoration-thickness: 2px; }
+    @media (min-width: 561px) {
+      .row-more > summary { display: none; }
+      .row-more-body { padding-top: 0; }
+    }
+    @media (max-width: 980px) {
+      .metric-tabs { justify-content: flex-start; }
+      .history-head { display: grid; gap: 10px; }
+      .mover { grid-template-columns: 110px minmax(0, 1fr) 50px; }
+      .mover-range { display: none; }
+    }
+    @media (max-width: 560px) {
+      .summary { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+      .summary .stat { min-height: 0; padding: 10px 12px; }
+      .summary .stat:last-child:nth-child(odd) { grid-column: 1 / -1; }
+      .summary .value { font-size: 24px; margin-top: 6px; }
+      .history, .mentions { padding: 14px 12px; }
+      .history h2, .mentions h2 { font-size: 21px; }
+      .metric-tabs { display: grid; grid-template-columns: repeat(var(--tabcols, 3), minmax(0, 1fr)); width: 100%; }
+      .metric-tabs button { padding: 7px 4px; font-size: 11px; }
+      .chart-wrap { min-height: 0; }
+      .chart { height: auto; }
+      .chart-axis { font-size: 10px; }
+      .chart-label { font-size: 10.5px; }
+      .readout-list { grid-template-columns: 1fr; gap: 2px; }
+      .readout-list button { min-height: 34px; grid-template-columns: 14px minmax(0, 1fr) auto 48px; }
+      .mover { grid-template-columns: 92px minmax(0, 1fr) 46px; gap: 8px; font-size: 11.5px; }
+      .signal-strip { grid-template-columns: minmax(0, 1fr); }
+      .signal { grid-template-columns: 62px minmax(0, 1fr) 76px; grid-template-rows: auto; min-height: 26px; gap: 8px; }
+      .signal-label { grid-column: 1; grid-row: 1; }
+      .signal .track { grid-column: 2; grid-row: 1; }
+      .signal-value { grid-column: 3; grid-row: 1; text-align: right; font-size: 12px; white-space: normal; overflow: visible; }
+      .signal-value small { display: block; margin: 2px 0 0; font-size: 8.5px; }
+      .lead-note { font-size: 14px; max-width: calc(100vw - 48px); }
+      .row { padding-bottom: 12px; }
+      .name { font-size: 26px; }
+    }
   </style>
 </head>
 <body>
@@ -1393,18 +1493,13 @@
       <div class="history-head">
         <div>
           <h2>Change Over Time</h2>
-          <p class="small">With two captures, this is a slope read: direction, not momentum. Later snapshots turn it into a proper trend line.</p>
+          <p class="small" id="historyDek"></p>
         </div>
-        <select id="chartMetric" aria-label="Chart metric">
-          <option value="market_midpoint">Chart: market</option>
-          <option value="poll_midpoint">Chart: poll</option>
-          <option value="vibes_score">Chart: vibes</option>
-          <option value="trump_endorsement_chance">Chart: Trump endorse</option>
-          <option value="good_mention_share">Chart: good mentions</option>
-          <option value="mention_volume">Chart: mention volume</option>
-        </select>
+        <div class="metric-tabs" id="chartMetric" role="tablist" aria-label="Chart metric"></div>
       </div>
       <div class="chart-wrap" id="historyChart"></div>
+      <div class="chart-readout" id="historyReadout"></div>
+      <div class="movers" id="historyMovers"></div>
     </section>
     <section class="catalysts" id="catalysts"></section>
     <section class="early-calendar" id="earlyCalendar" hidden></section>
@@ -2203,7 +2298,9 @@
         [`Avg vibes (${currentWeightProfile().short_label})`, avgVibes == null ? "n/a" : `${avgVibes.toFixed(1)} / 4`],
         endorsementLeader
           ? ["Trump endorse leader", `${endorsementLeader.entity} ${fmtTrumpEndorsement(endorsementLeader)}`]
-          : ["Mention baselines", withMentions.length ? withMentions.length : "pending"]
+          : withMentions.length
+            ? ["Mention baselines", withMentions.length]
+            : (() => { const lead = [...withMarket].sort((a, b) => b.market_midpoint - a.market_midpoint)[0]; return ["Market leader", lead ? `${lead.entity} ${lead.market_display}` : "n/a"]; })()
       ];
       document.getElementById("summary").innerHTML = stats.map(([label, value]) => `
         <article class="stat"><span class="label">${label}</span><span class="value">${value}</span></article>
@@ -2233,6 +2330,18 @@
       const badMover = bestMention(rows, "bad_mention_share");
       const goodShareLeader = bestMention(rows, "good_mention_share");
       const hasData = rows.some(row => row.mention_volume != null);
+      if (!hasData) {
+        document.getElementById("mentions").innerHTML = `
+          <div class="mentions-head compact">
+            <div>
+              <h2>Who Is Trending</h2>
+              <p class="small">No mention captures yet. Good/bad mention cards appear here once the first weekly sample is added.</p>
+            </div>
+            <span class="stamp">Mention capture pending</span>
+          </div>
+        `;
+        return;
+      }
       document.getElementById("mentions").innerHTML = `
         <div class="mentions-head">
           <div>
@@ -2466,7 +2575,19 @@
       `;
     }
 
+    function splitDisplay(text) {
+      const match = String(text ?? "").match(/^(.*?)\s*\(([^)]+)\)\s*$/);
+      return match ? [match[1], match[2]] : [String(text ?? ""), ""];
+    }
+
+    function signalValue(text) {
+      const [main, source] = splitDisplay(text);
+      return `<span class="signal-value">${main}${source ? `<small>${source}</small>` : ""}</span>`;
+    }
+
     function renderBoard(rows) {
+      const narrow = isNarrow();
+      const showMentions = partyRows().some(r => r.good_mention_share != null);
       document.getElementById("board").innerHTML = `
         <div class="row head">
           ${[
@@ -2479,33 +2600,40 @@
           `).join("")}
         </div>
         ${rows.map(row => {
+          const endorse = hasTrumpEndorsement(row);
+          const cols = 3 + (endorse ? 1 : 0) + (showMentions ? 1 : 0);
           return `
-            <article class="row">
+            <article class="row${isOutRow(row) ? " is-out" : ""}">
               <div class="tier">${row.tier}</div>
               <div class="name"><a href="${candidateUrl(row)}">${row.entity}</a></div>
-              <div class="metrics ${hasTrumpEndorsement(row) ? "five-up" : ""}">
+              <div class="metrics" style="--cols:${cols}">
                 <div class="metric"><b>Market</b><span>${row.market_display}</span></div>
-                <div class="metric"><b>Poll</b><span>${row.poll_display}</span></div>
-                ${hasTrumpEndorsement(row) ? `<div class="metric"><b>Trump endorse</b><span>${fmtTrumpEndorsement(row)}</span></div>` : ""}
+                <div class="metric" title="${escapeAttr(row.poll_display)}"><b>Poll</b><span>${splitDisplay(row.poll_display)[0]}</span></div>
+                ${endorse ? `<div class="metric"><b>Trump endorse</b><span>${fmtTrumpEndorsement(row)}</span></div>` : ""}
                 <div class="metric"><b>Vibes</b><span>${fmtVibe(row.vibes_score)}/4</span></div>
-                <div class="metric"><b>Good mentions</b><span>${fmtShare(row.good_mention_share)}</span></div>
+                ${showMentions ? `<div class="metric"><b>Good mentions</b><span>${fmtShare(row.good_mention_share)}</span></div>` : ""}
               </div>
               <div class="read">
-                <div class="signal-strip ${hasTrumpEndorsement(row) ? "five-up" : ""}">
-                  <div class="signal"><span class="signal-label">Market</span><span class="signal-value">${row.market_display}</span><div class="track"><i class="fill market ${row.market_midpoint == null ? "unknown" : ""}" style="--w:${pct(row.market_midpoint)}"></i></div></div>
-                  <div class="signal"><span class="signal-label">Poll</span><span class="signal-value">${row.poll_display}</span><div class="track"><i class="fill poll ${row.poll_midpoint == null ? "unknown" : ""}" style="--w:${row.poll_midpoint == null ? "0%" : pct(row.poll_midpoint)}"></i></div></div>
-                  ${hasTrumpEndorsement(row) ? `<div class="signal"><span class="signal-label">Trump endorse</span><span class="signal-value">${fmtTrumpEndorsement(row)}</span><div class="track" title="${row.trump_endorsement_note || "Current subjective chance of a meaningful Trump endorsement."}"><i class="fill endorse" style="--w:${fullPct(row.trump_endorsement_chance)}"></i></div></div>` : ""}
-                  <div class="signal vibes-signal"><span class="signal-label">Vibes</span><span class="signal-value">${fmtVibe(row.vibes_score)}/4</span><div class="track" title="Vibes Check ${fmtVibe(row.vibes_score)} / 4 using ${currentWeightProfile().label}"><i class="fill vibes" style="--w:${vibePct(row.vibes_score)}"></i></div></div>
-                  <div class="signal"><span class="signal-label">Good mentions</span><span class="signal-value">${fmtShare(row.good_mention_share)}</span><div class="track" title="${row.mention_note}"><i class="fill mentions-fill ${row.good_mention_share == null ? "unknown" : ""}" style="--w:${sharePct(row.good_mention_share)}"></i></div></div>
+                <div class="signal-strip" style="--cols:${cols}">
+                  <div class="signal"><span class="signal-label">Market</span>${signalValue(row.market_display)}<div class="track"><i class="fill market ${row.market_midpoint == null ? "unknown" : ""}" style="--w:${pct(row.market_midpoint)}"></i></div></div>
+                  <div class="signal"><span class="signal-label">Poll</span>${signalValue(row.poll_display)}<div class="track"><i class="fill poll ${row.poll_midpoint == null ? "unknown" : ""}" style="--w:${row.poll_midpoint == null ? "0%" : pct(row.poll_midpoint)}"></i></div></div>
+                  ${endorse ? `<div class="signal"><span class="signal-label">Trump endorse</span>${signalValue(fmtTrumpEndorsement(row))}<div class="track" title="${row.trump_endorsement_note || "Current subjective chance of a meaningful Trump endorsement."}"><i class="fill endorse" style="--w:${fullPct(row.trump_endorsement_chance)}"></i></div></div>` : ""}
+                  <div class="signal vibes-signal"><span class="signal-label">Vibes</span>${signalValue(`${fmtVibe(row.vibes_score)}/4`)}<div class="track" title="Vibes Check ${fmtVibe(row.vibes_score)} / 4 using ${currentWeightProfile().label}"><i class="fill vibes" style="--w:${vibePct(row.vibes_score)}"></i></div></div>
+                  ${showMentions ? `<div class="signal"><span class="signal-label">Good mentions</span>${signalValue(fmtShare(row.good_mention_share))}<div class="track" title="${row.mention_note}"><i class="fill mentions-fill ${row.good_mention_share == null ? "unknown" : ""}" style="--w:${sharePct(row.good_mention_share)}"></i></div></div>` : ""}
                 </div>
-                <p class="vibes-note">${row.vibes_rationale}</p>
-                ${renderSubscores(row)}
-                <p class="catalyst-note"><b>Next catalyst:</b> ${row.catalyst_note}</p>
-                ${hasTrumpEndorsement(row) ? `<p class="catalyst-note"><b>Trump endorsement:</b> ${row.trump_endorsement_note || "Track explicit praise, adviser leaks, joint appearances, donor movement, and whether Trump boxes the candidate in or grants permission."}</p>` : ""}
-                ${renderCandidateImpact(row)}
-                <p class="catalyst-note"><b>${row.mention_test_seed ? "Priority mention test" : "Mention test"}:</b> ${row.mention_note}</p>
-                <p class="note">Confidence: ${row.confidence || "unknown"}. Evidence: ${row.evidence_notes || "not yet recorded"}. Liability: ${row.liability_notes || "not yet recorded"}.</p>
-                <p class="note">${row.note}</p>
+                <p class="lead-note">${row.note}</p>
+                <details class="row-more"${narrow ? "" : " open"}>
+                  <summary>Vibes, catalysts &amp; evidence</summary>
+                  <div class="row-more-body">
+                    <p class="vibes-note">${row.vibes_rationale}</p>
+                    ${renderSubscores(row)}
+                    <p class="catalyst-note"><b>Next catalyst:</b> ${row.catalyst_note}</p>
+                    ${endorse ? `<p class="catalyst-note"><b>Trump endorsement:</b> ${row.trump_endorsement_note || "Track explicit praise, adviser leaks, joint appearances, donor movement, and whether Trump boxes the candidate in or grants permission."}</p>` : ""}
+                    ${renderCandidateImpact(row)}
+                    ${showMentions ? `<p class="catalyst-note"><b>${row.mention_test_seed ? "Priority mention test" : "Mention test"}:</b> ${row.mention_note}</p>` : ""}
+                    <p class="note">Confidence: ${row.confidence || "unknown"}. Evidence: ${row.evidence_notes || "not yet recorded"}. Liability: ${row.liability_notes || "not yet recorded"}.</p>
+                  </div>
+                </details>
               </div>
             </article>
           `;
@@ -2517,98 +2645,261 @@
       return row[metric];
     }
 
+    const CHART_METRICS = [
+      ["market_midpoint", "Market"],
+      ["poll_midpoint", "Poll"],
+      ["vibes_score", "Vibes"],
+      ["trump_endorsement_chance", "Trump endorse"],
+      ["good_mention_share", "Good mentions"],
+      ["mention_volume", "Mentions"]
+    ];
+    const CHART_PALETTE = ["#bd3b33", "#2f6d8f", "#527d50", "#b6792c", "#633c2c", "#8b4b55", "#315d5d", "#a0612f", "#6f6a60", "#1f1f1d"];
+    let chartFocus = null;
+    let chartCursorKey = null;
+    const isNarrow = () => window.matchMedia("(max-width: 560px)").matches;
+    const isOutRow = row => /^out\b/i.test(row.tier || "");
+    const shortDate = iso => new Date(iso).toLocaleDateString("en-US", { month: "short", day: "numeric" });
+    const chartFmt = v => v == null ? "–" : chartMetric === "mention_volume" ? v.toFixed(0) : chartMetric === "vibes_score" ? v.toFixed(1) : `${v.toFixed(1)}%`;
+    const chartDelta = d => {
+      if (d == null || Number.isNaN(d)) return "";
+      const r = Math.round(d * 10) / 10;
+      return r === 0 ? "±0" : `${r > 0 ? "+" : "−"}${Math.abs(r).toFixed(1)}`;
+    };
+    const escapeAttr = v => String(v).replace(/[&<>"']/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
+
+    function seriesValueAt(snap, row) {
+      const match = snap.rows.find(c => c.entity === row.entity && partyFor(c) === partyFor(row));
+      return match ? metricValue(match, chartMetric) : null;
+    }
+
+    function renderMetricTabs() {
+      const pool = partyRows();
+      const metrics = CHART_METRICS.filter(([key]) => pool.some(r => r[key] != null));
+      if (!metrics.some(([key]) => key === chartMetric)) chartMetric = metrics[0]?.[0] || "market_midpoint";
+      const host = document.getElementById("chartMetric");
+      host.style.setProperty("--tabcols", metrics.length === 4 ? 2 : Math.min(3, metrics.length));
+      host.innerHTML = metrics.map(([key, label]) => `<button type="button" role="tab" aria-selected="${key === chartMetric}" class="${key === chartMetric ? "active" : ""}" data-metric="${key}">${label}</button>`).join("");
+      host.querySelectorAll("button").forEach(button => {
+        button.onclick = () => {
+          chartMetric = button.dataset.metric;
+          chartFocus = null;
+          chartCursorKey = null;
+          renderHistory(filteredRows());
+        };
+      });
+    }
+
+    function niceScale(maxValue) {
+      if (chartMetric === "vibes_score") return { max: 4, step: 1 };
+      const safe = Math.max(maxValue, chartMetric === "mention_volume" ? 5 : 4);
+      const raw = safe / 4;
+      const mag = 10 ** Math.floor(Math.log10(raw));
+      const step = [1, 2, 2.5, 5, 10].map(m => m * mag).find(st => st >= raw);
+      const max = Math.ceil(safe / step) * step;
+      return { max: chartMetric === "trump_endorsement_chance" || chartMetric === "good_mention_share" ? Math.min(100, max) : max, step };
+    }
+
     function renderHistory(rows) {
-      const visible = rows
-        .filter(row => metricValue(row, chartMetric) != null)
-        .slice(0, 8);
-      if (!visible.length) {
-        document.getElementById("historyChart").innerHTML = `<p class="small">No values available for this metric yet.</p>`;
-        return;
-      }
-      if (history.length < 2) {
-        const max = chartMetric === "vibes_score"
-          ? 4
-          : chartMetric === "trump_endorsement_chance" || chartMetric === "good_mention_share"
-            ? 100
-            : chartMetric === "mention_volume"
-            ? Math.max(10, ...visible.map(row => metricValue(row, chartMetric)))
-            : Math.max(10, ...visible.map(row => metricValue(row, chartMetric)));
-        document.getElementById("historyChart").innerHTML = `
-          <div class="baseline-list">
-            ${visible.map((row, index) => {
-              const value = metricValue(row, chartMetric);
-              const width = `${Math.min(100, value / max * 100)}%`;
-              const color = chartColors[index % chartColors.length];
-              return `
-                <div class="baseline-row">
-                  <span>${row.entity}</span>
-                  <div class="track"><i class="fill" style="--w:${width}; background:${color}"></i></div>
-                  <strong>${fmtValue(value)}</strong>
-                </div>
-              `;
-            }).join("")}
-          </div>
-          <p class="small">First capture only. This panel becomes a line graph automatically after the next timestamped snapshot is added to snapshots.json.</p>
-        `;
+      renderMetricTabs();
+      const host = document.getElementById("historyChart");
+      const readout = document.getElementById("historyReadout");
+      const moversHost = document.getElementById("historyMovers");
+      const dek = document.getElementById("historyDek");
+      const snaps = history;
+      const n = snaps.length;
+      const methodNote = chartMetric === "market_midpoint"
+        ? " Early captures were recorded ranges (midpoint shown); later ones are Polymarket spot prices."
+        : chartMetric === "poll_midpoint"
+          ? " Poll sources vary by capture (single surveys early, RCP averages later); missing values are skipped."
+          : "";
+      dek.textContent = n > 1
+        ? `${n} captures, ${shortDate(snaps[0].captured_at)} → ${shortDate(snaps[n - 1].captured_at)}. Tap the chart or a name to read values.${methodNote}`
+        : "First capture only; this becomes a trend line once the next snapshot lands.";
+
+      const all = rows.map(row => ({
+        row,
+        out: isOutRow(row),
+        points: snaps.map((snap, i) => ({ i, t: +new Date(snap.captured_at), value: seriesValueAt(snap, row) })).filter(p => p.value != null)
+      })).filter(series => series.points.length);
+
+      if (!all.length) {
+        host.innerHTML = `<p class="small chart-empty">No values for this metric in the current filter yet.</p>`;
+        readout.innerHTML = "";
+        moversHost.innerHTML = "";
         return;
       }
 
-      const pointsByEntity = visible.map((row, index) => {
-        const points = history.map((snap, snapIndex) => {
-          const match = snap.rows.find(candidate => candidate.entity === row.entity && partyFor(candidate) === partyFor(row));
-          return {
-            snapIndex,
-            captured_at: snap.captured_at,
-            value: match ? metricValue(match, chartMetric) : null
-          };
-        }).filter(point => point.value != null);
-        return { row, points, color: chartColors[index % chartColors.length] };
-      }).filter(series => series.points.length);
-
-      if (!pointsByEntity.length) {
-        document.getElementById("historyChart").innerHTML = `<p class="small">No values available for this metric.</p>`;
-        return;
+      const narrow = isNarrow();
+      const width = Math.max(280, Math.floor(host.clientWidth || 640));
+      const peak = series => Math.max(...series.points.map(p => p.value));
+      let series = [...all].sort((a, b) => peak(b) - peak(a)).slice(0, narrow ? 6 : 9);
+      if (chartFocus && !series.some(item => item.row.entity === chartFocus)) {
+        const focused = all.find(item => item.row.entity === chartFocus);
+        if (focused) series.push(focused);
       }
+      series.forEach((item, index) => { item.color = CHART_PALETTE[index % CHART_PALETTE.length]; });
 
-      const allValues = pointsByEntity.flatMap(series => series.points.map(point => point.value));
-      const rawMin = Math.min(...allValues);
-      const rawMax = Math.max(...allValues);
-      const max = chartMetric === "vibes_score" ? 4 : chartMetric === "trump_endorsement_chance" || chartMetric === "good_mention_share" ? 100 : Math.max(rawMax, 10);
-      const min = 0;
-      const width = 960;
-      const height = 240;
-      const pad = { top: 18, right: 20, bottom: 34, left: 44 };
+      const tFirst = +new Date(snaps[0].captured_at);
+      const tLast = +new Date(snaps[n - 1].captured_at);
+      const labelW = narrow ? 112 : 168;
+      const pad = { top: 14, right: labelW, bottom: 30, left: narrow ? 34 : 44 };
+      const height = narrow ? 270 : 320;
       const plotW = width - pad.left - pad.right;
       const plotH = height - pad.top - pad.bottom;
-      const x = i => history.length === 1 ? pad.left + plotW / 2 : pad.left + (i / (history.length - 1)) * plotW;
-      const y = value => pad.top + (max - value) / (max - min || 1) * plotH;
-      const grid = [0, .25, .5, .75, 1].map(t => {
-        const gy = pad.top + t * plotH;
-        const val = max - t * (max - min);
-        return `<line class="chart-grid" x1="${pad.left}" x2="${width - pad.right}" y1="${gy}" y2="${gy}"></line><text class="chart-axis" x="8" y="${gy + 3}">${fmtValue(val)}</text>`;
+      const { max, step } = niceScale(Math.max(...series.flatMap(item => item.points.map(p => p.value))));
+      const x = t => n === 1 || tLast === tFirst ? pad.left + plotW / 2 : pad.left + (t - tFirst) / (tLast - tFirst) * plotW;
+      const y = v => pad.top + (1 - v / max) * plotH;
+      let chartCursor = chartCursorKey == null ? n - 1 : snaps.findIndex(snap => snap.captured_at === chartCursorKey);
+      if (chartCursor < 0) chartCursor = n - 1;
+
+      const grid = [];
+      for (let v = 0; v <= max + 1e-9; v += step) {
+        const gy = y(v);
+        const label = chartMetric === "vibes_score" ? v.toFixed(0) : chartMetric === "mention_volume" ? v.toFixed(0) : `${+v.toFixed(1)}%`;
+        grid.push(`<line class="chart-grid" x1="${pad.left}" x2="${pad.left + plotW}" y1="${gy}" y2="${gy}"></line><text class="chart-axis" x="${pad.left - 6}" y="${gy + 3.5}" text-anchor="end">${label}</text>`);
+      }
+
+      const tickXs = snaps.map(snap => x(+new Date(snap.captured_at)));
+      const tickW = 6.3 * 6;
+      const extent = i => n > 1 && i === 0 ? [tickXs[i], tickXs[i] + tickW] : n > 1 && i === n - 1 ? [tickXs[i] - tickW, tickXs[i]] : [tickXs[i] - tickW / 2, tickXs[i] + tickW / 2];
+      const shown = [];
+      snaps.forEach((snap, i) => {
+        if (i === 0 || i === n - 1) { shown[i] = true; return; }
+        const [a, b] = extent(i);
+        const prev = shown.reduce((acc, on, j) => on ? j : acc, 0);
+        shown[i] = a > extent(prev)[1] + 8 && b < extent(n - 1)[0] - 8;
+      });
+      const ticks = snaps.map((snap, i) => {
+        const tx = tickXs[i];
+        const crowded = !shown[i];
+        const anchor = n > 1 && i === 0 ? "start" : n > 1 && i === n - 1 ? "end" : "middle";
+        return `<line class="chart-tick" x1="${tx}" x2="${tx}" y1="${pad.top + plotH}" y2="${pad.top + plotH + 4}"></line>${crowded ? "" : `<text class="chart-axis" x="${tx}" y="${height - 9}" text-anchor="${anchor}">${shortDate(snap.captured_at)}</text>`}`;
       }).join("");
-      const lines = pointsByEntity.map(series => {
-        const d = series.points.map((point, i) => `${i ? "L" : "M"}${x(point.snapIndex)},${y(point.value)}`).join(" ");
-        const dots = series.points.map(point => `<circle class="chart-dot" cx="${x(point.snapIndex)}" cy="${y(point.value)}" r="4" fill="${series.color}"><title>${series.row.entity}: ${fmtValue(point.value)}</title></circle>`).join("");
-        const last = series.points[series.points.length - 1];
-        const first = series.points[0];
-        const delta = series.points.length === 2 ? last.value - first.value : null;
-        const deltaLabel = delta == null ? "" : ` ${delta >= 0 ? "+" : ""}${delta.toFixed(delta % 1 ? 1 : 0)}${chartMetric === "vibes_score" ? "" : "pp"}`;
-        return `<path class="chart-line" d="${d}" stroke="${series.color}"></path>${dots}<text class="chart-label" x="${Math.min(width - 165, x(last.snapIndex) + 8)}" y="${y(last.value) - 6}">${series.row.entity}${deltaLabel}</text>`;
+
+      // end labels with collision avoidance
+      const gap = narrow ? 13 : 14;
+      const labels = series.map(item => {
+        const last = item.points[item.points.length - 1];
+        return { item, last, px: x(last.t), py: y(last.value), ly: y(last.value) };
+      }).sort((a, b) => a.py - b.py);
+      const topLimit = pad.top + 4;
+      const bottomLimit = pad.top + plotH + 2;
+      labels.forEach((label, i) => { label.ly = Math.max(label.ly, i ? labels[i - 1].ly + gap : topLimit); });
+      const overflow = labels.length ? labels[labels.length - 1].ly - bottomLimit : 0;
+      if (overflow > 0) {
+        labels[labels.length - 1].ly -= overflow;
+        for (let i = labels.length - 2; i >= 0; i -= 1) labels[i].ly = Math.min(labels[i].ly, labels[i + 1].ly - gap);
+      }
+      const maxChars = Math.floor((labelW - 16) / (narrow ? 6.4 : 6.9));
+
+      const focusOf = item => !chartFocus || item.row.entity === chartFocus;
+      const lines = series.map(item => {
+        const d = item.points.map((p, i) => `${i ? "L" : "M"}${x(p.t).toFixed(1)},${y(p.value).toFixed(1)}`).join(" ");
+        const dots = item.points.map(p => `<circle class="chart-dot" cx="${x(p.t)}" cy="${y(p.value)}" r="${p.i === chartCursor ? (narrow ? 4.5 : 5) : (narrow ? 3 : 3.5)}" fill="${item.color}"></circle>`).join("");
+        return `<g class="chart-series${focusOf(item) ? "" : " dim"}${item.out ? " out" : ""}" data-entity="${escapeAttr(item.row.entity)}"><path class="chart-line" d="${d}" stroke="${item.color}"></path>${dots}</g>`;
       }).join("");
-      const dates = history.map((snap, i) => `<text class="chart-axis" x="${x(i) - 32}" y="${height - 10}">${new Date(snap.captured_at).toLocaleDateString("en-US", { month: "short", day: "numeric" })}</text>`).join("");
-      const legend = pointsByEntity.map(series => `<span class="legend-chip"><i style="background:${series.color}"></i>${series.row.entity}</span>`).join("");
-      const twoPointNote = history.length === 2
-        ? `<p class="small">Two captures show movement, not momentum.${chartMetric === "market_midpoint" ? " May values are recorded ranges while July values are spot prices, so the percentage-point labels are directional." : chartMetric === "poll_midpoint" ? " Poll points come from different single-survey snapshots; stale or missing values are omitted." : ""}</p>`
-        : "";
-      document.getElementById("historyChart").innerHTML = `
-        <svg class="chart" viewBox="0 0 ${width} ${height}" role="img" aria-label="Historical ${chartMetric.replace("_", " ")} line chart">
-          ${grid}
+      const endLabels = labels.map(label => {
+        const valueText = narrow ? chartFmt(label.last.value).replace("%", "") : chartFmt(label.last.value);
+        let name = label.item.row.entity + (label.item.out ? "*" : "");
+        const room = maxChars - valueText.length - 1;
+        if (name.length > room) name = `${name.slice(0, Math.max(3, room - 1))}…`;
+        const lx = label.px + 12;
+        return `<g class="chart-end${focusOf(label.item) ? "" : " dim"}" data-entity="${escapeAttr(label.item.row.entity)}">
+          <path class="chart-leader" d="M${label.px + 4},${label.py} L${label.px + 9},${label.ly - 3.5} L${label.px + 11},${label.ly - 3.5}" stroke="${label.item.color}"></path>
+          <text class="chart-label" x="${lx}" y="${label.ly}"><tspan fill="${label.item.color}" font-weight="700">${name}</tspan> <tspan class="chart-label-value">${valueText}</tspan></text>
+        </g>`;
+      }).join("");
+      const cx = tickXs[chartCursor];
+      const cursor = n > 1 ? `<line class="chart-cursor" x1="${cx}" x2="${cx}" y1="${pad.top}" y2="${pad.top + plotH}"></line>` : "";
+
+      host.innerHTML = `
+        <svg class="chart" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="${escapeAttr(`${chartMetric.replace(/_/g, " ")} by capture`)}">
+          ${grid.join("")}
+          ${cursor}
           ${lines}
-          ${dates}
+          ${ticks}
+          ${endLabels}
+          <rect class="chart-hit" x="${pad.left - 10}" y="0" width="${plotW + 20}" height="${height}"></rect>
         </svg>
-        <div class="chart-legend">${legend}</div>
-        ${twoPointNote}
+      `;
+
+      const svg = host.querySelector("svg");
+      const pick = event => {
+        const rect = svg.getBoundingClientRect();
+        const px = (event.clientX - rect.left) * (width / rect.width);
+        let best = 0;
+        tickXs.forEach((tx, i) => { if (Math.abs(tx - px) < Math.abs(tickXs[best] - px)) best = i; });
+        if (best !== chartCursor) { chartCursorKey = best === n - 1 ? null : snaps[best].captured_at; renderHistory(filteredRows()); }
+      };
+      svg.addEventListener("pointerdown", pick);
+      svg.addEventListener("pointermove", event => { if (event.pointerType === "mouse") pick(event); });
+      host.querySelectorAll(".chart-end").forEach(el => {
+        el.addEventListener("click", event => {
+          event.stopPropagation();
+          chartFocus = chartFocus === el.dataset.entity ? null : el.dataset.entity;
+          renderHistory(filteredRows());
+        });
+      });
+
+      // readout: values at the cursor capture vs the capture before it
+      const snapAt = snaps[chartCursor];
+      const prevSnap = chartCursor > 0 ? snaps[chartCursor - 1] : null;
+      const readRows = series.map(item => {
+        const value = seriesValueAt(snapAt, item.row);
+        const prev = prevSnap ? seriesValueAt(prevSnap, item.row) : null;
+        return { item, value, delta: value != null && prev != null ? value - prev : null };
+      }).sort((a, b) => (b.value ?? -1) - (a.value ?? -1));
+      readout.innerHTML = `
+        <div class="readout-head"><b>${shortDate(snapAt.captured_at)}</b>${prevSnap ? `<span>change vs ${shortDate(prevSnap.captured_at)}</span>` : ""}</div>
+        <ol class="readout-list">
+          ${readRows.map(r => `
+            <li class="${focusOf(r.item) ? "" : "dim"}${chartFocus === r.item.row.entity ? " focused" : ""}">
+              <button type="button" data-entity="${escapeAttr(r.item.row.entity)}" aria-pressed="${chartFocus === r.item.row.entity}">
+                <i style="background:${r.item.color}"${r.item.out ? ' class="out"' : ""}></i>
+                <span class="readout-name">${r.item.row.entity}${r.item.out ? " <em>out</em>" : ""}</span>
+                <strong>${chartFmt(r.value)}</strong>
+                <span class="readout-delta ${r.delta > 0.05 ? "up" : r.delta < -0.05 ? "down" : ""}">${chartDelta(r.delta)}</span>
+              </button>
+            </li>`).join("")}
+        </ol>
+        ${series.some(item => item.out) ? `<p class="readout-foot">* dashed = no longer running</p>` : ""}
+      `;
+      readout.querySelectorAll("button[data-entity]").forEach(button => {
+        button.onclick = () => {
+          chartFocus = chartFocus === button.dataset.entity ? null : button.dataset.entity;
+          renderHistory(filteredRows());
+        };
+      });
+
+      // movers: biggest changes between the last two captures, across the full filtered field
+      if (n < 2) { moversHost.innerHTML = ""; return; }
+      const latest = snaps[n - 1];
+      const before = snaps[n - 2];
+      const moves = rows.map(row => {
+        const a = seriesValueAt(before, row);
+        const b = seriesValueAt(latest, row);
+        return a == null || b == null ? null : { row, delta: b - a, from: a, to: b };
+      }).filter(Boolean).filter(m => Math.abs(m.delta) >= 0.05).sort((a, b) => Math.abs(b.delta) - Math.abs(a.delta)).slice(0, narrow ? 6 : 8);
+      if (!moves.length) {
+        moversHost.innerHTML = `<p class="small movers-empty">No ${CHART_METRICS.find(([k]) => k === chartMetric)?.[1].toLowerCase() || "metric"} values in both of the last two captures yet.</p>`;
+        return;
+      }
+      const maxAbs = Math.max(...moves.map(m => Math.abs(m.delta)));
+      moversHost.innerHTML = `
+        <h3>Biggest moves <span>${shortDate(before.captured_at)} → ${shortDate(latest.captured_at)}</span></h3>
+        <div class="mover-list">
+          ${moves.map(m => {
+            const w = Math.abs(m.delta) / maxAbs * 50;
+            const dir = m.delta > 0 ? "up" : "down";
+            return `
+              <div class="mover">
+                <span class="mover-name">${m.row.entity}${isOutRow(m.row) ? " <em>out</em>" : ""}</span>
+                <div class="mover-track"><i class="mover-mid"></i><i class="mover-bar ${dir}" style="left:${dir === "up" ? 50 : 50 - w}%;width:${Math.max(w, 0.8)}%"></i></div>
+                <span class="mover-val ${dir}">${chartDelta(m.delta)}</span>
+                <span class="mover-range">${chartFmt(m.from)} → ${chartFmt(m.to)}</span>
+              </div>`;
+          }).join("")}
+        </div>
       `;
     }
 
@@ -2674,9 +2965,15 @@
       renderBoard(rows);
     }
 
-    document.getElementById("chartMetric").addEventListener("change", e => {
-      chartMetric = e.target.value;
-      render();
+    let lastLayoutWidth = window.innerWidth;
+    let resizeTimer = null;
+    window.addEventListener("resize", () => {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(() => {
+        if (window.innerWidth === lastLayoutWidth) return;
+        lastLayoutWidth = window.innerWidth;
+        render();
+      }, 140);
     });
 
     render();

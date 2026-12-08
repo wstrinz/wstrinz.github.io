@@ -335,3 +335,16 @@ h1 {
     font-size: 18px;
   }
 }
+
+/* Dec 2026: market + poll history */
+.hist-legend { display: flex; gap: 14px; margin: 4px 0 10px; color: var(--muted); font: 11px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; text-transform: uppercase; }
+.hist-legend i { display: inline-block; width: 14px; height: 6px; margin-right: 6px; vertical-align: middle; }
+.hist-row { display: grid; grid-template-columns: 58px minmax(0, 1fr); gap: 10px; align-items: center; padding: 7px 0; border-top: 1px solid rgba(22, 22, 21, .08); }
+.hist-date { font: 12px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; text-transform: uppercase; }
+.hist-bars { display: grid; gap: 5px; min-width: 0; }
+.hist-line { display: grid; grid-template-columns: minmax(0, 1fr) 52px 44px; gap: 8px; align-items: center; font: 12px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.hist-line strong { text-align: right; }
+.hist-line em { font-style: normal; font-size: 11px; color: var(--muted); text-align: right; }
+.hist-line em.up { color: var(--green, #527d50); }
+.hist-line em.down { color: var(--red); }
+.hist-line .unknown { opacity: .26; }

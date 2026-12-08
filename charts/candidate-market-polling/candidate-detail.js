@@ -146,16 +146,31 @@ function historyRows(history, candidateName, profile) {
       const row = (snapshot.rows || []).map(normalizeRow).find(item => item.entity === candidateName);
       return row ? { ...hydrateRow(row, profile), captured_at: snapshot.captured_at } : null;
     })
-    .filter(Boolean);
+    .filter(Boolean)
+    .sort((a, b) => new Date(a.captured_at) - new Date(b.captured_at));
   if (!rows.length) return `<p class="empty">No historical values available yet.</p>`;
-  const max = Math.max(10, ...rows.map(row => row.market_midpoint || 0));
-  return rows.map(row => `
-    <div class="baseline-row">
-      <span>${escapeHtml(new Date(row.captured_at || "").toLocaleDateString("en-US", { month: "short", day: "numeric" }) || "snapshot")}</span>
-      <div class="track"><i class="fill market" style="--w:${row.market_midpoint == null ? "0%" : `${Math.min(100, row.market_midpoint / max * 100)}%`}"></i></div>
-      <strong>${escapeHtml(row.market_display)}</strong>
-    </div>
-  `).join("");
+  const max = Math.max(10, ...rows.flatMap(row => [row.market_midpoint || 0, row.poll_midpoint || 0]));
+  const width = value => value == null ? "0%" : `${Math.max(1.5, Math.min(100, value / max * 100))}%`;
+  const fmt = value => value == null ? "–" : `${value.toFixed(1)}%`;
+  const delta = (value, prev) => {
+    if (value == null || prev == null) return "";
+    const d = Math.round((value - prev) * 10) / 10;
+    return `<em class="${d > 0 ? "up" : d < 0 ? "down" : ""}">${d > 0 ? "+" : d < 0 ? "−" : "±"}${Math.abs(d).toFixed(1)}</em>`;
+  };
+  return `
+    <div class="hist-legend"><span><i class="market"></i>Market</span><span><i class="poll"></i>Poll</span></div>
+    ${rows.map((row, i) => {
+      const prev = rows[i - 1];
+      return `
+        <div class="hist-row">
+          <span class="hist-date">${escapeHtml(new Date(row.captured_at || "").toLocaleDateString("en-US", { month: "short", day: "numeric" }))}</span>
+          <div class="hist-bars">
+            <div class="hist-line"><div class="track"><i class="fill market" style="--w:${width(row.market_midpoint)}"></i></div><strong>${fmt(row.market_midpoint)}</strong>${delta(row.market_midpoint, prev?.market_midpoint)}</div>
+            <div class="hist-line"><div class="track"><i class="fill poll ${row.poll_midpoint == null ? "unknown" : ""}" style="--w:${width(row.poll_midpoint)}"></i></div><strong>${fmt(row.poll_midpoint)}</strong>${delta(row.poll_midpoint, prev?.poll_midpoint)}</div>
+          </div>
+        </div>`;
+    }).join("")}
+  `;
 }
 
 function candidateImpactFor(snapshot, candidateName) {
@@ -260,8 +275,8 @@ function render(snapshot, history) {
         </aside>
 
         <section class="panel">
-          <span class="section-kicker">Historical Hook</span>
-          <h2>Market Baseline</h2>
+          <span class="section-kicker">Across captures</span>
+          <h2>Market &amp; Poll History</h2>
           <div class="timeline">${historyRows(history, row.entity, profile)}</div>
         </section>
 
