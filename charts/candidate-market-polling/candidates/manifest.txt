@@ -6,12 +6,15 @@ candidates/cooper/
 candidates/cruz/
 candidates/cuban/
 candidates/desantis/
+candidates/el-sayed/
 candidates/emanuel/
 candidates/gallego/
 candidates/haley/
 candidates/harris/
 candidates/kelly/
 candidates/kennedy-jr/
+candidates/khanna/
+candidates/massie/
 candidates/moore/
 candidates/murphy/
 candidates/newsom/

@@ -1,8 +1,8 @@
 {
-  "schema": "candidate-market-polling-snapshot-v11",
-  "captured_at": "2026-07-15T07:42:00-05:00",
-  "market_source": "Polymarket Gamma API, 2026-07-15; values are current Yes prices, rounded to one decimal place for display.",
-  "poll_source": "Quantus Insights national survey, fielded Jul. 3, 6-7, 2026 (reported Jul. 8); updated only where that ballot included the candidate.",
+  "schema": "candidate-market-polling-snapshot-v12",
+  "captured_at": "2026-12-08T12:45:00-06:00",
+  "market_source": "Polymarket Gamma API, 2026-12-08 ~12:45 CT (after AOC's Senate announcement); values are current Yes prices, rounded to one decimal for display. Empty duplicate markets are excluded.",
+  "poll_source": "RealClearPolling national primary averages (Democratic as of Nov 26, 2026; Republican as of Nov 20, 2026), as transcribed on Wikipedia. Candidates outside the average keep their prior stated observation.",
   "weight_profile": "hope_cycle",
   "vibes_formula_version": "vibes-v2-weight-profiles",
   "vibes_weight_profiles": {
@@ -22,7 +22,7 @@
     }
   },
   "topic": "2028 Democratic nominee candidate poll and market watch",
-  "source_note": "Seed snapshot transcribed from the image text shared in Discord #the-tide-pool. Corrected after audit: the source columns are Candidate / Markets / Polling / Read. V2 stores vibes ingredients and derives the displayed bar from weighted component scores. Catalyst notes added 2026-05-13 from Tide Pool discussion; they are qualitative watchpoints, not probability updates. V3 adds a manual mention-signal capture shape: good/bad/neutral/unclear counts, previous-week comparison, source mix, and example refs. Twitter/X is intentionally excluded unless a usable source is explicitly provided. V4 presents catalysts as a calendar/timeline surface with manual refresh cadence; scheduled automation is intentionally not wired yet. V5 adds a separate Republican tab with seeded GOP rows from current public polling/market references; GOP fields are intentionally marked lower-confidence where markets and polls disagree. V6 adds a Republican-only Trump endorsement chance field. V7 shifts that field away from polling weight and toward Trump relationship, loyalty, vindictiveness, surrogate behavior, and permission-structure evidence. V8 adds Democratic early-state calendar tracking for the live Midwest/South applicant pool with candidate boost/downgrade reads. V9 adds Stephen A. Smith as a Democratic long-shot media-celebrity row. V10 records the active Vibes weight profile and formula version so future snapshots can distinguish hope-cycle and referendum-cycle views. V11 refreshes every listed market value against the Polymarket API on 2026-07-15; the fresh Quantus ballot updates polling only for Harris, Newsom, Buttigieg, AOC, Shapiro, Vance, Rubio, and DeSantis. Other polling fields retain their prior stated observation rather than being presented as a new poll. Calendar addendum: on July 24 the DNC Rules and Bylaws Committee proposed a six-state Democratic early window; it awaits the full DNC vote August 13-15.",
+  "source_note": "Seed snapshot transcribed from the image text shared in Discord #the-tide-pool. Corrected after audit: the source columns are Candidate / Markets / Polling / Read. V2 stores vibes ingredients and derives the displayed bar from weighted component scores. Catalyst notes added 2026-05-13 from Tide Pool discussion; they are qualitative watchpoints, not probability updates. V3 adds a manual mention-signal capture shape: good/bad/neutral/unclear counts, previous-week comparison, source mix, and example refs. Twitter/X is intentionally excluded unless a usable source is explicitly provided. V4 presents catalysts as a calendar/timeline surface with manual refresh cadence; scheduled automation is intentionally not wired yet. V5 adds a separate Republican tab with seeded GOP rows from current public polling/market references; GOP fields are intentionally marked lower-confidence where markets and polls disagree. V6 adds a Republican-only Trump endorsement chance field. V7 shifts that field away from polling weight and toward Trump relationship, loyalty, vindictiveness, surrogate behavior, and permission-structure evidence. V8 adds Democratic early-state calendar tracking for the live Midwest/South applicant pool with candidate boost/downgrade reads. V9 adds Stephen A. Smith as a Democratic long-shot media-celebrity row. V10 records the active Vibes weight profile and formula version so future snapshots can distinguish hope-cycle and referendum-cycle views. V11 refreshes every listed market value against the Polymarket API on 2026-07-15; the fresh Quantus ballot updates polling only for Harris, Newsom, Buttigieg, AOC, Shapiro, Vance, Rubio, and DeSantis. Other polling fields retain their prior stated observation rather than being presented as a new poll. Calendar addendum: on July 24 the DNC Rules and Bylaws Committee proposed a six-state Democratic early window; it awaits the full DNC vote August 13-15. V12 (Dec 8, 2026) is the post-midterm reset: archives the July 15 capture into history, refreshes every market against Polymarket and polling against the RCP averages, moves AOC to 'Out: Not Running' after her Senate announcement, promotes Ossoff to Tier 1, and adds El-Sayed, Khanna and Massie. The planned Aug. 18 baseline and Nov. 4-10 event read were missed; this capture stands in for both. Vibes scores and Trump endorsement estimates for existing rows are unchanged.",
   "history": [
     {
       "captured_at": "2026-05-20T16:05:00-05:00",
@@ -64,19 +64,101 @@
         {"entity":"Tucker Carlson","party":"Republican","market_display":"3-6%","market_low":3,"market_high":6,"poll_display":"2%","poll_low":2,"poll_high":2},
         {"entity":"Youngkin","party":"Republican","market_display":"watch","market_low":null,"market_high":null,"poll_display":"1%","poll_low":1,"poll_high":1}
       ]
+    },
+    {
+      "captured_at": "2026-07-15T07:42:00-05:00",
+      "market_source": "Polymarket Gamma API, 2026-07-15; values are current Yes prices, rounded to one decimal place for display.",
+      "poll_source": "Quantus Insights national survey, fielded Jul. 3, 6-7, 2026 (reported Jul. 8); updated only where that ballot included the candidate.",
+      "rows": [
+        {"entity":"Newsom","market_display":"20.2%","market_low":20.15,"market_high":20.15,"poll_display":"17.7% (Quantus)","poll_low":17.7,"poll_high":17.7},
+        {"entity":"Harris","market_display":"6.8%","market_low":6.8,"market_high":6.8,"poll_display":"35.3% (Quantus)","poll_low":35.3,"poll_high":35.3},
+        {"entity":"AOC","market_display":"14.6%","market_low":14.55,"market_high":14.55,"poll_display":"11.1% (Quantus)","poll_low":11.1,"poll_high":11.1},
+        {"entity":"Shapiro","market_display":"5.3%","market_low":5.25,"market_high":5.25,"poll_display":"7.1% (Quantus)","poll_low":7.1,"poll_high":7.1},
+        {"entity":"Buttigieg","market_display":"5.2%","market_low":5.15,"market_high":5.15,"poll_display":"12.9% (Quantus)","poll_low":12.9,"poll_high":12.9},
+        {"entity":"Pritzker","market_display":"0.9%","market_low":0.85,"market_high":0.85,"poll_display":"3%","poll_low":3,"poll_high":3},
+        {"entity":"Ossoff","market_display":"12.1%","market_low":12.05,"market_high":12.05,"poll_display":"1%","poll_low":1,"poll_high":1},
+        {"entity":"Moore","market_display":"1.4%","market_low":1.35,"market_high":1.35,"poll_display":"unknown","poll_low":null,"poll_high":null},
+        {"entity":"Beshear","market_display":"2.1%","market_low":2.1,"market_high":2.1,"poll_display":"1%","poll_low":1,"poll_high":1},
+        {"entity":"Gallego","market_display":"0.6%","market_low":0.55,"market_high":0.55,"poll_display":"unknown","poll_low":null,"poll_high":null},
+        {"entity":"Stein","market_display":"not listed","market_low":null,"market_high":null,"poll_display":"unknown","poll_low":null,"poll_high":null},
+        {"entity":"Kelly","market_display":"1.0%","market_low":0.95,"market_high":0.95,"poll_display":"6%","poll_low":6,"poll_high":6},
+        {"entity":"Warnock","market_display":"0.6%","market_low":0.55,"market_high":0.55,"poll_display":"unknown","poll_low":null,"poll_high":null},
+        {"entity":"Whitmer","market_display":"0.7%","market_low":0.65,"market_high":0.65,"poll_display":"4%","poll_low":4,"poll_high":4},
+        {"entity":"Slotkin","market_display":"not listed","market_low":null,"market_high":null,"poll_display":"unknown","poll_low":null,"poll_high":null},
+        {"entity":"Murphy","market_display":"0.8%","market_low":0.75,"market_high":0.75,"poll_display":"unknown","poll_low":null,"poll_high":null},
+        {"entity":"Polis","market_display":"0.7%","market_low":0.65,"market_high":0.65,"poll_display":"unknown","poll_low":null,"poll_high":null},
+        {"entity":"Schatz","market_display":"not listed","market_low":null,"market_high":null,"poll_display":"unknown","poll_low":null,"poll_high":null},
+        {"entity":"Booker","market_display":"0.8%","market_low":0.75,"market_high":0.75,"poll_display":"unknown","poll_low":null,"poll_high":null},
+        {"entity":"Walz","market_display":"0.5%","market_low":0.45,"market_high":0.45,"poll_display":"unknown","poll_low":null,"poll_high":null},
+        {"entity":"Cooper","market_display":"0.9%","market_low":0.85,"market_high":0.85,"poll_display":"unknown","poll_low":null,"poll_high":null},
+        {"entity":"Cuban","market_display":"0.9%","market_low":0.85,"market_high":0.85,"poll_display":"unknown","poll_low":null,"poll_high":null},
+        {"entity":"Emanuel","market_display":"1.9%","market_low":1.85,"market_high":1.85,"poll_display":"unknown","poll_low":null,"poll_high":null},
+        {"entity":"Stephen A. Smith","market_display":"0.9%","market_low":0.85,"market_high":0.85,"poll_display":"unknown","poll_low":null,"poll_high":null},
+        {"entity":"Vance","market_display":"41.9%","market_low":41.85,"market_high":41.85,"poll_display":"42.2% (Quantus)","poll_low":42.2,"poll_high":42.2,"party":"Republican"},
+        {"entity":"Rubio","market_display":"27.4%","market_low":27.35,"market_high":27.35,"poll_display":"25.9% (Quantus)","poll_low":25.9,"poll_high":25.9,"party":"Republican"},
+        {"entity":"DeSantis","market_display":"2.5%","market_low":2.45,"market_high":2.45,"poll_display":"8.7% (Quantus)","poll_low":8.7,"poll_high":8.7,"party":"Republican"},
+        {"entity":"Trump Jr.","market_display":"1.4%","market_low":1.35,"market_high":1.35,"poll_display":"14-15%","poll_low":14,"poll_high":15,"party":"Republican"},
+        {"entity":"Kennedy Jr.","market_display":"0.8%","market_low":0.75,"market_high":0.75,"poll_display":"3-4%","poll_low":3,"poll_high":4,"party":"Republican"},
+        {"entity":"Cruz","market_display":"1.0%","market_low":0.95,"market_high":0.95,"poll_display":"2-3%","poll_low":2,"poll_high":3,"party":"Republican"},
+        {"entity":"Haley","market_display":"0.7%","market_low":0.65,"market_high":0.65,"poll_display":"3-6%","poll_low":3,"poll_high":6,"party":"Republican"},
+        {"entity":"Ramaswamy","market_display":"1.2%","market_low":1.15,"market_high":1.15,"poll_display":"2-3%","poll_low":2,"poll_high":3,"party":"Republican"},
+        {"entity":"Tucker Carlson","market_display":"3.1%","market_low":3.05,"market_high":3.05,"poll_display":"2%","poll_low":2,"poll_high":2,"party":"Republican"},
+        {"entity":"Youngkin","market_display":"1.1%","market_low":1.05,"market_high":1.05,"poll_display":"1%","poll_low":1,"poll_high":1,"party":"Republican"}
+      ]
     }
   ],
   "rows": [
     {
       "tier": "Tier 1: Frontrunners",
+      "entity": "Ossoff",
+      "market_display": "23.6%",
+      "market_low": 23.65,
+      "market_high": 23.65,
+      "poll_display": "13.8% (RCP avg)",
+      "poll_low": 13.8,
+      "poll_high": 13.8,
+      "note": "Beat Mike Collins by ~18 in a Trump+2 state; post-midterm market favorite. Still says he isn't running.",
+      "vibes_rationale": "Calm and polished, but the national story and unscripted emotional texture are still thin.",
+      "vibes_dimensions": {
+        "hope_story": 2,
+        "material_specificity": 2,
+        "authentic_longform": 2,
+        "problem_clarity": 3,
+        "fight_selection": 2
+      },
+      "confidence": "medium",
+      "evidence_notes": "Georgia Senate record; calm media presence; incumbent swing-state story.",
+      "liability_notes": "Says he's focused on the Senate; thin national long-form record; market price is running well ahead of polling (≈24% market vs ≈14% RCP).",
+      "catalyst_note": "Whether he breaks his not-running line in 2027; early-state travel (SC is first on the ratified calendar); whether the Georgia coalition story survives national scrutiny.",
+      "mention_signal": {
+        "current": {
+          "good": null,
+          "bad": null,
+          "neutral": null,
+          "unclear": null
+        },
+        "previous": {
+          "good": null,
+          "bad": null,
+          "neutral": null,
+          "unclear": null
+        },
+        "sources": [],
+        "examples": [],
+        "confidence": "pending",
+        "note": "Manual mention capture pending."
+      }
+    },
+    {
+      "tier": "Tier 1: Frontrunners",
       "entity": "Newsom",
-      "market_display": "20.2%",
-      "market_low": 20.15,
-      "market_high": 20.15,
-      "poll_display": "17.7% (Quantus)",
-      "poll_low": 17.7,
-      "poll_high": 17.7,
-      "note": "CA gov, shadow campaign, has network and timing; coastal-progressive brand risk.",
+      "market_display": "11.3%",
+      "market_low": 11.3,
+      "market_high": 11.3,
+      "poll_display": "13.0% (RCP avg)",
+      "poll_low": 13.0,
+      "poll_high": 13.0,
+      "note": "Leaves office in January (Becerra elected to succeed him); market has roughly halved since July as Ossoff took the frontrunner slot.",
       "vibes_rationale": "Technically skilled, but the polish cracks under sustained exposure and the positive story reads PR-shaped.",
       "vibes_dimensions": {
         "hope_story": 2,
@@ -112,13 +194,13 @@
       "tier": "Tier 1: Frontrunners",
       "entity": "Harris",
       "mention_test_seed": true,
-      "market_display": "6.8%",
-      "market_low": 6.8,
-      "market_high": 6.8,
-      "poll_display": "35.3% (Quantus)",
-      "poll_low": 35.3,
-      "poll_high": 35.3,
-      "note": "Leads polling on name ID; markets discount donor comeback risk less than operatives do.",
+      "market_display": "7.3%",
+      "market_low": 7.3,
+      "market_high": 7.3,
+      "poll_display": "20.0% (RCP avg)",
+      "poll_low": 20.0,
+      "poll_high": 20.0,
+      "note": "Still leads the RCP average on name ID (20%), but well down from the high-30s; markets keep discounting her.",
       "vibes_rationale": "High name ID, but the public style still reads scripted, institutional, and backward-linked to 2024.",
       "vibes_dimensions": {
         "hope_story": 1,
@@ -151,56 +233,15 @@
       }
     },
     {
-      "tier": "Tier 1: Frontrunners",
-      "entity": "AOC",
-      "market_display": "14.6%",
-      "market_low": 14.55,
-      "market_high": 14.55,
-      "poll_display": "11.1% (Quantus)",
-      "poll_low": 11.1,
-      "poll_high": 11.1,
-      "note": "Obama-tier grassroots energy; general-election ceiling is the priced risk.",
-      "vibes_rationale": "Authentic, materially specific, and strong at fight-picking; the positive national vision is the weaker leg.",
-      "vibes_dimensions": {
-        "hope_story": 3,
-        "material_specificity": 4,
-        "authentic_longform": 4,
-        "problem_clarity": 4,
-        "fight_selection": 4
-      },
-      "confidence": "high",
-      "evidence_notes": "Long-form interviews; grassroots fundraising; clear issue advocacy and hostile-media reps.",
-      "liability_notes": "General-election ceiling concern; positive national unity story less proven than combat/story specificity.",
-      "catalyst_note": "Progressive primary wins in 2026, grassroots fundraising shocks, and whether electability panic fades after midterm lessons settle.",
-      "mention_signal": {
-        "current": {
-          "good": null,
-          "bad": null,
-          "neutral": null,
-          "unclear": null
-        },
-        "previous": {
-          "good": null,
-          "bad": null,
-          "neutral": null,
-          "unclear": null
-        },
-        "sources": [],
-        "examples": [],
-        "confidence": "pending",
-        "note": "Manual mention capture pending."
-      }
-    },
-    {
       "tier": "Tier 2: Serious Contenders",
       "entity": "Shapiro",
-      "market_display": "5.3%",
-      "market_low": 5.25,
-      "market_high": 5.25,
-      "poll_display": "7.1% (Quantus)",
-      "poll_low": 7.1,
-      "poll_high": 7.1,
-      "note": "PA gov, disciplined Rust Belt messenger; 2026 reelection comes first.",
+      "market_display": "5.8%",
+      "market_low": 5.75,
+      "market_high": 5.75,
+      "poll_display": "4.0% (RCP avg)",
+      "poll_low": 4.0,
+      "poll_high": 4.0,
+      "note": "Won reelection 60-38 (+22) and a first Democratic PA trifecta in 33 years; the Rust Belt electability case got stronger, but the bump hasn't shown up in polls.",
       "vibes_rationale": "Competent patriotic-repair lane with Rust Belt discipline; warmth and long-form ease are less proven nationally.",
       "vibes_dimensions": {
         "hope_story": 3,
@@ -212,7 +253,7 @@
       "confidence": "medium",
       "evidence_notes": "Pennsylvania executive record; disciplined Rust Belt messaging; crisis response profile.",
       "liability_notes": "2026 reelection gate; national long-form warmth less proven; Gaza/education fights may complicate primary.",
-      "catalyst_note": "Pennsylvania reelection margin on Nov 3, 2026; a strong swing-state overperformance is the cleanest repricing event.",
+      "catalyst_note": "Second-term launch posture, 2027 early-state travel, and whether the +22 margin turns into donor consolidation.",
       "mention_signal": {
         "current": {
           "good": null,
@@ -235,13 +276,13 @@
     {
       "tier": "Tier 2: Serious Contenders",
       "entity": "Buttigieg",
-      "market_display": "5.2%",
-      "market_low": 5.15,
-      "market_high": 5.15,
-      "poll_display": "12.9% (Quantus)",
-      "poll_low": 12.9,
-      "poll_high": 12.9,
-      "note": "High measured favorability and communication skill; no governor track record or structural base.",
+      "market_display": "8.2%",
+      "market_low": 8.25,
+      "market_high": 8.25,
+      "poll_display": "13.0% (RCP avg)",
+      "poll_low": 13.0,
+      "poll_high": 13.0,
+      "note": "Steady at ~13% in polling averages and rising slightly in markets; calendar is still his biggest structural problem.",
       "vibes_rationale": "Probably the cleanest communicator for optimistic repair and long-form normie persuasion.",
       "vibes_dimensions": {
         "hope_story": 4,
@@ -276,13 +317,13 @@
     {
       "tier": "Tier 2: Serious Contenders",
       "entity": "Pritzker",
-      "market_display": "0.9%",
-      "market_low": 0.85,
-      "market_high": 0.85,
-      "poll_display": "3%",
-      "poll_low": 3,
-      "poll_high": 3,
-      "note": "IL gov, deep pockets, anti-Trump fighter posture; could buy into top tier on populist economics.",
+      "market_display": "2.8%",
+      "market_low": 2.8,
+      "market_high": 2.8,
+      "poll_display": "3.0% (RCP avg)",
+      "poll_low": 3.0,
+      "poll_high": 3.0,
+      "note": "Won a third term (≈60%); money and anti-Trump posture intact, but Illinois got no early-calendar slot.",
       "vibes_rationale": "Has fight-picking and material Illinois delivery; authenticity has improved, though the billionaire frame still drags.",
       "vibes_dimensions": {
         "hope_story": 3,
@@ -315,56 +356,15 @@
       }
     },
     {
-      "tier": "Tier 2: Serious Contenders",
-      "entity": "Ossoff",
-      "market_display": "12.1%",
-      "market_low": 12.05,
-      "market_high": 12.05,
-      "poll_display": "1%",
-      "poll_low": 1,
-      "poll_high": 1,
-      "note": "Georgia-incumbent story depends on Senate reelection first.",
-      "vibes_rationale": "Calm and polished, but the national story and unscripted emotional texture are still thin.",
-      "vibes_dimensions": {
-        "hope_story": 2,
-        "material_specificity": 2,
-        "authentic_longform": 2,
-        "problem_clarity": 3,
-        "fight_selection": 2
-      },
-      "confidence": "medium",
-      "evidence_notes": "Georgia Senate record; calm media presence; incumbent swing-state story.",
-      "liability_notes": "Must win reelection; national story thin; limited unscripted emotional texture.",
-      "catalyst_note": "Ossoff was unopposed in the May primary; Mike Collins won the June 16 GOP runoff. The Nov. 3 general-election result is now the decisive 2028 gate: win keeps him live, loss probably ends the case.",
-      "mention_signal": {
-        "current": {
-          "good": null,
-          "bad": null,
-          "neutral": null,
-          "unclear": null
-        },
-        "previous": {
-          "good": null,
-          "bad": null,
-          "neutral": null,
-          "unclear": null
-        },
-        "sources": [],
-        "examples": [],
-        "confidence": "pending",
-        "note": "Manual mention capture pending."
-      }
-    },
-    {
       "tier": "Tier 3: Underpriced, Right Profile",
       "entity": "Moore",
-      "market_display": "1.4%",
-      "market_low": 1.35,
-      "market_high": 1.35,
+      "market_display": "2.4%",
+      "market_low": 2.35,
+      "market_high": 2.35,
       "poll_display": "unknown",
       "poll_low": null,
       "poll_high": null,
-      "note": "MD gov, Rhodes scholar, combat vet; likely underpriced if markets omit him.",
+      "note": "Won reelection with ~64%; SC-first calendar still fits, but market hasn't moved.",
       "vibes_rationale": "Service biography, tone, and material story fit the thesis; long-form proof is thinner, but the signals are strong.",
       "vibes_dimensions": {
         "hope_story": 4,
@@ -400,12 +400,12 @@
       "tier": "Tier 3: Underpriced, Right Profile",
       "entity": "Beshear",
       "mention_test_seed": true,
-      "market_display": "2.1%",
-      "market_low": 2.1,
-      "market_high": 2.1,
-      "poll_display": "1%",
-      "poll_low": 1,
-      "poll_high": 1,
+      "market_display": "3.5%",
+      "market_low": 3.45,
+      "market_high": 3.45,
+      "poll_display": "3.0% (RCP avg)",
+      "poll_low": 3.0,
+      "poll_high": 3.0,
       "note": "Two-term KY gov, southern, religious, moderate; fits the post-2024 candidate-shape argument.",
       "vibes_rationale": "Red-state crisis governing gives him competence, decency, specificity, and low-key authentic hope.",
       "vibes_dimensions": {
@@ -441,9 +441,9 @@
     {
       "tier": "Tier 3: Underpriced, Right Profile",
       "entity": "Gallego",
-      "market_display": "0.6%",
-      "market_low": 0.55,
-      "market_high": 0.55,
+      "market_display": "0.5%",
+      "market_low": 0.45,
+      "market_high": 0.45,
       "poll_display": "unknown",
       "poll_low": null,
       "poll_high": null,
@@ -482,9 +482,9 @@
     {
       "tier": "Tier 3: Underpriced, Right Profile",
       "entity": "Stein",
-      "market_display": "not listed",
-      "market_low": null,
-      "market_high": null,
+      "market_display": "0.1%",
+      "market_low": 0.15,
+      "market_high": 0.15,
       "poll_display": "unknown",
       "poll_low": null,
       "poll_high": null,
@@ -524,12 +524,12 @@
       "tier": "Tier 3: Underpriced, Right Profile",
       "entity": "Kelly",
       "mention_test_seed": true,
-      "market_display": "1.0%",
-      "market_low": 0.95,
-      "market_high": 0.95,
-      "poll_display": "6%",
-      "poll_low": 6,
-      "poll_high": 6,
+      "market_display": "2.0%",
+      "market_low": 2.05,
+      "market_high": 2.05,
+      "poll_display": "5.5% (RCP avg)",
+      "poll_low": 5.5,
+      "poll_high": 5.5,
       "note": "AZ senator, ex-astronaut, ex-Navy, Giffords; clean competent-adult template, low ambition signal.",
       "vibes_rationale": "Competent patriotic adult template with broad appeal, but he has not shown much appetite for narrative politics.",
       "vibes_dimensions": {
@@ -565,13 +565,13 @@
     {
       "tier": "Tier 3: Underpriced, Right Profile",
       "entity": "Warnock",
-      "market_display": "0.6%",
-      "market_low": 0.55,
-      "market_high": 0.55,
+      "market_display": "4.3%",
+      "market_low": 4.35,
+      "market_high": 4.35,
       "poll_display": "unknown",
       "poll_low": null,
       "poll_high": null,
-      "note": "GA senator, Black pastor, won Georgia three times in four years.",
+      "note": "Market up to ~4% on the SC-first calendar and the Georgia Democratic sweep, though he barely registers in polls.",
       "vibes_rationale": "Natural moral-patriotic storyteller who can name pain without sounding small or synthetic.",
       "vibes_dimensions": {
         "hope_story": 4,
@@ -647,9 +647,9 @@
     {
       "tier": "Tier 4: Dark Horses & Wild Cards",
       "entity": "Slotkin",
-      "market_display": "not listed",
-      "market_low": null,
-      "market_high": null,
+      "market_display": "0.9%",
+      "market_low": 0.9,
+      "market_high": 0.9,
       "poll_display": "unknown",
       "poll_low": null,
       "poll_high": null,
@@ -688,9 +688,9 @@
     {
       "tier": "Tier 4: Dark Horses & Wild Cards",
       "entity": "Murphy",
-      "market_display": "0.8%",
-      "market_low": 0.75,
-      "market_high": 0.75,
+      "market_display": "0.1%",
+      "market_low": 0.15,
+      "market_high": 0.15,
       "poll_display": "unknown",
       "poll_low": null,
       "poll_high": null,
@@ -729,9 +729,9 @@
     {
       "tier": "Tier 4: Dark Horses & Wild Cards",
       "entity": "Polis",
-      "market_display": "0.7%",
-      "market_low": 0.65,
-      "market_high": 0.65,
+      "market_display": "0.1%",
+      "market_low": 0.15,
+      "market_high": 0.15,
       "poll_display": "unknown",
       "poll_low": null,
       "poll_high": null,
@@ -809,14 +809,96 @@
       }
     },
     {
-      "tier": "Tier 5: Bench & Long Shots",
-      "entity": "Booker",
-      "market_display": "0.8%",
-      "market_low": 0.75,
-      "market_high": 0.75,
+      "tier": "Tier 4: Dark Horses & Wild Cards",
+      "entity": "El-Sayed",
+      "note": "Michigan senator-elect (first Muslim U.S. senator); the left's most-discussed heir now that AOC is out.",
+      "vibes_rationale": "Physician/public-health populist with a very specific Medicare-for-All story and strong long-form reps; the national hope story is untested, and the Gaza fight helps in the primary but cuts both ways.",
+      "vibes_dimensions": {
+        "hope_story": 3,
+        "material_specificity": 4,
+        "authentic_longform": 4,
+        "problem_clarity": 4,
+        "fight_selection": 3
+      },
+      "confidence": "low",
+      "evidence_notes": "Won the open Michigan Senate seat Nov 3, 2026 on an explicitly progressive platform; podcasts and long-form interviews; 2018 MI governor primary run.",
+      "liability_notes": "Would launch weeks into a first Senate term; thin executive record; national name ID near zero in polls (0.8% Emerson open-ended).",
+      "catalyst_note": "Whether progressive infrastructure (Sanders/AOC networks, Run-Ro rivals) consolidates behind him after Dec 8; Michigan is fifth on the DNC calendar, which gives him a home-state contest.",
+      "mention_signal": {
+        "current": {
+          "good": null,
+          "bad": null,
+          "neutral": null,
+          "unclear": null
+        },
+        "previous": {
+          "good": null,
+          "bad": null,
+          "neutral": null,
+          "unclear": null
+        },
+        "sources": [],
+        "examples": [],
+        "confidence": "pending",
+        "note": "Manual mention capture pending."
+      },
+      "market_display": "3.9%",
+      "market_low": 3.85,
+      "market_high": 3.85,
       "poll_display": "unknown",
       "poll_low": null,
-      "poll_high": null,
+      "poll_high": null
+    },
+    {
+      "tier": "Tier 4: Dark Horses & Wild Cards",
+      "entity": "Khanna",
+      "note": "California congressman openly considering a run; a 'Run Ro' draft committee (Bowman/Konst) launched after the midterms.",
+      "vibes_rationale": "Comfortable in long-form and cross-ideological media with an 'economic future' pitch; fight selection is scattershot (Epstein files, war powers, tech) rather than one carrying story.",
+      "vibes_dimensions": {
+        "hope_story": 3,
+        "material_specificity": 3,
+        "authentic_longform": 4,
+        "problem_clarity": 3,
+        "fight_selection": 2
+      },
+      "confidence": "low",
+      "evidence_notes": "Sanders 2020 co-chair; Medicare for All, billionaire tax, anti-war positioning; said he'd decide after the holidays.",
+      "liability_notes": "House member with low national name ID (~0.4-0.7% in polls); Silicon Valley district complicates the populist frame.",
+      "catalyst_note": "Post-holiday run/pass decision; whether AOC's exit pushes progressive donors toward him or El-Sayed.",
+      "mention_signal": {
+        "current": {
+          "good": null,
+          "bad": null,
+          "neutral": null,
+          "unclear": null
+        },
+        "previous": {
+          "good": null,
+          "bad": null,
+          "neutral": null,
+          "unclear": null
+        },
+        "sources": [],
+        "examples": [],
+        "confidence": "pending",
+        "note": "Manual mention capture pending."
+      },
+      "market_display": "2.7%",
+      "market_low": 2.7,
+      "market_high": 2.7,
+      "poll_display": "unknown",
+      "poll_low": null,
+      "poll_high": null
+    },
+    {
+      "tier": "Tier 5: Bench & Long Shots",
+      "entity": "Booker",
+      "market_display": "0.9%",
+      "market_low": 0.95,
+      "market_high": 0.95,
+      "poll_display": "2.0% (RCP avg)",
+      "poll_low": 2.0,
+      "poll_high": 2.0,
       "raw_poll": "OCR showed 'mod'; treated as unknown.",
       "note": "Filibuster-record protest moment got attention; 2020 ceiling may still bind.",
       "vibes_rationale": "Positive-hopeful language is real but overplayed enough to feel rehearsed; fight-picking can turn theatrical.",
@@ -853,9 +935,9 @@
     {
       "tier": "Tier 5: Bench & Long Shots",
       "entity": "Walz",
-      "market_display": "0.5%",
-      "market_low": 0.45,
-      "market_high": 0.45,
+      "market_display": "0.1%",
+      "market_low": 0.05,
+      "market_high": 0.05,
       "poll_display": "unknown",
       "poll_low": null,
       "poll_high": null,
@@ -894,9 +976,9 @@
     {
       "tier": "Tier 5: Bench & Long Shots",
       "entity": "Cooper",
-      "market_display": "0.9%",
-      "market_low": 0.85,
-      "market_high": 0.85,
+      "market_display": "0.3%",
+      "market_low": 0.35,
+      "market_high": 0.35,
       "poll_display": "unknown",
       "poll_low": null,
       "poll_high": null,
@@ -935,9 +1017,9 @@
     {
       "tier": "Tier 5: Bench & Long Shots",
       "entity": "Cuban",
-      "market_display": "0.9%",
-      "market_low": 0.85,
-      "market_high": 0.85,
+      "market_display": "0.3%",
+      "market_low": 0.35,
+      "market_high": 0.35,
       "poll_display": "unknown",
       "poll_low": null,
       "poll_high": null,
@@ -976,9 +1058,9 @@
     {
       "tier": "Tier 5: Bench & Long Shots",
       "entity": "Emanuel",
-      "market_display": "1.9%",
-      "market_low": 1.85,
-      "market_high": 1.85,
+      "market_display": "1.4%",
+      "market_low": 1.35,
+      "market_high": 1.35,
       "poll_display": "unknown",
       "poll_low": null,
       "poll_high": null,
@@ -1017,9 +1099,9 @@
     {
       "tier": "Tier 5: Bench & Long Shots",
       "entity": "Stephen A. Smith",
-      "market_display": "0.9%",
-      "market_low": 0.85,
-      "market_high": 0.85,
+      "market_display": "0.1%",
+      "market_low": 0.15,
+      "market_high": 0.15,
       "poll_display": "unknown",
       "poll_low": null,
       "poll_high": null,
@@ -1056,16 +1138,57 @@
       }
     },
     {
+      "tier": "Out: Not Running",
+      "entity": "AOC",
+      "market_display": "1.6%",
+      "market_low": 1.55,
+      "market_high": 1.55,
+      "poll_display": "13.4% (RCP avg)",
+      "poll_low": 13.4,
+      "poll_high": 13.4,
+      "note": "Announced Dec 8, 2026 that she's running for Schumer's Senate seat in 2028, not for president. Kept on the board as the progressive-lane reference.",
+      "vibes_rationale": "Authentic, materially specific, and strong at fight-picking; the positive national vision is the weaker leg.",
+      "vibes_dimensions": {
+        "hope_story": 3,
+        "material_specificity": 4,
+        "authentic_longform": 4,
+        "problem_clarity": 4,
+        "fight_selection": 4
+      },
+      "confidence": "high",
+      "evidence_notes": "Long-form interviews; grassroots fundraising; clear issue advocacy and hostile-media reps.",
+      "liability_notes": "Out of the presidential race. Market collapsed from ~16% to ~1.6% (−15.5 pts in a week); her RCP number predates the announcement.",
+      "catalyst_note": "Where her ~11-13% primary polling share goes: El-Sayed, Khanna, and Ossoff are the obvious recipients; watch the first post-announcement national polls.",
+      "mention_signal": {
+        "current": {
+          "good": null,
+          "bad": null,
+          "neutral": null,
+          "unclear": null
+        },
+        "previous": {
+          "good": null,
+          "bad": null,
+          "neutral": null,
+          "unclear": null
+        },
+        "sources": [],
+        "examples": [],
+        "confidence": "pending",
+        "note": "Manual mention capture pending."
+      }
+    },
+    {
       "party": "Republican",
       "tier": "Tier 1: Succession Fight",
       "entity": "Vance",
-      "market_display": "41.9%",
-      "market_low": 41.85,
-      "market_high": 41.85,
-      "poll_display": "42.2% (Quantus)",
-      "poll_low": 42.2,
-      "poll_high": 42.2,
-      "note": "Vice president and default Trump-heir lane; strongest machine case, but Rubio chatter has become a live stress test.",
+      "market_display": "35.0%",
+      "market_low": 35.05,
+      "market_high": 35.05,
+      "poll_display": "34.0% (RCP avg)",
+      "poll_low": 34.0,
+      "poll_high": 34.0,
+      "note": "Still the market favorite (35%), but the RCP polling average flipped to Rubio after the GOP's midterm losses.",
       "vibes_rationale": "Authentic factional voice with a clear pugilist story, but broader optimism and coalition expansion remain weak points.",
       "vibes_dimensions": {
         "hope_story": 2,
@@ -1104,13 +1227,13 @@
       "party": "Republican",
       "tier": "Tier 1: Succession Fight",
       "entity": "Rubio",
-      "market_display": "27.4%",
-      "market_low": 27.35,
-      "market_high": 27.35,
-      "poll_display": "25.9% (Quantus)",
-      "poll_low": 25.9,
-      "poll_high": 25.9,
-      "note": "Secretary of State / national-security portfolio has turned him into the live alternative to Vance.",
+      "market_display": "19.8%",
+      "market_low": 19.75,
+      "market_high": 19.75,
+      "poll_display": "35.4% (RCP avg)",
+      "poll_low": 35.4,
+      "poll_high": 35.4,
+      "note": "Leads the RCP average 35.4-34.0 after the midterms; markets price him ~20%, well behind Vance.",
       "vibes_rationale": "High fluency and institutional polish; the question is whether MAGA voters read him as heir, rival, or running mate.",
       "vibes_dimensions": {
         "hope_story": 3,
@@ -1149,13 +1272,13 @@
       "party": "Republican",
       "tier": "Tier 1: Succession Fight",
       "entity": "DeSantis",
-      "market_display": "2.5%",
-      "market_low": 2.45,
-      "market_high": 2.45,
-      "poll_display": "8.7% (Quantus)",
-      "poll_low": 8.7,
-      "poll_high": 8.7,
-      "note": "Term-limited Florida governor with a real 2024 apparatus scar; still the most obvious non-administration reboot.",
+      "market_display": "15.8%",
+      "market_low": 15.85,
+      "market_high": 15.85,
+      "poll_display": "10.2% (RCP avg)",
+      "poll_low": 10.2,
+      "poll_high": 10.2,
+      "note": "Market has jumped from ~2.5% in July to ~16%, his best since the cycle began; low-double-digit polling.",
       "vibes_rationale": "Material governing record is strong, but the 2024 campaign exposed warmth, long-form, and charisma limits.",
       "vibes_dimensions": {
         "hope_story": 2,
@@ -1194,9 +1317,9 @@
       "party": "Republican",
       "tier": "Tier 2: MAGA Bench",
       "entity": "Trump Jr.",
-      "market_display": "1.4%",
-      "market_low": 1.35,
-      "market_high": 1.35,
+      "market_display": "0.9%",
+      "market_low": 0.95,
+      "market_high": 0.95,
       "poll_display": "14-15%",
       "poll_low": 14,
       "poll_high": 15,
@@ -1239,13 +1362,13 @@
       "party": "Republican",
       "tier": "Tier 2: MAGA Bench",
       "entity": "Kennedy Jr.",
-      "market_display": "0.8%",
-      "market_low": 0.75,
-      "market_high": 0.75,
-      "poll_display": "3-4%",
-      "poll_low": 3,
-      "poll_high": 4,
-      "note": "Cabinet-adjacent outsider brand; mostly a chaos or lane-fracture watchpoint rather than a normal nomination path.",
+      "market_display": "0.3%",
+      "market_low": 0.35,
+      "market_high": 0.35,
+      "poll_display": "2.7% (RCP avg)",
+      "poll_low": 2.7,
+      "poll_high": 2.7,
+      "note": "Real nominee market is ~0.4%. A phantom duplicate Polymarket line quoting 49% (no bids, $15 liquidity) is excluded.",
       "vibes_rationale": "High authenticity and heterodox appeal, but message coherence and party fit are unstable.",
       "vibes_dimensions": {
         "hope_story": 2,
@@ -1284,12 +1407,12 @@
       "party": "Republican",
       "tier": "Tier 2: MAGA Bench",
       "entity": "Cruz",
-      "market_display": "1.0%",
-      "market_low": 0.95,
-      "market_high": 0.95,
-      "poll_display": "2-3%",
-      "poll_low": 2,
-      "poll_high": 3,
+      "market_display": "2.9%",
+      "market_low": 2.85,
+      "market_high": 2.85,
+      "poll_display": "2.8% (RCP avg)",
+      "poll_low": 2.8,
+      "poll_high": 2.8,
       "note": "Known Iowa-capable conservative operator; probably more ceiling than floor.",
       "vibes_rationale": "Clear ideological combat and debate skill, but low warmth and old-brand fatigue limit expansion.",
       "vibes_dimensions": {
@@ -1329,12 +1452,12 @@
       "party": "Republican",
       "tier": "Tier 3: Outside Pressure",
       "entity": "Haley",
-      "market_display": "0.7%",
-      "market_low": 0.65,
-      "market_high": 0.65,
-      "poll_display": "3-6%",
-      "poll_low": 3,
-      "poll_high": 6,
+      "market_display": "0.3%",
+      "market_low": 0.35,
+      "market_high": 0.35,
+      "poll_display": "2.3% (RCP avg)",
+      "poll_low": 2.3,
+      "poll_high": 2.3,
       "note": "Anti-chaos / old-GOP option with residual 2024 donor network; difficult path unless the Trump succession breaks badly.",
       "vibes_rationale": "Polished and clear, but her coalition is too anti-MAGA-coded for the current primary without a major failure cascade.",
       "vibes_dimensions": {
@@ -1374,9 +1497,9 @@
       "party": "Republican",
       "tier": "Tier 3: Outside Pressure",
       "entity": "Ramaswamy",
-      "market_display": "1.2%",
-      "market_low": 1.15,
-      "market_high": 1.15,
+      "market_display": "0.1%",
+      "market_low": 0.15,
+      "market_high": 0.15,
       "poll_display": "2-3%",
       "poll_low": 2,
       "poll_high": 3,
@@ -1420,11 +1543,11 @@
       "tier": "Tier 3: Outside Pressure",
       "entity": "Tucker Carlson",
       "market_display": "3.1%",
-      "market_low": 3.05,
-      "market_high": 3.05,
-      "poll_display": "2%",
-      "poll_low": 2,
-      "poll_high": 2,
+      "market_low": 3.15,
+      "market_high": 3.15,
+      "poll_display": "3.0% (RCP avg)",
+      "poll_low": 3.0,
+      "poll_high": 3.0,
       "note": "Market-visible media figure and factional pressure point; has publicly denied interest, so this is mostly tail-risk tracking.",
       "vibes_rationale": "Dominant long-form media presence and anti-establishment clarity, but candidate discipline and actual appetite are unproven.",
       "vibes_dimensions": {
@@ -1462,14 +1585,59 @@
     },
     {
       "party": "Republican",
+      "tier": "Tier 3: Outside Pressure",
+      "entity": "Massie",
+      "note": "Outgoing Kentucky congressman (lost May primary to Trump-backed Ed Gallrein) weighing an anti-establishment 2028 bid.",
+      "vibes_rationale": "Highly authentic and consistent libertarian dissenter who picks fights deliberately; the hope story is narrow and his base is the anti-Trump-right sliver.",
+      "vibes_dimensions": {
+        "hope_story": 2,
+        "material_specificity": 3,
+        "authentic_longform": 4,
+        "problem_clarity": 3,
+        "fight_selection": 4
+      },
+      "confidence": "low",
+      "evidence_notes": "Epstein-files discharge petition; repeated breaks with Trump; 'haven't ruled it out' (WHAS, Dec 2026); 7% in Emerson's Nov open-ended GOP ballot.",
+      "liability_notes": "Lost his own primary 55-45 to a Trump-backed challenger; leaves office in January; Trump is actively hostile.",
+      "catalyst_note": "Whether he files in early 2027 and whether Rand Paul runs too (splitting the Kentucky libertarian lane).",
+      "trump_endorsement_chance": 0,
+      "trump_endorsement_display": "0%",
+      "trump_endorsement_note": "Trump backed the challenger who beat him; there's no plausible endorsement path.",
+      "mention_signal": {
+        "current": {
+          "good": null,
+          "bad": null,
+          "neutral": null,
+          "unclear": null
+        },
+        "previous": {
+          "good": null,
+          "bad": null,
+          "neutral": null,
+          "unclear": null
+        },
+        "sources": [],
+        "examples": [],
+        "confidence": "pending",
+        "note": "Manual mention capture pending."
+      },
+      "market_display": "2.1%",
+      "market_low": 2.15,
+      "market_high": 2.15,
+      "poll_display": "unknown",
+      "poll_low": null,
+      "poll_high": null
+    },
+    {
+      "party": "Republican",
       "tier": "Tier 4: Governors & Wild Cards",
       "entity": "Youngkin",
-      "market_display": "1.1%",
-      "market_low": 1.05,
-      "market_high": 1.05,
-      "poll_display": "1%",
-      "poll_low": 1,
-      "poll_high": 1,
+      "market_display": "1.6%",
+      "market_low": 1.6,
+      "market_high": 1.6,
+      "poll_display": "1.0% (RCP avg)",
+      "poll_low": 1.0,
+      "poll_high": 1.0,
       "note": "Virginia governor sleeper profile; plausible only if the party wants electability and cultural conservatism without full MAGA theater.",
       "vibes_rationale": "Suburban cultural-conservative story is coherent, but national charisma and MAGA permission are untested.",
       "vibes_dimensions": {
@@ -1646,13 +1814,13 @@
       "automation_note": "Manual watch for now; these dates are shaped so scheduled refresh jobs can be added later.",
       "calendar": [
         {
-          "date": "Jul 24-Aug 15, 2026",
+          "date": "Aug 15, 2026",
           "horizon": "Near",
           "className": "near",
           "title": "DNC calendar proposal and ratification",
           "detail": "The RBC proposed South Carolina, Nevada, New Hampshire, New Mexico, Michigan, and Virginia. The full DNC vote is August 13-15; New Hampshire compliance is the live implementation risk.",
-          "status": "Pending ratification",
-          "status_note": "Treat the six-state proposal as the working map; refresh on ratification or a New Hampshire enforcement change.",
+          "status": "Done",
+          "status_note": "Ratified by the full DNC in Austin: SC → NV → NH → NM → MI → VA. New Hampshire's state-law conflict is the remaining enforcement risk.",
           "cadence": "Sample when a candidate gets an obvious breakout or pass signal."
         },
         {
@@ -1671,8 +1839,8 @@
           "className": "mid",
           "title": "Fall campaign stress test",
           "detail": "Live-cycle governors and senators get tested on message discipline, fundraising, TV performance, and whether their lane looks exportable.",
-          "status": "Scheduled",
-          "status_note": "Aug. 18 at 10:00 CT: full market/poll/mention baseline ahead of the fall window. Earlier unscheduled reads require a genuine repricing signal.",
+          "status": "Retrospective",
+          "status_note": "Logged Dec 8: the Aug. 18 baseline never ran; the tracker went quiet from Jul. 30 to Dec. 8. The fall read is folded into the midterm entry.",
           "cadence": "Snapshot on major debates, polling breaks, or high-salience ads."
         },
         {
@@ -1680,10 +1848,20 @@
           "horizon": "Mid",
           "className": "mid",
           "title": "Midterm reset",
-          "detail": "The biggest repricing window. Winners, losers, and overperformers shape what the party thinks the post-2024 lesson should be.",
-          "status": "Queued",
-          "status_note": "Planned event-read window: Nov. 4–10, once results and the immediate interpretation cycle settle.",
+          "detail": "Democrats won the House and Senate. Ossoff beat Collins by ~18 in a Trump+2 state; Shapiro won by 22 with a new PA trifecta; Pritzker and Moore were reelected easily; El-Sayed won the open Michigan Senate seat.",
+          "status": "Done",
+          "status_note": "Read captured Dec 8, about a month late. Market: Ossoff jumped ~9 pts overnight to ~24% and has held there. Polling: Harris still leads on name ID, but the field compressed to a five-way pack (Harris, Ossoff, AOC, Buttigieg, Newsom).",
           "cadence": "Refresh market, poll, and mention baselines within the first week after election night."
+        },
+        {
+          "date": "Dec 8, 2026",
+          "horizon": "Near",
+          "className": "near",
+          "title": "AOC passes; runs for Senate",
+          "detail": "Ocasio-Cortez announced a 2028 run for Schumer's New York Senate seat, ending her presidential bid. She was the top progressive-lane candidate in polling (~11-13%).",
+          "status": "Done",
+          "status_note": "Market repriced the same week (~16% → 1.6%). The next national primary polls show where her share goes.",
+          "cadence": "Refresh polling once two or more post-Dec 8 national primary polls exist."
         },
         {
           "date": "Nov-Dec 2026",
@@ -1691,7 +1869,9 @@
           "className": "mid",
           "title": "Future-of-party tour",
           "detail": "Watch who gives major speeches, does Sunday shows, gets donor meetings, and starts visiting early states.",
-          "cadence": "Capture explicit travel, PAC, book, and donor signals."
+          "cadence": "Capture explicit travel, PAC, book, and donor signals.",
+          "status": "In progress",
+          "status_note": "Khanna says he'll decide after the holidays ('Run Ro' draft committee is live); El-Sayed draws heir-to-AOC buzz; Ossoff says he isn't running."
         },
         {
           "date": "Early 2027",
@@ -1702,19 +1882,19 @@
           "cadence": "Monthly baseline unless a candidate files, passes, or hires senior staff."
         },
         {
-          "date": "2027 calendar",
+          "date": "Jan 2027",
           "horizon": "Far",
           "className": "far",
-          "title": "DNC and cattle-call calendar",
-          "detail": "The DNC early-state map and first cattle calls make regional advantages, favorability, and coalition tests more concrete.",
-          "cadence": "Refresh when the early-state order or major cattle-call schedule becomes concrete."
+          "title": "DNC debate dates and cattle calls",
+          "detail": "The DNC set 12 primary debates (5 in 2027, 7 in 2028, capped at 20 candidates); dates and locations for the first two are due in January. Early-state cattle calls now orbit South Carolina.",
+          "cadence": "Refresh when debate dates and qualification thresholds are published."
         },
         {
-          "date": "Late 2027-early 2028",
+          "date": "Jun 2027-Mar 2028",
           "horizon": "Far",
           "className": "far",
           "title": "Debates and voting",
-          "detail": "Debates and actual voting are the classic reset window: communicators rise and paper candidates get exposed.",
+          "detail": "The first two DNC debates are in June and July 2027 and the last is planned for March 2028. Voting opens in South Carolina; communicators rise and paper candidates get exposed.",
           "cadence": "Move from periodic snapshots to event-by-event updates."
         }
       ],
@@ -1734,12 +1914,13 @@
       "automation_note": "Manual watch for now; relationship sources lead this metric, while polls and markets are confirmation signals.",
       "calendar": [
         {
-          "date": "Now-Aug 2026",
+          "date": "Ongoing",
           "horizon": "Near",
           "className": "near",
           "title": "Trump-heir temperature checks",
           "detail": "Watch public praise, nicknames, humiliation, feud temperature, reconciliation reporting, adviser leaks, and whether Trump keeps Vance and Rubio in managed rivalry.",
-          "cadence": "Refresh when Trump explicitly names, praises, tests, humiliates, forgives, or undercuts a successor."
+          "cadence": "Refresh when Trump explicitly names, praises, tests, humiliates, forgives, or undercuts a successor.",
+          "status": "In progress"
         },
         {
           "date": "May-Nov 2026",
@@ -1747,15 +1928,19 @@
           "className": "near",
           "title": "Midterm ownership tour",
           "detail": "Vance has RNC finance and barnstorming duties; Rubio has administration visibility. Both get judged against the midterm outcome.",
-          "cadence": "Snapshot after major Iowa/NH/SC/NV visits, fundraising reports, or national surrogate moments."
+          "cadence": "Snapshot after major Iowa/NH/SC/NV visits, fundraising reports, or national surrogate moments.",
+          "status": "Done",
+          "status_note": "Vance owned the RNC finance and barnstorming role through a losing cycle; markets haven't punished him yet."
         },
         {
           "date": "Nov 3, 2026",
           "horizon": "Mid",
           "className": "mid",
           "title": "GOP midterm reset",
-          "detail": "If Republicans overperform, the heir to Trump gets stronger. If they underperform, donors and media may reopen the successor question.",
-          "cadence": "Refresh market, poll, and mention baselines in the week after election night."
+          "detail": "Republicans lost the House and Senate. The successor question reopened: the RCP polling average flipped to Rubio (+1.4) while Polymarket still prefers Vance (35% vs. 20%), and DeSantis rebounded to ~16% in markets.",
+          "cadence": "Refresh market, poll, and mention baselines in the week after election night.",
+          "status": "Done",
+          "status_note": "Read captured Dec 8. Trump endorsement estimates were not re-scored in this pass."
         },
         {
           "date": "Late 2026-early 2027",
@@ -1855,24 +2040,53 @@
   },
   "early_state_calendar": {
     "title": "Democratic 2028 Early Calendar",
-    "updated_at": "2026-07-29T21:30:00-05:00",
-    "status": "RBC proposal · full DNC vote Aug 13–15",
-    "status_detail": "The Rules and Bylaws Committee selected this six-state order on July 24. It is the operative campaign map now, but formal ratification is still scheduled for the DNC's August 13–15 summer meeting. New Hampshire's first-in-the-nation state law remains a practical enforcement risk.",
-    "summary": "The old Midwest/South applicant-pool model is over. The proposed order is South Carolina, Nevada, New Hampshire, New Mexico, Michigan, then Virginia — a six-week coalition-and-organization test before Super Tuesday.",
+    "updated_at": "2026-12-08T12:45:00-06:00",
+    "status": "Ratified Aug 15, 2026",
+    "status_detail": "The full DNC approved this six-state order at its Aug. 15 meeting in Austin. New Hampshire's first-in-the-nation state law is still the live enforcement risk.",
+    "summary": "Assumes New Hampshire and Nevada are locked early. The remaining calendar signal is the Midwest slot, currently Illinois / Iowa / Michigan, and the South slot, currently Georgia / North Carolina / South Carolina / Tennessee / Virginia. Use this as a market trigger map when the DNC narrows or sets the schedule.",
     "takeaway": "Fast read: South Carolina first makes Black Democratic institutional support and low-cost organization the opening gate. Nevada and New Mexico make Latino, union, Western, and Native-voter outreach structurally relevant; Michigan and Virginia reward campaigns that are still standing with labor/industrial and suburban/federal coalition strength. Iowa, Illinois, Georgia, North Carolina, and Tennessee lose their bespoke home-field stories.",
     "calendar": [
-      { "state": "South Carolina", "date": "Jan 22", "label": "1st", "status": "First contest" },
-      { "state": "Nevada", "date": "Feb 1", "label": "2nd", "status": "Second contest" },
-      { "state": "New Hampshire", "date": "Feb 8", "label": "3rd", "status": "Third contest" },
-      { "state": "New Mexico", "date": "Feb 15", "label": "4th", "status": "Fourth contest" },
-      { "state": "Michigan", "date": "Feb 22", "label": "5th", "status": "Fifth contest" },
-      { "state": "Virginia", "date": "Feb 29", "label": "6th", "status": "Sixth contest" }
+      {
+        "state": "South Carolina",
+        "date": "Jan 22",
+        "label": "1st",
+        "status": "First contest"
+      },
+      {
+        "state": "Nevada",
+        "date": "Feb 1",
+        "label": "2nd",
+        "status": "Second contest"
+      },
+      {
+        "state": "New Hampshire",
+        "date": "Feb 8",
+        "label": "3rd",
+        "status": "Third contest"
+      },
+      {
+        "state": "New Mexico",
+        "date": "Feb 15",
+        "label": "4th",
+        "status": "Fourth contest"
+      },
+      {
+        "state": "Michigan",
+        "date": "Feb 22",
+        "label": "5th",
+        "status": "Fifth contest"
+      },
+      {
+        "state": "Virginia",
+        "date": "Feb 29",
+        "label": "6th",
+        "status": "Sixth contest"
+      }
     ],
     "fixed_states": [
       "New Hampshire",
       "Nevada"
     ],
-    "summary": "Assumes New Hampshire and Nevada are locked early. The remaining calendar signal is the Midwest slot, currently Illinois / Iowa / Michigan, and the South slot, currently Georgia / North Carolina / South Carolina / Tennessee / Virginia. Use this as a market trigger map when the DNC narrows or sets the schedule.",
     "regions": [
       {
         "name": "Midwest slot",
@@ -1954,7 +2168,7 @@
         "candidate": "AOC",
         "best": "Nevada, New Mexico, and Michigan reward Latino, younger, labor, and urban-progressive organizing.",
         "worst": "South Carolina first is not her most natural institutional test.",
-        "read": "Better than an Iowa-led calendar, but she has to survive the first contest without treating it as somebody else's electorate."
+        "read": "Moot for 2028: she announced a Senate run on Dec 8. Her Nevada/New Mexico/Michigan organizing case now belongs to whoever inherits the progressive lane."
       },
       {
         "candidate": "Shapiro",
@@ -1978,7 +2192,7 @@
         "candidate": "Ossoff",
         "best": "South Carolina keeps the first contest in a region where a Southern general-election story can be made.",
         "worst": "Georgia is absent, so his direct home-state catalyst disappears.",
-        "read": "A Senate reelection win remains the prerequisite; the calendar gives no shortcut to distinction."
+        "read": "Prerequisite cleared: an ~18-pt Senate win. SC-first lets him make the Southern coalition case early, without needing Georgia on the calendar."
       },
       {
         "candidate": "Moore",
@@ -2081,6 +2295,12 @@
         "best": "Nevada and Virginia are the relatively friendlier media-aware stages.",
         "worst": "South Carolina first makes the lack of party structure visible immediately.",
         "read": "A celebrity-long-shot strategy is especially mismatched with a six-state organizational gauntlet."
+      },
+      {
+        "candidate": "El-Sayed",
+        "best": "Michigan fifth is a home-state contest, and Nevada and New Mexico reward progressive/labor organizing.",
+        "worst": "South Carolina first is the least natural opening electorate for a Detroit-area progressive.",
+        "read": "The only post-AOC progressive with a home state on the calendar; he has to survive three contests to reach it."
       }
     ],
     "source_links": [
