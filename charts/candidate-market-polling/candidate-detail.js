@@ -286,6 +286,7 @@ function render(snapshot, history) {
           <p class="read">This page is generated from the dashboard snapshot data, so links stay stable while metrics update with future captures.</p>
           <div class="footer-links">
             <a class="source-link" href="${dashboardHref}">Dashboard view</a>
+            <a class="source-link" href="../../?party=${encodeURIComponent(row.party)}&compare=${encodeURIComponent(row.entity)}&view=candidate#compare">Compare over time</a>
             <a class="source-link" href="../../snapshots.json">Snapshot JSON</a>
             <a class="source-link" href="../${slugify(row.entity)}/?weight_profile=hope_cycle">Hope lens</a>
             <a class="source-link" href="../${slugify(row.entity)}/?weight_profile=referendum_cycle">Referendum lens</a>

@@ -1464,6 +1464,55 @@
       .row { padding-bottom: 12px; }
       .name { font-size: 26px; }
     }
+
+    /* ---- Compare view ---- */
+    .compare { margin: 18px 0; padding: 16px; background: rgba(255, 250, 240, .86); border: 1px solid var(--line); box-shadow: var(--shadow); min-width: 0; scroll-margin-top: 12px; }
+    .compare h2 { margin: 0 0 5px; font-size: 24px; line-height: 1; text-transform: uppercase; }
+    .compare-picker { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 12px 0; border-top: 1px solid var(--line); }
+    .cmp-chip { display: inline-flex; align-items: center; gap: 7px; min-height: 34px; padding: 6px 10px; background: var(--panel); text-transform: none; font-size: 13px; }
+    .cmp-chip i, .cmp-name i, .cmp-panel figcaption > i { width: 12px; height: 12px; display: inline-block; flex: none; }
+    .cmp-chip span { margin-left: 2px; color: var(--muted); font-size: 15px; }
+    .cmp-chip em, .cmp-name em { font-style: normal; color: var(--muted); font-size: 10px; text-transform: uppercase; }
+    #compareAdd { min-height: 34px; max-width: 100%; }
+    .cmp-grid { display: grid; gap: 0; margin-bottom: 12px; font: 12px/1.15 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .cmp-head, .cmp-row { display: grid; grid-template-columns: minmax(120px, 1.3fr) repeat(var(--mcols, 3), minmax(0, 1fr)); gap: 10px; align-items: center; padding: 7px 0; border-bottom: 1px solid rgba(22, 22, 21, .08); }
+    .cmp-head { color: var(--muted); font-size: 10px; text-transform: uppercase; padding-top: 0; }
+    .cmp-name { display: inline-flex; align-items: center; gap: 7px; font: 700 15px/1.1 Georgia, serif; min-width: 0; }
+    .cmp-name a { color: inherit; }
+    .cmp-cell { display: flex; gap: 8px; align-items: baseline; min-width: 0; }
+    .cmp-cell strong { font-size: 14px; }
+    .cmp-cell em { font-style: normal; font-size: 11px; color: var(--muted); }
+    .cmp-cell em.up, .vibe-chip em.up { color: var(--green); }
+    .cmp-cell em.down, .vibe-chip em.down { color: var(--red); }
+    .cmp-label { display: none; }
+    .cmp-foot { margin: 6px 0 0; color: var(--muted); font-size: 10px; text-transform: uppercase; }
+    .compare-body { display: grid; grid-template-columns: repeat(var(--ccols, 2), minmax(0, 1fr)); gap: 14px; }
+    .cmp-panel { margin: 0; min-width: 0; padding: 10px 0 4px; border-top: 2px solid var(--ink); }
+    .cmp-panel figcaption { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 4px; font: 900 17px/1 Georgia, serif; text-transform: uppercase; }
+    .cmp-panel figcaption span { color: var(--muted); font: 10px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; text-transform: uppercase; }
+    .cmp-legend { margin-left: auto; display: inline-flex; gap: 6px; align-items: center; }
+    .cmp-legend i { display: inline-block; width: 16px; height: 0; border-top: 2.5px solid; }
+    .cmp-legend i.mk { border-color: #bd3b33; }
+    .cmp-legend i.pl { border-color: #2f6d8f; border-top-style: dashed; }
+    .vibe-strip { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; padding: 6px 0 2px; font: 12px/1.1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .vibe-title { color: var(--green); font-size: 10px; text-transform: uppercase; font-weight: 700; }
+    .vibe-chip { padding: 3px 6px; background: rgba(82, 125, 80, .09); }
+    .vibe-chip b { color: var(--muted); font-weight: 400; font-size: 10px; text-transform: uppercase; }
+    .vibe-chip em { font-style: normal; font-size: 11px; }
+    .name .cmp-toggle { display: block; margin-top: 8px; min-height: 26px; padding: 4px 7px; font-size: 10px; background: transparent; border-color: var(--line); color: var(--muted); }
+    .name .cmp-toggle.on { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+    @media (max-width: 560px) {
+      .compare { padding: 14px 12px; width: calc(100vw - 20px); max-width: calc(100vw - 20px); overflow: hidden; }
+      .compare h2 { font-size: 21px; }
+      .compare-picker { gap: 6px; }
+      #compareAdd { width: 100%; }
+      .cmp-head { display: none; }
+      .cmp-row { grid-template-columns: repeat(var(--mcols, 3), minmax(0, 1fr)); gap: 4px 8px; }
+      .cmp-name { grid-column: 1 / -1; }
+      .cmp-cell { flex-direction: column; gap: 2px; align-items: flex-start; }
+      .cmp-label { display: block; color: var(--muted); font-size: 9px; font-weight: 400; text-transform: uppercase; }
+      .name .cmp-toggle { display: inline-block; margin: 0 0 0 10px; vertical-align: middle; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    }
   </style>
 </head>
 <body>
@@ -1500,6 +1549,18 @@
       <div class="chart-wrap" id="historyChart"></div>
       <div class="chart-readout" id="historyReadout"></div>
       <div class="movers" id="historyMovers"></div>
+    </section>
+    <section class="compare" id="compare">
+      <div class="history-head">
+        <div>
+          <h2>Compare</h2>
+          <p class="small" id="compareDek">Pick up to four candidates to overlay market, poll and vibes across captures.</p>
+        </div>
+        <div class="metric-tabs" id="compareMode" role="tablist" aria-label="Compare layout"></div>
+      </div>
+      <div class="compare-picker" id="comparePicker"></div>
+      <div class="compare-table" id="compareTable"></div>
+      <div class="compare-body" id="compareBody"></div>
     </section>
     <section class="catalysts" id="catalysts"></section>
     <section class="early-calendar" id="earlyCalendar" hidden></section>
@@ -2028,7 +2089,8 @@
         }
 
         function hydrateVibes(row) {
-          if (inlineVibesInputs[row.entity]) Object.assign(row, inlineVibesInputs[row.entity]);
+          const inlineVibes = inlineVibesInputs[row.entity];
+          if (inlineVibes) Object.entries(inlineVibes).forEach(([key, value]) => { if (row[key] == null) row[key] = value; });
           row.catalyst_note = row.catalyst_note || inlineCatalystInputs[row.entity] || "Watch for explicit run/pass signals, early-state travel, donor movement, and first 2027 polling.";
           row.vibes_weight_profile = activeWeightProfile;
           row.vibes_formula_version = vibesModel.formula_version;
@@ -2397,7 +2459,7 @@
       "New Mexico": {
         code: "NM",
         signal: "Latino and Native voters, a Western organizing test, and a smaller media market than the coastal megastates.",
-        boosts: ["Gallego", "AOC", "Harris", "Schatz"],
+        boosts: ["Gallego", "Harris", "Schatz"],
         downgrades: []
       },
       "New Hampshire": {
@@ -2409,13 +2471,13 @@
       "Nevada": {
         code: "NV",
         signal: "Union, Latino, service-worker, and Western coalition test.",
-        boosts: ["Gallego", "AOC", "Harris", "Schatz"],
+        boosts: ["Gallego", "Harris", "Schatz"],
         downgrades: []
       },
       "Michigan": {
         code: "MI",
         signal: "Labor, Detroit, Arab/Muslim voters, college suburbs, industrial Midwest.",
-        boosts: ["Whitmer", "Slotkin", "Shapiro", "Buttigieg", "Gallego", "Kelly"],
+        boosts: ["El-Sayed", "Whitmer", "Slotkin", "Shapiro", "Buttigieg", "Gallego", "Kelly"],
         downgrades: ["Pritzker"]
       },
       "Illinois": {
@@ -2605,7 +2667,7 @@
           return `
             <article class="row${isOutRow(row) ? " is-out" : ""}">
               <div class="tier">${row.tier}</div>
-              <div class="name"><a href="${candidateUrl(row)}">${row.entity}</a></div>
+              <div class="name"><a href="${candidateUrl(row)}">${row.entity}</a><button type="button" class="cmp-toggle${compareSet().includes(row.entity) ? " on" : ""}" data-cmp="${escapeAttr(row.entity)}" aria-pressed="${compareSet().includes(row.entity)}">${compareSet().includes(row.entity) ? "✓ Comparing" : "+ Compare"}</button></div>
               <div class="metrics" style="--cols:${cols}">
                 <div class="metric"><b>Market</b><span>${row.market_display}</span></div>
                 <div class="metric" title="${escapeAttr(row.poll_display)}"><b>Poll</b><span>${splitDisplay(row.poll_display)[0]}</span></div>
@@ -2903,6 +2965,224 @@
       `;
     }
 
+    const COMPARE_MAX = 4;
+    const COMPARE_COLORS = ["#2f6d8f", "#bd3b33", "#527d50", "#b6792c"];
+    const compareSets = {};
+    if (urlParams.get("compare")) {
+      compareSets[requestedParty || DEFAULT_PARTY] = urlParams.get("compare").split(",").map(v => v.trim()).filter(Boolean).slice(0, COMPARE_MAX);
+    }
+    let compareMode = urlParams.get("view") === "candidate" ? "candidate" : "metric";
+
+    function compareSet() {
+      const pool = partyRows();
+      if (compareSets[activeParty]) return compareSets[activeParty].filter(name => pool.some(r => r.entity === name));
+      return [...pool].filter(r => r.market_midpoint != null && !isOutRow(r))
+        .sort((a, b) => b.market_midpoint - a.market_midpoint).slice(0, 2).map(r => r.entity);
+    }
+
+    function syncCompareUrl() {
+      const url = new URL(window.location);
+      const set = compareSets[activeParty];
+      if (set) set.length ? url.searchParams.set("compare", set.join(",")) : url.searchParams.delete("compare");
+      else url.searchParams.delete("compare");
+      if (compareMode === "candidate") url.searchParams.set("view", "candidate"); else url.searchParams.delete("view");
+      window.history.replaceState(null, "", url);
+    }
+
+    function toggleCompare(name, scroll = false) {
+      const set = [...compareSet()];
+      const i = set.indexOf(name);
+      if (i >= 0) set.splice(i, 1);
+      else { if (set.length >= COMPARE_MAX) set.shift(); set.push(name); }
+      compareSets[activeParty] = set;
+      syncCompareUrl();
+      renderCompare();
+      renderBoard(filteredRows());
+      if (scroll) document.getElementById("compare").scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    document.getElementById("board").addEventListener("click", event => {
+      const button = event.target.closest("[data-cmp]");
+      if (!button) return;
+      toggleCompare(button.dataset.cmp, !button.classList.contains("on"));
+    });
+
+    function seriesFor(row, metric) {
+      return history.map((snap, i) => {
+        const match = snap.rows.find(c => c.entity === row.entity && partyFor(c) === partyFor(row));
+        return { i, t: +new Date(snap.captured_at), value: match ? match[metric] : null };
+      }).filter(p => p.value != null);
+    }
+
+    const metricFmt = (metric, v) => v == null ? "–" : metric === "vibes_score" ? v.toFixed(1) : `${v.toFixed(1)}%`;
+    const deltaFmt = d => {
+      if (d == null) return "";
+      const r = Math.round(d * 10) / 10;
+      return r === 0 ? "±0" : `${r > 0 ? "+" : "−"}${Math.abs(r).toFixed(1)}`;
+    };
+
+    function scaleFor(metric, maxValue) {
+      if (metric === "vibes_score") return { max: 4, step: 1 };
+      const safe = Math.max(maxValue, 4);
+      const raw = safe / 4;
+      const mag = 10 ** Math.floor(Math.log10(raw));
+      const step = [1, 2, 2.5, 5, 10].map(m => m * mag).find(st => st >= raw);
+      return { max: Math.min(metric === "trump_endorsement_chance" ? 100 : Infinity, Math.ceil(safe / step) * step), step };
+    }
+
+    // Generic responsive multi-series line chart (native pixel width, de-collided end labels).
+    function lineChartSvg({ series, width, height, metric, narrow }) {
+      const n = history.length;
+      const tFirst = +new Date(history[0].captured_at);
+      const tLast = +new Date(history[n - 1].captured_at);
+      const labelW = narrow ? 96 : 120;
+      const pad = { top: 12, right: labelW, bottom: 26, left: narrow ? 32 : 38 };
+      const plotW = width - pad.left - pad.right;
+      const plotH = height - pad.top - pad.bottom;
+      const values = series.flatMap(sr => sr.points.map(p => p.value));
+      const { max, step } = scaleFor(metric, values.length ? Math.max(...values) : 4);
+      const x = t => n === 1 || tLast === tFirst ? pad.left + plotW / 2 : pad.left + (t - tFirst) / (tLast - tFirst) * plotW;
+      const y = v => pad.top + (1 - v / max) * plotH;
+      let out = "";
+      for (let v = 0; v <= max + 1e-9; v += step) {
+        const label = metric === "vibes_score" ? v.toFixed(0) : `${+v.toFixed(1)}%`;
+        out += `<line class="chart-grid" x1="${pad.left}" x2="${pad.left + plotW}" y1="${y(v)}" y2="${y(v)}"></line><text class="chart-axis" x="${pad.left - 5}" y="${y(v) + 3.5}" text-anchor="end">${label}</text>`;
+      }
+      const tx = history.map(snap => x(+new Date(snap.captured_at)));
+      const tw = 38;
+      let lastShownEnd = -Infinity;
+      history.forEach((snap, i) => {
+        const anchor = n > 1 && i === 0 ? "start" : n > 1 && i === n - 1 ? "end" : "middle";
+        const [a, b] = anchor === "start" ? [tx[i], tx[i] + tw] : anchor === "end" ? [tx[i] - tw, tx[i]] : [tx[i] - tw / 2, tx[i] + tw / 2];
+        const show = i === 0 || i === n - 1 || (a > lastShownEnd + 6 && b < tx[n - 1] - tw - 6);
+        out += `<line class="chart-tick" x1="${tx[i]}" x2="${tx[i]}" y1="${pad.top + plotH}" y2="${pad.top + plotH + 4}"></line>`;
+        if (show) { out += `<text class="chart-axis" x="${tx[i]}" y="${height - 7}" text-anchor="${anchor}">${shortDate(snap.captured_at)}</text>`; lastShownEnd = b; }
+      });
+      series.forEach(sr => {
+        if (!sr.points.length) return;
+        const d = sr.points.map((p, i) => `${i ? "L" : "M"}${x(p.t).toFixed(1)},${y(p.value).toFixed(1)}`).join(" ");
+        out += `<path class="chart-line" d="${d}" stroke="${sr.color}"${sr.dash ? ` stroke-dasharray="${sr.dash}"` : ""}></path>`;
+        out += sr.points.map(p => `<circle class="chart-dot" cx="${x(p.t)}" cy="${y(p.value)}" r="${narrow ? 3 : 3.5}" fill="${sr.color}"><title>${sr.name} · ${shortDate(history[p.i].captured_at)}: ${metricFmt(metric, p.value)}</title></circle>`).join("");
+      });
+      const gap = 13;
+      const labels = series.filter(sr => sr.points.length).map(sr => {
+        const last = sr.points[sr.points.length - 1];
+        return { sr, last, px: x(last.t), py: y(last.value), ly: y(last.value) };
+      }).sort((a, b) => a.py - b.py);
+      labels.forEach((l, i) => { l.ly = Math.max(l.ly, i ? labels[i - 1].ly + gap : pad.top + 4); });
+      const over = labels.length ? labels[labels.length - 1].ly - (pad.top + plotH + 2) : 0;
+      if (over > 0) {
+        labels[labels.length - 1].ly -= over;
+        for (let i = labels.length - 2; i >= 0; i -= 1) labels[i].ly = Math.min(labels[i].ly, labels[i + 1].ly - gap);
+      }
+      const maxChars = Math.floor((labelW - 14) / (narrow ? 6.3 : 6.6));
+      labels.forEach(l => {
+        const val = metricFmt(metric, l.last.value).replace(narrow ? "%" : "\u0000", "");
+        let name = l.sr.short || l.sr.name;
+        const room = maxChars - val.length - 1;
+        if (name.length > room) name = `${name.slice(0, Math.max(3, room - 1))}…`;
+        out += `<path class="chart-leader" d="M${l.px + 4},${l.py} L${l.px + 9},${l.ly - 3.5} L${l.px + 11},${l.ly - 3.5}" stroke="${l.sr.color}"></path>`;
+        out += `<text class="chart-label" x="${l.px + 12}" y="${l.ly}"><tspan fill="${l.sr.color}" font-weight="700">${name}</tspan> <tspan class="chart-label-value">${val}</tspan></text>`;
+      });
+      return `<svg class="chart" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img">${out}</svg>`;
+    }
+
+    function renderCompare() {
+      const narrow = isNarrow();
+      const pool = partyRows();
+      const set = compareSet();
+      const rows = set.map(name => pool.find(r => r.entity === name)).filter(Boolean);
+      const colorOf = name => COMPARE_COLORS[set.indexOf(name) % COMPARE_COLORS.length];
+      const n = history.length;
+      const prevSnap = n > 1 ? history[n - 2] : null;
+      const metrics = [["market_midpoint", "Market"], ["poll_midpoint", "Poll"], ["vibes_score", "Vibes"]];
+      if (pool.some(r => r.trump_endorsement_chance != null)) metrics.push(["trump_endorsement_chance", "Trump endorse"]);
+
+      // mode tabs
+      const modeHost = document.getElementById("compareMode");
+      modeHost.style.setProperty("--tabcols", 2);
+      modeHost.innerHTML = [["metric", "By metric"], ["candidate", "By candidate"]].map(([key, label]) =>
+        `<button type="button" role="tab" aria-selected="${compareMode === key}" class="${compareMode === key ? "active" : ""}" data-mode="${key}">${label}</button>`).join("");
+      modeHost.querySelectorAll("button").forEach(b => b.onclick = () => { compareMode = b.dataset.mode; syncCompareUrl(); renderCompare(); });
+
+      document.getElementById("compareDek").textContent = compareMode === "metric"
+        ? "One chart per metric, with your picks overlaid. Tap + Compare on any candidate below, or add one here (up to four)."
+        : "One chart per candidate, with market and poll overlaid on the same % scale and vibes listed for each capture.";
+
+      // picker
+      const available = [...pool].filter(r => !set.includes(r.entity))
+        .sort((a, b) => (b.market_midpoint ?? -1) - (a.market_midpoint ?? -1));
+      document.getElementById("comparePicker").innerHTML = `
+        ${rows.map(r => `<button type="button" class="cmp-chip" data-remove="${escapeAttr(r.entity)}" title="Remove ${escapeAttr(r.entity)}"><i style="background:${colorOf(r.entity)}"></i>${r.entity}${isOutRow(r) ? " <em>out</em>" : ""}<span aria-hidden="true">×</span></button>`).join("")}
+        <select id="compareAdd" aria-label="Add candidate to compare">
+          <option value="">${set.length >= COMPARE_MAX ? "Replace oldest with…" : "+ Add candidate"}</option>
+          ${available.map(r => `<option value="${escapeAttr(r.entity)}">${r.entity} · ${r.market_display}</option>`).join("")}
+        </select>
+      `;
+      document.querySelectorAll("#comparePicker [data-remove]").forEach(b => b.onclick = () => toggleCompare(b.dataset.remove));
+      document.getElementById("compareAdd").onchange = e => { if (e.target.value) toggleCompare(e.target.value); };
+
+      const body = document.getElementById("compareBody");
+      const table = document.getElementById("compareTable");
+      if (!rows.length) {
+        table.innerHTML = "";
+        body.innerHTML = `<p class="small chart-empty">Nothing selected. Add a candidate above, or tap <b>+ Compare</b> on any row in the board.</p>`;
+        return;
+      }
+
+      // summary table: now + change vs previous capture
+      table.innerHTML = `
+        <div class="cmp-grid" style="--mcols:${metrics.length}">
+          <div class="cmp-head"><span></span>${metrics.map(([, label]) => `<span>${label}</span>`).join("")}</div>
+          ${rows.map(r => `
+            <div class="cmp-row">
+              <span class="cmp-name"><i style="background:${colorOf(r.entity)}"></i><a href="${candidateUrl(r)}">${r.entity}</a>${isOutRow(r) ? " <em>out</em>" : ""}</span>
+              ${metrics.map(([key, label]) => {
+                const now = r[key];
+                const prev = prevSnap ? prevSnap.rows.find(c => c.entity === r.entity && partyFor(c) === partyFor(r))?.[key] : null;
+                const d = now != null && prev != null ? now - prev : null;
+                return `<span class="cmp-cell"><b class="cmp-label">${label}</b><strong>${metricFmt(key, now)}</strong><em class="${d > 0.05 ? "up" : d < -0.05 ? "down" : ""}">${d == null ? "" : deltaFmt(d)}</em></span>`;
+              }).join("")}
+            </div>`).join("")}
+          ${prevSnap ? `<p class="cmp-foot">Change vs ${shortDate(prevSnap.captured_at)} capture.</p>` : ""}
+        </div>
+      `;
+
+      const bodyW = Math.floor(body.clientWidth || 640);
+      if (compareMode === "metric") {
+        const shown = metrics.filter(([key]) => rows.some(r => seriesFor(r, key).length));
+        const cols = narrow ? 1 : bodyW > 1080 ? Math.min(3, shown.length) : Math.min(2, shown.length);
+        const w = Math.floor((bodyW - (cols - 1) * 14) / cols);
+        body.style.setProperty("--ccols", cols);
+        body.innerHTML = shown.map(([key, label]) => {
+          const series = rows.map(r => ({ name: r.entity, color: colorOf(r.entity), dash: isOutRow(r) ? "5 4" : "", points: seriesFor(r, key) }));
+          const single = series.every(sr => sr.points.length <= 1);
+          return `<figure class="cmp-panel"><figcaption>${label}${single ? " <span>only one capture so far</span>" : ""}</figcaption>${lineChartSvg({ series, width: w - 2, height: narrow ? 210 : 230, metric: key, narrow })}</figure>`;
+        }).join("");
+      } else {
+        const cols = narrow ? 1 : bodyW > 1080 ? Math.min(3, rows.length) : Math.min(2, rows.length);
+        const w = Math.floor((bodyW - (cols - 1) * 14) / cols);
+        body.style.setProperty("--ccols", cols);
+        body.innerHTML = rows.map(r => {
+          const series = [
+            { name: "Market", color: "#bd3b33", points: seriesFor(r, "market_midpoint") },
+            { name: "Poll", color: "#2f6d8f", dash: "6 3", points: seriesFor(r, "poll_midpoint") }
+          ];
+          const vibes = seriesFor(r, "vibes_score");
+          const vibeChips = vibes.map((p, i) => {
+            const d = i ? p.value - vibes[i - 1].value : null;
+            return `<span class="vibe-chip"><b>${shortDate(history[p.i].captured_at)}</b> ${p.value.toFixed(1)}${d != null && Math.abs(d) >= 0.05 ? ` <em class="${d > 0 ? "up" : "down"}">${deltaFmt(d)}</em>` : ""}</span>`;
+          }).join("");
+          const endorse = r.trump_endorsement_chance != null ? `<span class="vibe-chip"><b>Trump endorse</b> ${fmtTrumpEndorsement(r)}</span>` : "";
+          return `<figure class="cmp-panel">
+            <figcaption><i style="background:${colorOf(r.entity)}"></i>${r.entity}${isOutRow(r) ? " <span>out</span>" : ""}<span class="cmp-legend"><i class="mk"></i>Market <i class="pl"></i>Poll</span></figcaption>
+            ${lineChartSvg({ series, width: w - 2, height: narrow ? 200 : 220, metric: "market_midpoint", narrow })}
+            <div class="vibe-strip"><span class="vibe-title">Vibes /4</span>${vibeChips || "<span class=\"vibe-chip\">n/a</span>"}${endorse}</div>
+          </figure>`;
+        }).join("");
+      }
+    }
+
     function normalizeSnapshot(raw) {
       const rows = (raw.rows || []).map(row => {
         const normalized = Array.isArray(row)
@@ -2946,6 +3226,7 @@
         if (!parties.includes(activeParty)) activeParty = parties[0] || DEFAULT_PARTY;
         tiers = currentTiers();
         if (!tiers.includes(activeTier)) activeTier = "All";
+        if (window.location.hash === "#compare") setTimeout(() => document.getElementById("compare").scrollIntoView({ block: "start" }), 60);
         document.querySelector(".stamp").textContent = `Captured ${new Date(snapshot.captured_at).toLocaleString("en-US", { month: "short", day: "numeric", year: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short" })}`;
         render();
       } catch (error) {
@@ -2962,6 +3243,7 @@
       renderCatalysts();
       renderEarlyCalendar();
       renderHistory(rows);
+      renderCompare();
       renderBoard(rows);
     }
 

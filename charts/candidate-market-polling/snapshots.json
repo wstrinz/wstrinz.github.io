@@ -22,47 +22,47 @@
     }
   },
   "topic": "2028 Democratic nominee candidate poll and market watch",
-  "source_note": "Seed snapshot transcribed from the image text shared in Discord #the-tide-pool. Corrected after audit: the source columns are Candidate / Markets / Polling / Read. V2 stores vibes ingredients and derives the displayed bar from weighted component scores. Catalyst notes added 2026-05-13 from Tide Pool discussion; they are qualitative watchpoints, not probability updates. V3 adds a manual mention-signal capture shape: good/bad/neutral/unclear counts, previous-week comparison, source mix, and example refs. Twitter/X is intentionally excluded unless a usable source is explicitly provided. V4 presents catalysts as a calendar/timeline surface with manual refresh cadence; scheduled automation is intentionally not wired yet. V5 adds a separate Republican tab with seeded GOP rows from current public polling/market references; GOP fields are intentionally marked lower-confidence where markets and polls disagree. V6 adds a Republican-only Trump endorsement chance field. V7 shifts that field away from polling weight and toward Trump relationship, loyalty, vindictiveness, surrogate behavior, and permission-structure evidence. V8 adds Democratic early-state calendar tracking for the live Midwest/South applicant pool with candidate boost/downgrade reads. V9 adds Stephen A. Smith as a Democratic long-shot media-celebrity row. V10 records the active Vibes weight profile and formula version so future snapshots can distinguish hope-cycle and referendum-cycle views. V11 refreshes every listed market value against the Polymarket API on 2026-07-15; the fresh Quantus ballot updates polling only for Harris, Newsom, Buttigieg, AOC, Shapiro, Vance, Rubio, and DeSantis. Other polling fields retain their prior stated observation rather than being presented as a new poll. Calendar addendum: on July 24 the DNC Rules and Bylaws Committee proposed a six-state Democratic early window; it awaits the full DNC vote August 13-15. V12 (Dec 8, 2026) is the post-midterm reset: archives the July 15 capture into history, refreshes every market against Polymarket and polling against the RCP averages, moves AOC to 'Out: Not Running' after her Senate announcement, promotes Ossoff to Tier 1, and adds El-Sayed, Khanna and Massie. The planned Aug. 18 baseline and Nov. 4-10 event read were missed; this capture stands in for both. Vibes scores and Trump endorsement estimates for existing rows are unchanged.",
+  "source_note": "Seed snapshot transcribed from the image text shared in Discord #the-tide-pool. Corrected after audit: the source columns are Candidate / Markets / Polling / Read. V2 stores vibes ingredients and derives the displayed bar from weighted component scores. Catalyst notes added 2026-05-13 from Tide Pool discussion; they are qualitative watchpoints, not probability updates. V3 adds a manual mention-signal capture shape: good/bad/neutral/unclear counts, previous-week comparison, source mix, and example refs. Twitter/X is intentionally excluded unless a usable source is explicitly provided. V4 presents catalysts as a calendar/timeline surface with manual refresh cadence; scheduled automation is intentionally not wired yet. V5 adds a separate Republican tab with seeded GOP rows from current public polling/market references; GOP fields are intentionally marked lower-confidence where markets and polls disagree. V6 adds a Republican-only Trump endorsement chance field. V7 shifts that field away from polling weight and toward Trump relationship, loyalty, vindictiveness, surrogate behavior, and permission-structure evidence. V8 adds Democratic early-state calendar tracking for the live Midwest/South applicant pool with candidate boost/downgrade reads. V9 adds Stephen A. Smith as a Democratic long-shot media-celebrity row. V10 records the active Vibes weight profile and formula version so future snapshots can distinguish hope-cycle and referendum-cycle views. V11 refreshes every listed market value against the Polymarket API on 2026-07-15; the fresh Quantus ballot updates polling only for Harris, Newsom, Buttigieg, AOC, Shapiro, Vance, Rubio, and DeSantis. Other polling fields retain their prior stated observation rather than being presented as a new poll. Calendar addendum: on July 24 the DNC Rules and Bylaws Committee proposed a six-state Democratic early window; it awaits the full DNC vote August 13-15. V12 (Dec 8, 2026) is the post-midterm reset: archives the July 15 capture into history, refreshes every market against Polymarket and polling against the RCP averages, moves AOC to 'Out: Not Running' after her Senate announcement, promotes Ossoff to Tier 1, and adds El-Sayed, Khanna and Massie. The planned Aug. 18 baseline and Nov. 4-10 event read were missed; this capture stands in for both. Vibes scores and Trump endorsement estimates for existing rows are unchanged. Dec 9 addendum: vibes scores were re-scored for the first time since May (Ossoff, DeSantis, Vance; reasons and sources in vibes_changes); all other vibes scores were reviewed and kept. May and July history captures now carry the vibes ingredients as they stood at the time, so vibes trends are real.",
   "history": [
     {
       "captured_at": "2026-05-20T16:05:00-05:00",
       "market_source": "Pre-July tracker baseline; ranges/values as recorded May 20, 2026.",
       "poll_source": "Pre-July tracker baseline; polling observations as recorded May 20, 2026.",
       "rows": [
-        {"entity":"Newsom","market_display":"24-34%","market_low":24,"market_high":34,"poll_display":"21%","poll_low":21,"poll_high":21},
-        {"entity":"Harris","market_display":"5-7%","market_low":5,"market_high":7,"poll_display":"39%","poll_low":39,"poll_high":39},
-        {"entity":"AOC","market_display":"8-9%","market_low":8,"market_high":9,"poll_display":"10%","poll_low":10,"poll_high":10},
-        {"entity":"Shapiro","market_display":"4-7%","market_low":4,"market_high":7,"poll_display":"7%","poll_low":7,"poll_high":7},
-        {"entity":"Buttigieg","market_display":"3-5%","market_low":3,"market_high":5,"poll_display":"7% (+75 NH)","poll_low":7,"poll_high":7},
-        {"entity":"Pritzker","market_display":"3-6%","market_low":3,"market_high":6,"poll_display":"3%","poll_low":3,"poll_high":3},
-        {"entity":"Ossoff","market_display":"5-7%","market_low":5,"market_high":7,"poll_display":"1%","poll_low":1,"poll_high":1},
-        {"entity":"Moore","market_display":"4%","market_low":4,"market_high":4,"poll_display":"unknown","poll_low":null,"poll_high":null},
-        {"entity":"Beshear","market_display":"2.5-5%","market_low":2.5,"market_high":5,"poll_display":"1%","poll_low":1,"poll_high":1},
-        {"entity":"Gallego","market_display":"<1%","market_low":0,"market_high":1,"poll_display":"unknown","poll_low":null,"poll_high":null},
-        {"entity":"Stein","market_display":"<1%","market_low":0,"market_high":1,"poll_display":"unknown","poll_low":null,"poll_high":null},
-        {"entity":"Kelly","market_display":"<1%","market_low":0,"market_high":1,"poll_display":"6%","poll_low":6,"poll_high":6},
-        {"entity":"Warnock","market_display":"<1%","market_low":0,"market_high":1,"poll_display":"unknown","poll_low":null,"poll_high":null},
-        {"entity":"Whitmer","market_display":"1.5-4%","market_low":1.5,"market_high":4,"poll_display":"4%","poll_low":4,"poll_high":4},
-        {"entity":"Slotkin","market_display":"<1%","market_low":0,"market_high":1,"poll_display":"unknown","poll_low":null,"poll_high":null},
-        {"entity":"Murphy","market_display":"<1%","market_low":0,"market_high":1,"poll_display":"unknown","poll_low":null,"poll_high":null},
-        {"entity":"Polis","market_display":"<1%","market_low":0,"market_high":1,"poll_display":"unknown","poll_low":null,"poll_high":null},
-        {"entity":"Schatz","market_display":"<1%","market_low":0,"market_high":1,"poll_display":"unknown","poll_low":null,"poll_high":null},
-        {"entity":"Booker","market_display":"~1%","market_low":1,"market_high":1,"poll_display":"unknown","poll_low":null,"poll_high":null},
-        {"entity":"Walz","market_display":"~1%","market_low":1,"market_high":1,"poll_display":"unknown","poll_low":null,"poll_high":null},
-        {"entity":"Cooper","market_display":"<1%","market_low":0,"market_high":1,"poll_display":"unknown","poll_low":null,"poll_high":null},
-        {"entity":"Cuban","market_display":"<1%","market_low":0,"market_high":1,"poll_display":"unknown","poll_low":null,"poll_high":null},
-        {"entity":"Emanuel","market_display":"<1%","market_low":0,"market_high":1,"poll_display":"unknown","poll_low":null,"poll_high":null},
-        {"entity":"Stephen A. Smith","market_display":"<1%","market_low":0,"market_high":1,"poll_display":"unknown","poll_low":null,"poll_high":null},
-        {"entity":"Vance","party":"Republican","market_display":"34%","market_low":34,"market_high":34,"poll_display":"29.6-44.8%","poll_low":29.6,"poll_high":44.8},
-        {"entity":"Rubio","party":"Republican","market_display":"27-31%","market_low":27,"market_high":31,"poll_display":"14.1-45.4%","poll_low":14.1,"poll_high":45.4},
-        {"entity":"DeSantis","party":"Republican","market_display":"4-8%","market_low":4,"market_high":8,"poll_display":"8-11.2%","poll_low":8,"poll_high":11.2},
-        {"entity":"Trump Jr.","party":"Republican","market_display":"low single digits","market_low":1,"market_high":4,"poll_display":"14-15%","poll_low":14,"poll_high":15},
-        {"entity":"Kennedy Jr.","party":"Republican","market_display":"watch","market_low":null,"market_high":null,"poll_display":"3-4%","poll_low":3,"poll_high":4},
-        {"entity":"Cruz","party":"Republican","market_display":"watch","market_low":null,"market_high":null,"poll_display":"2-3%","poll_low":2,"poll_high":3},
-        {"entity":"Haley","party":"Republican","market_display":"watch","market_low":null,"market_high":null,"poll_display":"3-6%","poll_low":3,"poll_high":6},
-        {"entity":"Ramaswamy","party":"Republican","market_display":"watch","market_low":null,"market_high":null,"poll_display":"2-3%","poll_low":2,"poll_high":3},
-        {"entity":"Tucker Carlson","party":"Republican","market_display":"3-6%","market_low":3,"market_high":6,"poll_display":"2%","poll_low":2,"poll_high":2},
-        {"entity":"Youngkin","party":"Republican","market_display":"watch","market_low":null,"market_high":null,"poll_display":"1%","poll_low":1,"poll_high":1}
+        {"entity":"Newsom","market_display":"24-34%","market_low":24,"market_high":34,"poll_display":"21%","poll_low":21,"poll_high":21,"vibes_dimensions":{"hope_story":2,"material_specificity":3,"authentic_longform":1,"problem_clarity":2,"fight_selection":2}},
+        {"entity":"Harris","market_display":"5-7%","market_low":5,"market_high":7,"poll_display":"39%","poll_low":39,"poll_high":39,"vibes_dimensions":{"hope_story":1,"material_specificity":2,"authentic_longform":1,"problem_clarity":2,"fight_selection":2}},
+        {"entity":"AOC","market_display":"8-9%","market_low":8,"market_high":9,"poll_display":"10%","poll_low":10,"poll_high":10,"vibes_dimensions":{"hope_story":3,"material_specificity":4,"authentic_longform":4,"problem_clarity":4,"fight_selection":4}},
+        {"entity":"Shapiro","market_display":"4-7%","market_low":4,"market_high":7,"poll_display":"7%","poll_low":7,"poll_high":7,"vibes_dimensions":{"hope_story":3,"material_specificity":3,"authentic_longform":2,"problem_clarity":3,"fight_selection":3}},
+        {"entity":"Buttigieg","market_display":"3-5%","market_low":3,"market_high":5,"poll_display":"7% (+75 NH)","poll_low":7,"poll_high":7,"vibes_dimensions":{"hope_story":4,"material_specificity":3,"authentic_longform":4,"problem_clarity":4,"fight_selection":4}},
+        {"entity":"Pritzker","market_display":"3-6%","market_low":3,"market_high":6,"poll_display":"3%","poll_low":3,"poll_high":3,"vibes_dimensions":{"hope_story":3,"material_specificity":4,"authentic_longform":3,"problem_clarity":3,"fight_selection":4}},
+        {"entity":"Ossoff","market_display":"5-7%","market_low":5,"market_high":7,"poll_display":"1%","poll_low":1,"poll_high":1,"vibes_dimensions":{"hope_story":2,"material_specificity":2,"authentic_longform":2,"problem_clarity":3,"fight_selection":2}},
+        {"entity":"Moore","market_display":"4%","market_low":4,"market_high":4,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":4,"material_specificity":3,"authentic_longform":3,"problem_clarity":3,"fight_selection":3}},
+        {"entity":"Beshear","market_display":"2.5-5%","market_low":2.5,"market_high":5,"poll_display":"1%","poll_low":1,"poll_high":1,"vibes_dimensions":{"hope_story":4,"material_specificity":4,"authentic_longform":3,"problem_clarity":4,"fight_selection":3}},
+        {"entity":"Gallego","market_display":"<1%","market_low":0,"market_high":1,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":4,"material_specificity":3,"authentic_longform":3,"problem_clarity":3,"fight_selection":4}},
+        {"entity":"Stein","market_display":"<1%","market_low":0,"market_high":1,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":3,"material_specificity":3,"authentic_longform":2,"problem_clarity":3,"fight_selection":3}},
+        {"entity":"Kelly","market_display":"<1%","market_low":0,"market_high":1,"poll_display":"6%","poll_low":6,"poll_high":6,"vibes_dimensions":{"hope_story":3,"material_specificity":3,"authentic_longform":2,"problem_clarity":3,"fight_selection":2}},
+        {"entity":"Warnock","market_display":"<1%","market_low":0,"market_high":1,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":4,"material_specificity":3,"authentic_longform":4,"problem_clarity":4,"fight_selection":3}},
+        {"entity":"Whitmer","market_display":"1.5-4%","market_low":1.5,"market_high":4,"poll_display":"4%","poll_low":4,"poll_high":4,"vibes_dimensions":{"hope_story":3,"material_specificity":3,"authentic_longform":3,"problem_clarity":4,"fight_selection":4}},
+        {"entity":"Slotkin","market_display":"<1%","market_low":0,"market_high":1,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":3,"material_specificity":3,"authentic_longform":3,"problem_clarity":3,"fight_selection":3}},
+        {"entity":"Murphy","market_display":"<1%","market_low":0,"market_high":1,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":2,"material_specificity":3,"authentic_longform":3,"problem_clarity":4,"fight_selection":4}},
+        {"entity":"Polis","market_display":"<1%","market_low":0,"market_high":1,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":3,"material_specificity":3,"authentic_longform":4,"problem_clarity":3,"fight_selection":3}},
+        {"entity":"Schatz","market_display":"<1%","market_low":0,"market_high":1,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":2,"material_specificity":3,"authentic_longform":2,"problem_clarity":3,"fight_selection":2}},
+        {"entity":"Booker","market_display":"~1%","market_low":1,"market_high":1,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":3,"material_specificity":2,"authentic_longform":2,"problem_clarity":3,"fight_selection":3}},
+        {"entity":"Walz","market_display":"~1%","market_low":1,"market_high":1,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":3,"material_specificity":3,"authentic_longform":4,"problem_clarity":3,"fight_selection":3}},
+        {"entity":"Cooper","market_display":"<1%","market_low":0,"market_high":1,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":2,"material_specificity":3,"authentic_longform":2,"problem_clarity":3,"fight_selection":2}},
+        {"entity":"Cuban","market_display":"<1%","market_low":0,"market_high":1,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":3,"material_specificity":3,"authentic_longform":4,"problem_clarity":3,"fight_selection":3}},
+        {"entity":"Emanuel","market_display":"<1%","market_low":0,"market_high":1,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":1,"material_specificity":2,"authentic_longform":2,"problem_clarity":2,"fight_selection":2}},
+        {"entity":"Stephen A. Smith","market_display":"<1%","market_low":0,"market_high":1,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":2,"material_specificity":1,"authentic_longform":4,"problem_clarity":2,"fight_selection":4}},
+        {"entity":"Vance","party":"Republican","market_display":"34%","market_low":34,"market_high":34,"poll_display":"29.6-44.8%","poll_low":29.6,"poll_high":44.8,"vibes_dimensions":{"hope_story":2,"material_specificity":3,"authentic_longform":3,"problem_clarity":4,"fight_selection":4}},
+        {"entity":"Rubio","party":"Republican","market_display":"27-31%","market_low":27,"market_high":31,"poll_display":"14.1-45.4%","poll_low":14.1,"poll_high":45.4,"vibes_dimensions":{"hope_story":3,"material_specificity":4,"authentic_longform":3,"problem_clarity":3,"fight_selection":3}},
+        {"entity":"DeSantis","party":"Republican","market_display":"4-8%","market_low":4,"market_high":8,"poll_display":"8-11.2%","poll_low":8,"poll_high":11.2,"vibes_dimensions":{"hope_story":2,"material_specificity":4,"authentic_longform":2,"problem_clarity":3,"fight_selection":3}},
+        {"entity":"Trump Jr.","party":"Republican","market_display":"low single digits","market_low":1,"market_high":4,"poll_display":"14-15%","poll_low":14,"poll_high":15,"vibes_dimensions":{"hope_story":2,"material_specificity":1,"authentic_longform":3,"problem_clarity":3,"fight_selection":4}},
+        {"entity":"Kennedy Jr.","party":"Republican","market_display":"watch","market_low":null,"market_high":null,"poll_display":"3-4%","poll_low":3,"poll_high":4,"vibes_dimensions":{"hope_story":2,"material_specificity":2,"authentic_longform":4,"problem_clarity":2,"fight_selection":2}},
+        {"entity":"Cruz","party":"Republican","market_display":"watch","market_low":null,"market_high":null,"poll_display":"2-3%","poll_low":2,"poll_high":3,"vibes_dimensions":{"hope_story":1,"material_specificity":3,"authentic_longform":2,"problem_clarity":3,"fight_selection":4}},
+        {"entity":"Haley","party":"Republican","market_display":"watch","market_low":null,"market_high":null,"poll_display":"3-6%","poll_low":3,"poll_high":6,"vibes_dimensions":{"hope_story":2,"material_specificity":3,"authentic_longform":2,"problem_clarity":3,"fight_selection":2}},
+        {"entity":"Ramaswamy","party":"Republican","market_display":"watch","market_low":null,"market_high":null,"poll_display":"2-3%","poll_low":2,"poll_high":3,"vibes_dimensions":{"hope_story":2,"material_specificity":3,"authentic_longform":4,"problem_clarity":3,"fight_selection":4}},
+        {"entity":"Tucker Carlson","party":"Republican","market_display":"3-6%","market_low":3,"market_high":6,"poll_display":"2%","poll_low":2,"poll_high":2,"vibes_dimensions":{"hope_story":2,"material_specificity":2,"authentic_longform":4,"problem_clarity":4,"fight_selection":4}},
+        {"entity":"Youngkin","party":"Republican","market_display":"watch","market_low":null,"market_high":null,"poll_display":"1%","poll_low":1,"poll_high":1,"vibes_dimensions":{"hope_story":3,"material_specificity":3,"authentic_longform":2,"problem_clarity":3,"fight_selection":2}}
       ]
     },
     {
@@ -70,40 +70,40 @@
       "market_source": "Polymarket Gamma API, 2026-07-15; values are current Yes prices, rounded to one decimal place for display.",
       "poll_source": "Quantus Insights national survey, fielded Jul. 3, 6-7, 2026 (reported Jul. 8); updated only where that ballot included the candidate.",
       "rows": [
-        {"entity":"Newsom","market_display":"20.2%","market_low":20.15,"market_high":20.15,"poll_display":"17.7% (Quantus)","poll_low":17.7,"poll_high":17.7},
-        {"entity":"Harris","market_display":"6.8%","market_low":6.8,"market_high":6.8,"poll_display":"35.3% (Quantus)","poll_low":35.3,"poll_high":35.3},
-        {"entity":"AOC","market_display":"14.6%","market_low":14.55,"market_high":14.55,"poll_display":"11.1% (Quantus)","poll_low":11.1,"poll_high":11.1},
-        {"entity":"Shapiro","market_display":"5.3%","market_low":5.25,"market_high":5.25,"poll_display":"7.1% (Quantus)","poll_low":7.1,"poll_high":7.1},
-        {"entity":"Buttigieg","market_display":"5.2%","market_low":5.15,"market_high":5.15,"poll_display":"12.9% (Quantus)","poll_low":12.9,"poll_high":12.9},
-        {"entity":"Pritzker","market_display":"0.9%","market_low":0.85,"market_high":0.85,"poll_display":"3%","poll_low":3,"poll_high":3},
-        {"entity":"Ossoff","market_display":"12.1%","market_low":12.05,"market_high":12.05,"poll_display":"1%","poll_low":1,"poll_high":1},
-        {"entity":"Moore","market_display":"1.4%","market_low":1.35,"market_high":1.35,"poll_display":"unknown","poll_low":null,"poll_high":null},
-        {"entity":"Beshear","market_display":"2.1%","market_low":2.1,"market_high":2.1,"poll_display":"1%","poll_low":1,"poll_high":1},
-        {"entity":"Gallego","market_display":"0.6%","market_low":0.55,"market_high":0.55,"poll_display":"unknown","poll_low":null,"poll_high":null},
-        {"entity":"Stein","market_display":"not listed","market_low":null,"market_high":null,"poll_display":"unknown","poll_low":null,"poll_high":null},
-        {"entity":"Kelly","market_display":"1.0%","market_low":0.95,"market_high":0.95,"poll_display":"6%","poll_low":6,"poll_high":6},
-        {"entity":"Warnock","market_display":"0.6%","market_low":0.55,"market_high":0.55,"poll_display":"unknown","poll_low":null,"poll_high":null},
-        {"entity":"Whitmer","market_display":"0.7%","market_low":0.65,"market_high":0.65,"poll_display":"4%","poll_low":4,"poll_high":4},
-        {"entity":"Slotkin","market_display":"not listed","market_low":null,"market_high":null,"poll_display":"unknown","poll_low":null,"poll_high":null},
-        {"entity":"Murphy","market_display":"0.8%","market_low":0.75,"market_high":0.75,"poll_display":"unknown","poll_low":null,"poll_high":null},
-        {"entity":"Polis","market_display":"0.7%","market_low":0.65,"market_high":0.65,"poll_display":"unknown","poll_low":null,"poll_high":null},
-        {"entity":"Schatz","market_display":"not listed","market_low":null,"market_high":null,"poll_display":"unknown","poll_low":null,"poll_high":null},
-        {"entity":"Booker","market_display":"0.8%","market_low":0.75,"market_high":0.75,"poll_display":"unknown","poll_low":null,"poll_high":null},
-        {"entity":"Walz","market_display":"0.5%","market_low":0.45,"market_high":0.45,"poll_display":"unknown","poll_low":null,"poll_high":null},
-        {"entity":"Cooper","market_display":"0.9%","market_low":0.85,"market_high":0.85,"poll_display":"unknown","poll_low":null,"poll_high":null},
-        {"entity":"Cuban","market_display":"0.9%","market_low":0.85,"market_high":0.85,"poll_display":"unknown","poll_low":null,"poll_high":null},
-        {"entity":"Emanuel","market_display":"1.9%","market_low":1.85,"market_high":1.85,"poll_display":"unknown","poll_low":null,"poll_high":null},
-        {"entity":"Stephen A. Smith","market_display":"0.9%","market_low":0.85,"market_high":0.85,"poll_display":"unknown","poll_low":null,"poll_high":null},
-        {"entity":"Vance","market_display":"41.9%","market_low":41.85,"market_high":41.85,"poll_display":"42.2% (Quantus)","poll_low":42.2,"poll_high":42.2,"party":"Republican"},
-        {"entity":"Rubio","market_display":"27.4%","market_low":27.35,"market_high":27.35,"poll_display":"25.9% (Quantus)","poll_low":25.9,"poll_high":25.9,"party":"Republican"},
-        {"entity":"DeSantis","market_display":"2.5%","market_low":2.45,"market_high":2.45,"poll_display":"8.7% (Quantus)","poll_low":8.7,"poll_high":8.7,"party":"Republican"},
-        {"entity":"Trump Jr.","market_display":"1.4%","market_low":1.35,"market_high":1.35,"poll_display":"14-15%","poll_low":14,"poll_high":15,"party":"Republican"},
-        {"entity":"Kennedy Jr.","market_display":"0.8%","market_low":0.75,"market_high":0.75,"poll_display":"3-4%","poll_low":3,"poll_high":4,"party":"Republican"},
-        {"entity":"Cruz","market_display":"1.0%","market_low":0.95,"market_high":0.95,"poll_display":"2-3%","poll_low":2,"poll_high":3,"party":"Republican"},
-        {"entity":"Haley","market_display":"0.7%","market_low":0.65,"market_high":0.65,"poll_display":"3-6%","poll_low":3,"poll_high":6,"party":"Republican"},
-        {"entity":"Ramaswamy","market_display":"1.2%","market_low":1.15,"market_high":1.15,"poll_display":"2-3%","poll_low":2,"poll_high":3,"party":"Republican"},
-        {"entity":"Tucker Carlson","market_display":"3.1%","market_low":3.05,"market_high":3.05,"poll_display":"2%","poll_low":2,"poll_high":2,"party":"Republican"},
-        {"entity":"Youngkin","market_display":"1.1%","market_low":1.05,"market_high":1.05,"poll_display":"1%","poll_low":1,"poll_high":1,"party":"Republican"}
+        {"entity":"Newsom","market_display":"20.2%","market_low":20.15,"market_high":20.15,"poll_display":"17.7% (Quantus)","poll_low":17.7,"poll_high":17.7,"vibes_dimensions":{"hope_story":2,"material_specificity":3,"authentic_longform":1,"problem_clarity":2,"fight_selection":2}},
+        {"entity":"Harris","market_display":"6.8%","market_low":6.8,"market_high":6.8,"poll_display":"35.3% (Quantus)","poll_low":35.3,"poll_high":35.3,"vibes_dimensions":{"hope_story":1,"material_specificity":2,"authentic_longform":1,"problem_clarity":2,"fight_selection":2}},
+        {"entity":"AOC","market_display":"14.6%","market_low":14.55,"market_high":14.55,"poll_display":"11.1% (Quantus)","poll_low":11.1,"poll_high":11.1,"vibes_dimensions":{"hope_story":3,"material_specificity":4,"authentic_longform":4,"problem_clarity":4,"fight_selection":4}},
+        {"entity":"Shapiro","market_display":"5.3%","market_low":5.25,"market_high":5.25,"poll_display":"7.1% (Quantus)","poll_low":7.1,"poll_high":7.1,"vibes_dimensions":{"hope_story":3,"material_specificity":3,"authentic_longform":2,"problem_clarity":3,"fight_selection":3}},
+        {"entity":"Buttigieg","market_display":"5.2%","market_low":5.15,"market_high":5.15,"poll_display":"12.9% (Quantus)","poll_low":12.9,"poll_high":12.9,"vibes_dimensions":{"hope_story":4,"material_specificity":3,"authentic_longform":4,"problem_clarity":4,"fight_selection":4}},
+        {"entity":"Pritzker","market_display":"0.9%","market_low":0.85,"market_high":0.85,"poll_display":"3%","poll_low":3,"poll_high":3,"vibes_dimensions":{"hope_story":3,"material_specificity":4,"authentic_longform":3,"problem_clarity":3,"fight_selection":4}},
+        {"entity":"Ossoff","market_display":"12.1%","market_low":12.05,"market_high":12.05,"poll_display":"1%","poll_low":1,"poll_high":1,"vibes_dimensions":{"hope_story":2,"material_specificity":2,"authentic_longform":2,"problem_clarity":3,"fight_selection":2}},
+        {"entity":"Moore","market_display":"1.4%","market_low":1.35,"market_high":1.35,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":4,"material_specificity":3,"authentic_longform":3,"problem_clarity":3,"fight_selection":3}},
+        {"entity":"Beshear","market_display":"2.1%","market_low":2.1,"market_high":2.1,"poll_display":"1%","poll_low":1,"poll_high":1,"vibes_dimensions":{"hope_story":4,"material_specificity":4,"authentic_longform":3,"problem_clarity":4,"fight_selection":3}},
+        {"entity":"Gallego","market_display":"0.6%","market_low":0.55,"market_high":0.55,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":4,"material_specificity":3,"authentic_longform":3,"problem_clarity":3,"fight_selection":4}},
+        {"entity":"Stein","market_display":"not listed","market_low":null,"market_high":null,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":3,"material_specificity":3,"authentic_longform":2,"problem_clarity":3,"fight_selection":3}},
+        {"entity":"Kelly","market_display":"1.0%","market_low":0.95,"market_high":0.95,"poll_display":"6%","poll_low":6,"poll_high":6,"vibes_dimensions":{"hope_story":3,"material_specificity":3,"authentic_longform":2,"problem_clarity":3,"fight_selection":2}},
+        {"entity":"Warnock","market_display":"0.6%","market_low":0.55,"market_high":0.55,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":4,"material_specificity":3,"authentic_longform":4,"problem_clarity":4,"fight_selection":3}},
+        {"entity":"Whitmer","market_display":"0.7%","market_low":0.65,"market_high":0.65,"poll_display":"4%","poll_low":4,"poll_high":4,"vibes_dimensions":{"hope_story":3,"material_specificity":3,"authentic_longform":3,"problem_clarity":4,"fight_selection":4}},
+        {"entity":"Slotkin","market_display":"not listed","market_low":null,"market_high":null,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":3,"material_specificity":3,"authentic_longform":3,"problem_clarity":3,"fight_selection":3}},
+        {"entity":"Murphy","market_display":"0.8%","market_low":0.75,"market_high":0.75,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":2,"material_specificity":3,"authentic_longform":3,"problem_clarity":4,"fight_selection":4}},
+        {"entity":"Polis","market_display":"0.7%","market_low":0.65,"market_high":0.65,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":3,"material_specificity":3,"authentic_longform":4,"problem_clarity":3,"fight_selection":3}},
+        {"entity":"Schatz","market_display":"not listed","market_low":null,"market_high":null,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":2,"material_specificity":3,"authentic_longform":2,"problem_clarity":3,"fight_selection":2}},
+        {"entity":"Booker","market_display":"0.8%","market_low":0.75,"market_high":0.75,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":3,"material_specificity":2,"authentic_longform":2,"problem_clarity":3,"fight_selection":3}},
+        {"entity":"Walz","market_display":"0.5%","market_low":0.45,"market_high":0.45,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":3,"material_specificity":3,"authentic_longform":4,"problem_clarity":3,"fight_selection":3}},
+        {"entity":"Cooper","market_display":"0.9%","market_low":0.85,"market_high":0.85,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":2,"material_specificity":3,"authentic_longform":2,"problem_clarity":3,"fight_selection":2}},
+        {"entity":"Cuban","market_display":"0.9%","market_low":0.85,"market_high":0.85,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":2,"material_specificity":3,"authentic_longform":4,"problem_clarity":3,"fight_selection":3}},
+        {"entity":"Emanuel","market_display":"1.9%","market_low":1.85,"market_high":1.85,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":1,"material_specificity":2,"authentic_longform":2,"problem_clarity":2,"fight_selection":2}},
+        {"entity":"Stephen A. Smith","market_display":"0.9%","market_low":0.85,"market_high":0.85,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":2,"material_specificity":1,"authentic_longform":4,"problem_clarity":2,"fight_selection":4}},
+        {"entity":"Vance","market_display":"41.9%","market_low":41.85,"market_high":41.85,"poll_display":"42.2% (Quantus)","poll_low":42.2,"poll_high":42.2,"party":"Republican","vibes_dimensions":{"hope_story":2,"material_specificity":3,"authentic_longform":3,"problem_clarity":4,"fight_selection":4}},
+        {"entity":"Rubio","market_display":"27.4%","market_low":27.35,"market_high":27.35,"poll_display":"25.9% (Quantus)","poll_low":25.9,"poll_high":25.9,"party":"Republican","vibes_dimensions":{"hope_story":3,"material_specificity":4,"authentic_longform":3,"problem_clarity":3,"fight_selection":3}},
+        {"entity":"DeSantis","market_display":"2.5%","market_low":2.45,"market_high":2.45,"poll_display":"8.7% (Quantus)","poll_low":8.7,"poll_high":8.7,"party":"Republican","vibes_dimensions":{"hope_story":2,"material_specificity":4,"authentic_longform":2,"problem_clarity":3,"fight_selection":3}},
+        {"entity":"Trump Jr.","market_display":"1.4%","market_low":1.35,"market_high":1.35,"poll_display":"14-15%","poll_low":14,"poll_high":15,"party":"Republican","vibes_dimensions":{"hope_story":2,"material_specificity":1,"authentic_longform":3,"problem_clarity":3,"fight_selection":4}},
+        {"entity":"Kennedy Jr.","market_display":"0.8%","market_low":0.75,"market_high":0.75,"poll_display":"3-4%","poll_low":3,"poll_high":4,"party":"Republican","vibes_dimensions":{"hope_story":2,"material_specificity":2,"authentic_longform":4,"problem_clarity":2,"fight_selection":2}},
+        {"entity":"Cruz","market_display":"1.0%","market_low":0.95,"market_high":0.95,"poll_display":"2-3%","poll_low":2,"poll_high":3,"party":"Republican","vibes_dimensions":{"hope_story":1,"material_specificity":3,"authentic_longform":2,"problem_clarity":3,"fight_selection":4}},
+        {"entity":"Haley","market_display":"0.7%","market_low":0.65,"market_high":0.65,"poll_display":"3-6%","poll_low":3,"poll_high":6,"party":"Republican","vibes_dimensions":{"hope_story":2,"material_specificity":3,"authentic_longform":2,"problem_clarity":3,"fight_selection":2}},
+        {"entity":"Ramaswamy","market_display":"1.2%","market_low":1.15,"market_high":1.15,"poll_display":"2-3%","poll_low":2,"poll_high":3,"party":"Republican","vibes_dimensions":{"hope_story":2,"material_specificity":3,"authentic_longform":4,"problem_clarity":3,"fight_selection":4}},
+        {"entity":"Tucker Carlson","market_display":"3.1%","market_low":3.05,"market_high":3.05,"poll_display":"2%","poll_low":2,"poll_high":2,"party":"Republican","vibes_dimensions":{"hope_story":2,"material_specificity":2,"authentic_longform":4,"problem_clarity":4,"fight_selection":4}},
+        {"entity":"Youngkin","market_display":"1.1%","market_low":1.05,"market_high":1.05,"poll_display":"1%","poll_low":1,"poll_high":1,"party":"Republican","vibes_dimensions":{"hope_story":3,"material_specificity":3,"authentic_longform":2,"problem_clarity":3,"fight_selection":2}}
       ]
     }
   ],
@@ -118,13 +118,13 @@
       "poll_low": 13.8,
       "poll_high": 13.8,
       "note": "Beat Mike Collins by ~18 in a Trump+2 state; post-midterm market favorite. Still says he isn't running.",
-      "vibes_rationale": "Calm and polished, but the national story and unscripted emotional texture are still thin.",
+      "vibes_rationale": "Elite fight-picker with a cinematic, clip-first campaign and a now-proven coalition story; the open question is long-form: he avoids unscripted podcasts, so the authorship test is still ahead of him.",
       "vibes_dimensions": {
-        "hope_story": 2,
+        "hope_story": 3,
         "material_specificity": 2,
         "authentic_longform": 2,
         "problem_clarity": 3,
-        "fight_selection": 2
+        "fight_selection": 4
       },
       "confidence": "medium",
       "evidence_notes": "Georgia Senate record; calm media presence; incumbent swing-state story.",
@@ -1189,13 +1189,13 @@
       "poll_low": 34.0,
       "poll_high": 34.0,
       "note": "Still the market favorite (35%), but the RCP polling average flipped to Rubio after the GOP's midterm losses.",
-      "vibes_rationale": "Authentic factional voice with a clear pugilist story, but broader optimism and coalition expansion remain weak points.",
+      "vibes_rationale": "Authentic factional voice with a clear pugilist story, but the post-midterm Iran wobble shows the limits of fighting his own principal; optimism and coalition expansion remain weak points.",
       "vibes_dimensions": {
         "hope_story": 2,
         "material_specificity": 3,
         "authentic_longform": 3,
         "problem_clarity": 4,
-        "fight_selection": 4
+        "fight_selection": 3
       },
       "confidence": "high",
       "evidence_notes": "Vice president; RNC finance role; early GOP polling lead in many averages; market favorite on nominee-specific pages.",
@@ -1279,13 +1279,13 @@
       "poll_low": 10.2,
       "poll_high": 10.2,
       "note": "Market has jumped from ~2.5% in July to ~16%, his best since the cycle began; low-double-digit polling.",
-      "vibes_rationale": "Material governing record is strong, but the 2024 campaign exposed warmth, long-form, and charisma limits.",
+      "vibes_rationale": "Materially specific and now credited with calling the war/gas-price problem before the wipeout; warmth and the national hope story are still the weak legs.",
       "vibes_dimensions": {
         "hope_story": 2,
         "material_specificity": 4,
-        "authentic_longform": 2,
+        "authentic_longform": 3,
         "problem_clarity": 3,
-        "fight_selection": 3
+        "fight_selection": 4
       },
       "confidence": "high",
       "evidence_notes": "Florida executive record; prior national campaign; single-digit but persistent market pricing.",
@@ -2321,5 +2321,80 @@
         "url": "https://www.notus.org/democrats/dnc-2028-calendar-rules-and-bylaws"
       }
     ]
-  }
+  },
+  "vibes_changes": [
+    {
+      "date": "2026-12-09",
+      "party": "Democratic",
+      "entity": "Ossoff",
+      "from": {
+        "hope_story": 2,
+        "material_specificity": 2,
+        "authentic_longform": 2,
+        "problem_clarity": 3,
+        "fight_selection": 2
+      },
+      "to": {
+        "hope_story": 3,
+        "material_specificity": 2,
+        "authentic_longform": 2,
+        "problem_clarity": 3,
+        "fight_selection": 4
+      },
+      "why": "Fight selection 2→4: chose and won the defining fights (‘Bury him’ directive, ‘notorious bigot’ framing of Collins, ‘roll that tape’ debate moment, unsparing Trump attacks). Hope story 2→3: ‘unity is possible … without sacrificing clarity’ victory framing backed by a cross-coalition 18-pt win. Long-form stays 2: he largely avoids long-form podcasts and his viral clips come from scripted rally speeches.",
+      "sources": [
+        "https://www.ajc.com/politics/2026/11/how-jon-ossoff-turned-the-tables-on-georgia-republicans/",
+        "https://www.vanityfair.com/story/jon-ossoff-short-form-vertical-video",
+        "https://electjon.com/jon-ossoffs-victory-speech-on-election-night/"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "party": "Republican",
+      "entity": "Vance",
+      "from": {
+        "hope_story": 2,
+        "material_specificity": 3,
+        "authentic_longform": 3,
+        "problem_clarity": 4,
+        "fight_selection": 4
+      },
+      "to": {
+        "hope_story": 2,
+        "material_specificity": 3,
+        "authentic_longform": 3,
+        "problem_clarity": 4,
+        "fight_selection": 3
+      },
+      "why": "Fight selection 4→3: publicly blamed the Iran war for the losses the day after the election (breaking with Trump's explanation), then went silent on Iran in later remarks. He opened the fight and then retreated from it.",
+      "sources": [
+        "https://www.washingtonpost.com/politics/2026/12/06/trump-vance-rubio-2028-republican-presidential-election/c865d0c8-f176-11f1-86fa-1c77a3d526b5_story.html",
+        "https://www.latintimes.com/vance-republicans-midterm-defeat-rubio-2028-race-602197"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "party": "Republican",
+      "entity": "DeSantis",
+      "from": {
+        "hope_story": 2,
+        "material_specificity": 4,
+        "authentic_longform": 2,
+        "problem_clarity": 3,
+        "fight_selection": 3
+      },
+      "to": {
+        "hope_story": 2,
+        "material_specificity": 4,
+        "authentic_longform": 3,
+        "problem_clarity": 3,
+        "fight_selection": 4
+      },
+      "why": "Fight selection 3→4: broke with the White House on the eve of the midterms, calling the Iran war a ‘big, big drag’ and saying Republicans who deny the gas-price hit are ‘gaslighting’ voters, and the results bore him out. Long-form 2→3: made the break candidly in an extended Stephen A. Smith SiriusXM conversation, not a scripted statement.",
+      "sources": [
+        "https://www.actionnetwork.com/politics/ron-desantis-2028-republican-nomination-odds",
+        "https://www.cnbc.com/2026/11/10/trump-vance-rubio-republican-desantis-midterms.html"
+      ]
+    }
+  ]
 }
