@@ -1513,6 +1513,11 @@
       .cmp-label { display: block; color: var(--muted); font-size: 9px; font-weight: 400; text-transform: uppercase; }
       .name .cmp-toggle { display: inline-block; margin: 0 0 0 10px; vertical-align: middle; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
     }
+    .vibes-log { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 6px; font: 12px/1.3 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .vibes-log a { color: var(--ink); font-weight: 700; }
+    .vibes-log span { color: var(--muted); }
+    .vibes-log span.up { color: var(--green); }
+    .vibes-log span.down { color: var(--red); }
   </style>
 </head>
 <body>
@@ -1576,6 +1581,7 @@
           <p class="small">This is not a competence or coalition-building score; those should mostly show up in polling and markets. It is a soft signal for what may become more visible as the primary heats up.</p>
           <p class="small">4 = natural carrier. 3 = credible with a weakness. 2 = partial fit. 1 = brand fights the thesis.</p>
         </div>
+        <div class="thesis" id="vibesLog"></div>
         <div class="thesis">
           <h2>Mention Test</h2>
           <p class="small">Manual captures label each mention as good, bad, neutral, or unclear, with source/ref kept next to the count. Good-mention share and volume are tracked separately.</p>
@@ -2272,6 +2278,27 @@
       render();
     }
 
+    function renderVibesLog() {
+      const host = document.getElementById("vibesLog");
+      const names = { hope_story: "Hope", material_specificity: "Material", authentic_longform: "Longform", problem_clarity: "Problem", fight_selection: "Fights" };
+      const items = (snapshot.vibes_changes || []).filter(item => (item.party || DEFAULT_PARTY) === activeParty);
+      if (!items.length) { host.innerHTML = ""; host.hidden = true; return; }
+      host.hidden = false;
+      const latest = items.reduce((m, item) => item.date > m ? item.date : m, "");
+      host.innerHTML = `
+        <h2>Recent Vibes Re-scores</h2>
+        <p class="small">${items.length} ${activeParty} re-score${items.length === 1 ? "" : "s"}, latest ${new Date(latest + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" })}. Open a candidate for the reasons and sources.</p>
+        <ul class="vibes-log">
+          ${items.slice().reverse().slice(0, 12).map(item => {
+            const keys = Object.keys(names).filter(key => item.from?.[key] !== item.to?.[key]);
+            const net = keys.reduce((sum, key) => sum + (item.to[key] - item.from[key]), 0);
+            const row = snapshot.rows.find(r => r.entity === item.entity && partyFor(r) === (item.party || DEFAULT_PARTY));
+            return `<li><a href="${row ? candidateUrl(row) : "#"}">${item.entity}</a> <span class="${net > 0 ? "up" : net < 0 ? "down" : ""}">${keys.map(key => `${names[key]} ${item.from[key]}→${item.to[key]}`).join(", ")}</span></li>`;
+          }).join("")}
+        </ul>
+      `;
+    }
+
     function renderPartyTabs() {
       const tabs = document.getElementById("partyTabs");
       tabs.innerHTML = "";
@@ -2751,8 +2778,17 @@
       });
     }
 
+    // Vibes lives on a 1–4 scale and moves in tenths; zoom the axis to the data so changes are visible.
+    function vibesScale(values) {
+      const vals = values.filter(v => v != null);
+      const lo = vals.length ? Math.min(...vals) : 1, hi = vals.length ? Math.max(...vals) : 4;
+      let min = Math.max(1, Math.floor((lo - 0.2) * 2) / 2), max = Math.min(4, Math.ceil((hi + 0.2) * 2) / 2);
+      if (max - min < 1) { if (max < 4) max = Math.min(4, min + 1); else min = max - 1; }
+      return { min, max, step: max - min <= 1.5 ? 0.25 : 0.5 };
+    }
+
     function niceScale(maxValue) {
-      if (chartMetric === "vibes_score") return { max: 4, step: 1 };
+      if (chartMetric === "vibes_score") return { min: 1, max: 4, step: 1 };
       const safe = Math.max(maxValue, chartMetric === "mention_volume" ? 5 : 4);
       const raw = safe / 4;
       const mag = 10 ** Math.floor(Math.log10(raw));
@@ -2808,16 +2844,17 @@
       const height = narrow ? 270 : 320;
       const plotW = width - pad.left - pad.right;
       const plotH = height - pad.top - pad.bottom;
-      const { max, step } = niceScale(Math.max(...series.flatMap(item => item.points.map(p => p.value))));
+      const allValues = series.flatMap(item => item.points.map(p => p.value));
+      const { min = 0, max, step } = chartMetric === "vibes_score" ? vibesScale(allValues) : niceScale(Math.max(...allValues));
       const x = t => n === 1 || tLast === tFirst ? pad.left + plotW / 2 : pad.left + (t - tFirst) / (tLast - tFirst) * plotW;
-      const y = v => pad.top + (1 - v / max) * plotH;
+      const y = v => pad.top + (1 - (v - min) / (max - min)) * plotH;
       let chartCursor = chartCursorKey == null ? n - 1 : snaps.findIndex(snap => snap.captured_at === chartCursorKey);
       if (chartCursor < 0) chartCursor = n - 1;
 
       const grid = [];
-      for (let v = 0; v <= max + 1e-9; v += step) {
+      for (let v = min; v <= max + 1e-9; v += step) {
         const gy = y(v);
-        const label = chartMetric === "vibes_score" ? v.toFixed(0) : chartMetric === "mention_volume" ? v.toFixed(0) : `${+v.toFixed(1)}%`;
+        const label = chartMetric === "vibes_score" ? (+v.toFixed(2)).toString() : chartMetric === "mention_volume" ? v.toFixed(0) : `${+v.toFixed(1)}%`;
         grid.push(`<line class="chart-grid" x1="${pad.left}" x2="${pad.left + plotW}" y1="${gy}" y2="${gy}"></line><text class="chart-axis" x="${pad.left - 6}" y="${gy + 3.5}" text-anchor="end">${label}</text>`);
       }
 
@@ -3040,12 +3077,12 @@
       const plotW = width - pad.left - pad.right;
       const plotH = height - pad.top - pad.bottom;
       const values = series.flatMap(sr => sr.points.map(p => p.value));
-      const { max, step } = scaleFor(metric, values.length ? Math.max(...values) : 4);
+      const { min = 0, max, step } = metric === "vibes_score" ? vibesScale(values) : scaleFor(metric, values.length ? Math.max(...values) : 4);
       const x = t => n === 1 || tLast === tFirst ? pad.left + plotW / 2 : pad.left + (t - tFirst) / (tLast - tFirst) * plotW;
-      const y = v => pad.top + (1 - v / max) * plotH;
+      const y = v => pad.top + (1 - (v - min) / (max - min)) * plotH;
       let out = "";
-      for (let v = 0; v <= max + 1e-9; v += step) {
-        const label = metric === "vibes_score" ? v.toFixed(0) : `${+v.toFixed(1)}%`;
+      for (let v = min; v <= max + 1e-9; v += step) {
+        const label = metric === "vibes_score" ? (+v.toFixed(2)).toString() : `${+v.toFixed(1)}%`;
         out += `<line class="chart-grid" x1="${pad.left}" x2="${pad.left + plotW}" y1="${y(v)}" y2="${y(v)}"></line><text class="chart-axis" x="${pad.left - 5}" y="${y(v) + 3.5}" text-anchor="end">${label}</text>`;
       }
       const tx = history.map(snap => x(+new Date(snap.captured_at)));
@@ -3244,6 +3281,7 @@
       renderEarlyCalendar();
       renderHistory(rows);
       renderCompare();
+      renderVibesLog();
       renderBoard(rows);
     }
 

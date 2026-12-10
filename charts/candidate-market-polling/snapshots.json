@@ -1,8 +1,8 @@
 {
   "schema": "candidate-market-polling-snapshot-v12",
-  "captured_at": "2026-12-08T12:45:00-06:00",
-  "market_source": "Polymarket Gamma API, 2026-12-08 ~12:45 CT (after AOC's Senate announcement); values are current Yes prices, rounded to one decimal for display. Empty duplicate markets are excluded.",
-  "poll_source": "RealClearPolling national primary averages (Democratic as of Nov 26, 2026; Republican as of Nov 20, 2026), as transcribed on Wikipedia. Candidates outside the average keep their prior stated observation.",
+  "captured_at": "2026-12-10T13:30:00-06:00",
+  "market_source": "Polymarket Gamma API, 2026-12-10 ~13:30 CT; values are current Yes prices, rounded to one decimal for display. Empty duplicate markets are excluded.",
+  "poll_source": "RealClearPolling national primary averages (Democratic as of Nov 26, 2026; Republican as of Nov 20, 2026), as transcribed on Wikipedia. Candidates outside the RCP average show their latest individual national poll, labelled by pollster and field dates (Prolific, Zogby, Emerson, Rainey Center).",
   "weight_profile": "hope_cycle",
   "vibes_formula_version": "vibes-v2-weight-profiles",
   "vibes_weight_profiles": {
@@ -22,7 +22,7 @@
     }
   },
   "topic": "2028 Democratic nominee candidate poll and market watch",
-  "source_note": "Seed snapshot transcribed from the image text shared in Discord #the-tide-pool. Corrected after audit: the source columns are Candidate / Markets / Polling / Read. V2 stores vibes ingredients and derives the displayed bar from weighted component scores. Catalyst notes added 2026-05-13 from Tide Pool discussion; they are qualitative watchpoints, not probability updates. V3 adds a manual mention-signal capture shape: good/bad/neutral/unclear counts, previous-week comparison, source mix, and example refs. Twitter/X is intentionally excluded unless a usable source is explicitly provided. V4 presents catalysts as a calendar/timeline surface with manual refresh cadence; scheduled automation is intentionally not wired yet. V5 adds a separate Republican tab with seeded GOP rows from current public polling/market references; GOP fields are intentionally marked lower-confidence where markets and polls disagree. V6 adds a Republican-only Trump endorsement chance field. V7 shifts that field away from polling weight and toward Trump relationship, loyalty, vindictiveness, surrogate behavior, and permission-structure evidence. V8 adds Democratic early-state calendar tracking for the live Midwest/South applicant pool with candidate boost/downgrade reads. V9 adds Stephen A. Smith as a Democratic long-shot media-celebrity row. V10 records the active Vibes weight profile and formula version so future snapshots can distinguish hope-cycle and referendum-cycle views. V11 refreshes every listed market value against the Polymarket API on 2026-07-15; the fresh Quantus ballot updates polling only for Harris, Newsom, Buttigieg, AOC, Shapiro, Vance, Rubio, and DeSantis. Other polling fields retain their prior stated observation rather than being presented as a new poll. Calendar addendum: on July 24 the DNC Rules and Bylaws Committee proposed a six-state Democratic early window; it awaits the full DNC vote August 13-15. V12 (Dec 8, 2026) is the post-midterm reset: archives the July 15 capture into history, refreshes every market against Polymarket and polling against the RCP averages, moves AOC to 'Out: Not Running' after her Senate announcement, promotes Ossoff to Tier 1, and adds El-Sayed, Khanna and Massie. The planned Aug. 18 baseline and Nov. 4-10 event read were missed; this capture stands in for both. Vibes scores and Trump endorsement estimates for existing rows are unchanged. Dec 9 addendum: vibes scores were re-scored for the first time since May (Ossoff, DeSantis, Vance; reasons and sources in vibes_changes); all other vibes scores were reviewed and kept. May and July history captures now carry the vibes ingredients as they stood at the time, so vibes trends are real.",
+  "source_note": "Seed snapshot transcribed from the image text shared in Discord #the-tide-pool. Corrected after audit: the source columns are Candidate / Markets / Polling / Read. V2 stores vibes ingredients and derives the displayed bar from weighted component scores. Catalyst notes added 2026-05-13 from Tide Pool discussion; they are qualitative watchpoints, not probability updates. V3 adds a manual mention-signal capture shape: good/bad/neutral/unclear counts, previous-week comparison, source mix, and example refs. Twitter/X is intentionally excluded unless a usable source is explicitly provided. V4 presents catalysts as a calendar/timeline surface with manual refresh cadence; scheduled automation is intentionally not wired yet. V5 adds a separate Republican tab with seeded GOP rows from current public polling/market references; GOP fields are intentionally marked lower-confidence where markets and polls disagree. V6 adds a Republican-only Trump endorsement chance field. V7 shifts that field away from polling weight and toward Trump relationship, loyalty, vindictiveness, surrogate behavior, and permission-structure evidence. V8 adds Democratic early-state calendar tracking for the live Midwest/South applicant pool with candidate boost/downgrade reads. V9 adds Stephen A. Smith as a Democratic long-shot media-celebrity row. V10 records the active Vibes weight profile and formula version so future snapshots can distinguish hope-cycle and referendum-cycle views. V11 refreshes every listed market value against the Polymarket API on 2026-07-15; the fresh Quantus ballot updates polling only for Harris, Newsom, Buttigieg, AOC, Shapiro, Vance, Rubio, and DeSantis. Other polling fields retain their prior stated observation rather than being presented as a new poll. Calendar addendum: on July 24 the DNC Rules and Bylaws Committee proposed a six-state Democratic early window; it awaits the full DNC vote August 13-15. V12 (Dec 8, 2026) is the post-midterm reset: archives the July 15 capture into history, refreshes every market against Polymarket and polling against the RCP averages, moves AOC to 'Out: Not Running' after her Senate announcement, promotes Ossoff to Tier 1, and adds El-Sayed, Khanna and Massie. The planned Aug. 18 baseline and Nov. 4-10 event read were missed; this capture stands in for both. Vibes scores and Trump endorsement estimates for existing rows are unchanged. Dec 9 addendum: vibes scores were re-scored for the first time since May (Ossoff, DeSantis, Vance; reasons and sources in vibes_changes); all other vibes scores were reviewed and kept. May and July history captures now carry the vibes ingredients as they stood at the time, so vibes trends are real. Dec 10 addendum: full vibes review of every row (18 re-scored, half points now allowed; reasons and sources in vibes_changes), Trump endorsement estimates refreshed for the post-midterm Trump–Vance strain, lower-tier polls filled from the latest individual polls, Whitmer, Haley and Kennedy Jr. moved to 'Out: Not Running' and Tucker Carlson to 'Out: Left GOP'. The current capture was updated in place.",
   "history": [
     {
       "captured_at": "2026-05-20T16:05:00-05:00",
@@ -53,16 +53,16 @@
         {"entity":"Cuban","market_display":"<1%","market_low":0,"market_high":1,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":3,"material_specificity":3,"authentic_longform":4,"problem_clarity":3,"fight_selection":3}},
         {"entity":"Emanuel","market_display":"<1%","market_low":0,"market_high":1,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":1,"material_specificity":2,"authentic_longform":2,"problem_clarity":2,"fight_selection":2}},
         {"entity":"Stephen A. Smith","market_display":"<1%","market_low":0,"market_high":1,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":2,"material_specificity":1,"authentic_longform":4,"problem_clarity":2,"fight_selection":4}},
-        {"entity":"Vance","party":"Republican","market_display":"34%","market_low":34,"market_high":34,"poll_display":"29.6-44.8%","poll_low":29.6,"poll_high":44.8,"vibes_dimensions":{"hope_story":2,"material_specificity":3,"authentic_longform":3,"problem_clarity":4,"fight_selection":4}},
-        {"entity":"Rubio","party":"Republican","market_display":"27-31%","market_low":27,"market_high":31,"poll_display":"14.1-45.4%","poll_low":14.1,"poll_high":45.4,"vibes_dimensions":{"hope_story":3,"material_specificity":4,"authentic_longform":3,"problem_clarity":3,"fight_selection":3}},
-        {"entity":"DeSantis","party":"Republican","market_display":"4-8%","market_low":4,"market_high":8,"poll_display":"8-11.2%","poll_low":8,"poll_high":11.2,"vibes_dimensions":{"hope_story":2,"material_specificity":4,"authentic_longform":2,"problem_clarity":3,"fight_selection":3}},
-        {"entity":"Trump Jr.","party":"Republican","market_display":"low single digits","market_low":1,"market_high":4,"poll_display":"14-15%","poll_low":14,"poll_high":15,"vibes_dimensions":{"hope_story":2,"material_specificity":1,"authentic_longform":3,"problem_clarity":3,"fight_selection":4}},
-        {"entity":"Kennedy Jr.","party":"Republican","market_display":"watch","market_low":null,"market_high":null,"poll_display":"3-4%","poll_low":3,"poll_high":4,"vibes_dimensions":{"hope_story":2,"material_specificity":2,"authentic_longform":4,"problem_clarity":2,"fight_selection":2}},
-        {"entity":"Cruz","party":"Republican","market_display":"watch","market_low":null,"market_high":null,"poll_display":"2-3%","poll_low":2,"poll_high":3,"vibes_dimensions":{"hope_story":1,"material_specificity":3,"authentic_longform":2,"problem_clarity":3,"fight_selection":4}},
-        {"entity":"Haley","party":"Republican","market_display":"watch","market_low":null,"market_high":null,"poll_display":"3-6%","poll_low":3,"poll_high":6,"vibes_dimensions":{"hope_story":2,"material_specificity":3,"authentic_longform":2,"problem_clarity":3,"fight_selection":2}},
-        {"entity":"Ramaswamy","party":"Republican","market_display":"watch","market_low":null,"market_high":null,"poll_display":"2-3%","poll_low":2,"poll_high":3,"vibes_dimensions":{"hope_story":2,"material_specificity":3,"authentic_longform":4,"problem_clarity":3,"fight_selection":4}},
-        {"entity":"Tucker Carlson","party":"Republican","market_display":"3-6%","market_low":3,"market_high":6,"poll_display":"2%","poll_low":2,"poll_high":2,"vibes_dimensions":{"hope_story":2,"material_specificity":2,"authentic_longform":4,"problem_clarity":4,"fight_selection":4}},
-        {"entity":"Youngkin","party":"Republican","market_display":"watch","market_low":null,"market_high":null,"poll_display":"1%","poll_low":1,"poll_high":1,"vibes_dimensions":{"hope_story":3,"material_specificity":3,"authentic_longform":2,"problem_clarity":3,"fight_selection":2}}
+        {"entity":"Vance","party":"Republican","market_display":"34%","market_low":34,"market_high":34,"poll_display":"29.6-44.8%","poll_low":29.6,"poll_high":44.8,"vibes_dimensions":{"hope_story":2,"material_specificity":3,"authentic_longform":3,"problem_clarity":4,"fight_selection":4},"trump_endorsement_chance":52},
+        {"entity":"Rubio","party":"Republican","market_display":"27-31%","market_low":27,"market_high":31,"poll_display":"14.1-45.4%","poll_low":14.1,"poll_high":45.4,"vibes_dimensions":{"hope_story":3,"material_specificity":4,"authentic_longform":3,"problem_clarity":3,"fight_selection":3},"trump_endorsement_chance":29},
+        {"entity":"DeSantis","party":"Republican","market_display":"4-8%","market_low":4,"market_high":8,"poll_display":"8-11.2%","poll_low":8,"poll_high":11.2,"vibes_dimensions":{"hope_story":2,"material_specificity":4,"authentic_longform":2,"problem_clarity":3,"fight_selection":3},"trump_endorsement_chance":0.5},
+        {"entity":"Trump Jr.","party":"Republican","market_display":"low single digits","market_low":1,"market_high":4,"poll_display":"14-15%","poll_low":14,"poll_high":15,"vibes_dimensions":{"hope_story":2,"material_specificity":1,"authentic_longform":3,"problem_clarity":3,"fight_selection":4},"trump_endorsement_chance":7},
+        {"entity":"Kennedy Jr.","party":"Republican","market_display":"watch","market_low":null,"market_high":null,"poll_display":"3-4%","poll_low":3,"poll_high":4,"vibes_dimensions":{"hope_story":2,"material_specificity":2,"authentic_longform":4,"problem_clarity":2,"fight_selection":2},"trump_endorsement_chance":2},
+        {"entity":"Cruz","party":"Republican","market_display":"watch","market_low":null,"market_high":null,"poll_display":"2-3%","poll_low":2,"poll_high":3,"vibes_dimensions":{"hope_story":1,"material_specificity":3,"authentic_longform":2,"problem_clarity":3,"fight_selection":4},"trump_endorsement_chance":2},
+        {"entity":"Haley","party":"Republican","market_display":"watch","market_low":null,"market_high":null,"poll_display":"3-6%","poll_low":3,"poll_high":6,"vibes_dimensions":{"hope_story":2,"material_specificity":3,"authentic_longform":2,"problem_clarity":3,"fight_selection":2},"trump_endorsement_chance":0.5},
+        {"entity":"Ramaswamy","party":"Republican","market_display":"watch","market_low":null,"market_high":null,"poll_display":"2-3%","poll_low":2,"poll_high":3,"vibes_dimensions":{"hope_story":2,"material_specificity":3,"authentic_longform":4,"problem_clarity":3,"fight_selection":4},"trump_endorsement_chance":4},
+        {"entity":"Tucker Carlson","party":"Republican","market_display":"3-6%","market_low":3,"market_high":6,"poll_display":"2%","poll_low":2,"poll_high":2,"vibes_dimensions":{"hope_story":2,"material_specificity":2,"authentic_longform":4,"problem_clarity":4,"fight_selection":4},"trump_endorsement_chance":1},
+        {"entity":"Youngkin","party":"Republican","market_display":"watch","market_low":null,"market_high":null,"poll_display":"1%","poll_low":1,"poll_high":1,"vibes_dimensions":{"hope_story":3,"material_specificity":3,"authentic_longform":2,"problem_clarity":3,"fight_selection":2},"trump_endorsement_chance":1}
       ]
     },
     {
@@ -94,16 +94,16 @@
         {"entity":"Cuban","market_display":"0.9%","market_low":0.85,"market_high":0.85,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":2,"material_specificity":3,"authentic_longform":4,"problem_clarity":3,"fight_selection":3}},
         {"entity":"Emanuel","market_display":"1.9%","market_low":1.85,"market_high":1.85,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":1,"material_specificity":2,"authentic_longform":2,"problem_clarity":2,"fight_selection":2}},
         {"entity":"Stephen A. Smith","market_display":"0.9%","market_low":0.85,"market_high":0.85,"poll_display":"unknown","poll_low":null,"poll_high":null,"vibes_dimensions":{"hope_story":2,"material_specificity":1,"authentic_longform":4,"problem_clarity":2,"fight_selection":4}},
-        {"entity":"Vance","market_display":"41.9%","market_low":41.85,"market_high":41.85,"poll_display":"42.2% (Quantus)","poll_low":42.2,"poll_high":42.2,"party":"Republican","vibes_dimensions":{"hope_story":2,"material_specificity":3,"authentic_longform":3,"problem_clarity":4,"fight_selection":4}},
-        {"entity":"Rubio","market_display":"27.4%","market_low":27.35,"market_high":27.35,"poll_display":"25.9% (Quantus)","poll_low":25.9,"poll_high":25.9,"party":"Republican","vibes_dimensions":{"hope_story":3,"material_specificity":4,"authentic_longform":3,"problem_clarity":3,"fight_selection":3}},
-        {"entity":"DeSantis","market_display":"2.5%","market_low":2.45,"market_high":2.45,"poll_display":"8.7% (Quantus)","poll_low":8.7,"poll_high":8.7,"party":"Republican","vibes_dimensions":{"hope_story":2,"material_specificity":4,"authentic_longform":2,"problem_clarity":3,"fight_selection":3}},
-        {"entity":"Trump Jr.","market_display":"1.4%","market_low":1.35,"market_high":1.35,"poll_display":"14-15%","poll_low":14,"poll_high":15,"party":"Republican","vibes_dimensions":{"hope_story":2,"material_specificity":1,"authentic_longform":3,"problem_clarity":3,"fight_selection":4}},
-        {"entity":"Kennedy Jr.","market_display":"0.8%","market_low":0.75,"market_high":0.75,"poll_display":"3-4%","poll_low":3,"poll_high":4,"party":"Republican","vibes_dimensions":{"hope_story":2,"material_specificity":2,"authentic_longform":4,"problem_clarity":2,"fight_selection":2}},
-        {"entity":"Cruz","market_display":"1.0%","market_low":0.95,"market_high":0.95,"poll_display":"2-3%","poll_low":2,"poll_high":3,"party":"Republican","vibes_dimensions":{"hope_story":1,"material_specificity":3,"authentic_longform":2,"problem_clarity":3,"fight_selection":4}},
-        {"entity":"Haley","market_display":"0.7%","market_low":0.65,"market_high":0.65,"poll_display":"3-6%","poll_low":3,"poll_high":6,"party":"Republican","vibes_dimensions":{"hope_story":2,"material_specificity":3,"authentic_longform":2,"problem_clarity":3,"fight_selection":2}},
-        {"entity":"Ramaswamy","market_display":"1.2%","market_low":1.15,"market_high":1.15,"poll_display":"2-3%","poll_low":2,"poll_high":3,"party":"Republican","vibes_dimensions":{"hope_story":2,"material_specificity":3,"authentic_longform":4,"problem_clarity":3,"fight_selection":4}},
-        {"entity":"Tucker Carlson","market_display":"3.1%","market_low":3.05,"market_high":3.05,"poll_display":"2%","poll_low":2,"poll_high":2,"party":"Republican","vibes_dimensions":{"hope_story":2,"material_specificity":2,"authentic_longform":4,"problem_clarity":4,"fight_selection":4}},
-        {"entity":"Youngkin","market_display":"1.1%","market_low":1.05,"market_high":1.05,"poll_display":"1%","poll_low":1,"poll_high":1,"party":"Republican","vibes_dimensions":{"hope_story":3,"material_specificity":3,"authentic_longform":2,"problem_clarity":3,"fight_selection":2}}
+        {"entity":"Vance","market_display":"41.9%","market_low":41.85,"market_high":41.85,"poll_display":"42.2% (Quantus)","poll_low":42.2,"poll_high":42.2,"party":"Republican","vibes_dimensions":{"hope_story":2,"material_specificity":3,"authentic_longform":3,"problem_clarity":4,"fight_selection":4},"trump_endorsement_chance":52},
+        {"entity":"Rubio","market_display":"27.4%","market_low":27.35,"market_high":27.35,"poll_display":"25.9% (Quantus)","poll_low":25.9,"poll_high":25.9,"party":"Republican","vibes_dimensions":{"hope_story":3,"material_specificity":4,"authentic_longform":3,"problem_clarity":3,"fight_selection":3},"trump_endorsement_chance":29},
+        {"entity":"DeSantis","market_display":"2.5%","market_low":2.45,"market_high":2.45,"poll_display":"8.7% (Quantus)","poll_low":8.7,"poll_high":8.7,"party":"Republican","vibes_dimensions":{"hope_story":2,"material_specificity":4,"authentic_longform":2,"problem_clarity":3,"fight_selection":3},"trump_endorsement_chance":0.5},
+        {"entity":"Trump Jr.","market_display":"1.4%","market_low":1.35,"market_high":1.35,"poll_display":"14-15%","poll_low":14,"poll_high":15,"party":"Republican","vibes_dimensions":{"hope_story":2,"material_specificity":1,"authentic_longform":3,"problem_clarity":3,"fight_selection":4},"trump_endorsement_chance":7},
+        {"entity":"Kennedy Jr.","market_display":"0.8%","market_low":0.75,"market_high":0.75,"poll_display":"3-4%","poll_low":3,"poll_high":4,"party":"Republican","vibes_dimensions":{"hope_story":2,"material_specificity":2,"authentic_longform":4,"problem_clarity":2,"fight_selection":2},"trump_endorsement_chance":2},
+        {"entity":"Cruz","market_display":"1.0%","market_low":0.95,"market_high":0.95,"poll_display":"2-3%","poll_low":2,"poll_high":3,"party":"Republican","vibes_dimensions":{"hope_story":1,"material_specificity":3,"authentic_longform":2,"problem_clarity":3,"fight_selection":4},"trump_endorsement_chance":2},
+        {"entity":"Haley","market_display":"0.7%","market_low":0.65,"market_high":0.65,"poll_display":"3-6%","poll_low":3,"poll_high":6,"party":"Republican","vibes_dimensions":{"hope_story":2,"material_specificity":3,"authentic_longform":2,"problem_clarity":3,"fight_selection":2},"trump_endorsement_chance":0.5},
+        {"entity":"Ramaswamy","market_display":"1.2%","market_low":1.15,"market_high":1.15,"poll_display":"2-3%","poll_low":2,"poll_high":3,"party":"Republican","vibes_dimensions":{"hope_story":2,"material_specificity":3,"authentic_longform":4,"problem_clarity":3,"fight_selection":4},"trump_endorsement_chance":4},
+        {"entity":"Tucker Carlson","market_display":"3.1%","market_low":3.05,"market_high":3.05,"poll_display":"2%","poll_low":2,"poll_high":2,"party":"Republican","vibes_dimensions":{"hope_story":2,"material_specificity":2,"authentic_longform":4,"problem_clarity":4,"fight_selection":4},"trump_endorsement_chance":1},
+        {"entity":"Youngkin","market_display":"1.1%","market_low":1.05,"market_high":1.05,"poll_display":"1%","poll_low":1,"poll_high":1,"party":"Republican","vibes_dimensions":{"hope_story":3,"material_specificity":3,"authentic_longform":2,"problem_clarity":3,"fight_selection":2},"trump_endorsement_chance":1}
       ]
     }
   ],
@@ -111,9 +111,9 @@
     {
       "tier": "Tier 1: Frontrunners",
       "entity": "Ossoff",
-      "market_display": "23.6%",
-      "market_low": 23.65,
-      "market_high": 23.65,
+      "market_display": "22.6%",
+      "market_low": 22.55,
+      "market_high": 22.55,
       "poll_display": "13.8% (RCP avg)",
       "poll_low": 13.8,
       "poll_high": 13.8,
@@ -152,18 +152,18 @@
     {
       "tier": "Tier 1: Frontrunners",
       "entity": "Newsom",
-      "market_display": "11.3%",
-      "market_low": 11.3,
-      "market_high": 11.3,
+      "market_display": "11.4%",
+      "market_low": 11.45,
+      "market_high": 11.45,
       "poll_display": "13.0% (RCP avg)",
       "poll_low": 13.0,
       "poll_high": 13.0,
       "note": "Leaves office in January (Becerra elected to succeed him); market has roughly halved since July as Ossoff took the frontrunner slot.",
-      "vibes_rationale": "Technically skilled, but the polish cracks under sustained exposure and the positive story reads PR-shaped.",
+      "vibes_rationale": "Most-exposed Democrat, a bit less synthetic in candid long-form; death-sentence commutations and Prop 40 opposition pull fight selection in opposite directions.",
       "vibes_dimensions": {
         "hope_story": 2,
         "material_specificity": 3,
-        "authentic_longform": 1,
+        "authentic_longform": 1.5,
         "problem_clarity": 2,
         "fight_selection": 2
       },
@@ -194,9 +194,9 @@
       "tier": "Tier 1: Frontrunners",
       "entity": "Harris",
       "mention_test_seed": true,
-      "market_display": "7.3%",
-      "market_low": 7.3,
-      "market_high": 7.3,
+      "market_display": "6.8%",
+      "market_low": 6.85,
+      "market_high": 6.85,
       "poll_display": "20.0% (RCP avg)",
       "poll_low": 20.0,
       "poll_high": 20.0,
@@ -235,17 +235,17 @@
     {
       "tier": "Tier 2: Serious Contenders",
       "entity": "Shapiro",
-      "market_display": "5.8%",
-      "market_low": 5.75,
-      "market_high": 5.75,
+      "market_display": "5.7%",
+      "market_low": 5.65,
+      "market_high": 5.65,
       "poll_display": "4.0% (RCP avg)",
       "poll_low": 4.0,
       "poll_high": 4.0,
       "note": "Won reelection 60-38 (+22) and a first Democratic PA trifecta in 33 years; the Rust Belt electability case got stronger, but the bump hasn't shown up in polls.",
-      "vibes_rationale": "Competent patriotic-repair lane with Rust Belt discipline; warmth and long-form ease are less proven nationally.",
+      "vibes_rationale": "22-point reelection and the cost-of-power fight strengthen the competent-repair lane; long-form stays hedged.",
       "vibes_dimensions": {
         "hope_story": 3,
-        "material_specificity": 3,
+        "material_specificity": 3.5,
         "authentic_longform": 2,
         "problem_clarity": 3,
         "fight_selection": 3
@@ -276,9 +276,9 @@
     {
       "tier": "Tier 2: Serious Contenders",
       "entity": "Buttigieg",
-      "market_display": "8.2%",
-      "market_low": 8.25,
-      "market_high": 8.25,
+      "market_display": "8.8%",
+      "market_low": 8.85,
+      "market_high": 8.85,
       "poll_display": "13.0% (RCP avg)",
       "poll_low": 13.0,
       "poll_high": 13.0,
@@ -317,9 +317,9 @@
     {
       "tier": "Tier 2: Serious Contenders",
       "entity": "Pritzker",
-      "market_display": "2.8%",
-      "market_low": 2.8,
-      "market_high": 2.8,
+      "market_display": "3.0%",
+      "market_low": 3.05,
+      "market_high": 3.05,
       "poll_display": "3.0% (RCP avg)",
       "poll_low": 3.0,
       "poll_high": 3.0,
@@ -358,18 +358,18 @@
     {
       "tier": "Tier 3: Underpriced, Right Profile",
       "entity": "Moore",
-      "market_display": "2.4%",
-      "market_low": 2.35,
-      "market_high": 2.35,
-      "poll_display": "unknown",
-      "poll_low": null,
-      "poll_high": null,
+      "market_display": "2.1%",
+      "market_low": 2.15,
+      "market_high": 2.15,
+      "poll_display": "0.5% (Prolific, Nov 30–Dec 1)",
+      "poll_low": 0.5,
+      "poll_high": 0.5,
       "note": "Won reelection with ~64%; SC-first calendar still fits, but market hasn't moved.",
-      "vibes_rationale": "Service biography, tone, and material story fit the thesis; long-form proof is thinner, but the signals are strong.",
+      "vibes_rationale": "Biography-driven hope story survives a resounding reelection, but his first unscripted test and the full-term walk-back dent authenticity.",
       "vibes_dimensions": {
         "hope_story": 4,
         "material_specificity": 3,
-        "authentic_longform": 3,
+        "authentic_longform": 2.5,
         "problem_clarity": 3,
         "fight_selection": 3
       },
@@ -401,17 +401,17 @@
       "entity": "Beshear",
       "mention_test_seed": true,
       "market_display": "3.5%",
-      "market_low": 3.45,
-      "market_high": 3.45,
+      "market_low": 3.5,
+      "market_high": 3.5,
       "poll_display": "3.0% (RCP avg)",
       "poll_low": 3.0,
       "poll_high": 3.0,
       "note": "Two-term KY gov, southern, religious, moderate; fits the post-2024 candidate-shape argument.",
-      "vibes_rationale": "Red-state crisis governing gives him competence, decency, specificity, and low-key authentic hope.",
+      "vibes_rationale": "Decency-and-healing story with a red-state record, now backed by a book tour's worth of long-form reps; newest fights are intra-party.",
       "vibes_dimensions": {
         "hope_story": 4,
         "material_specificity": 4,
-        "authentic_longform": 3,
+        "authentic_longform": 3.5,
         "problem_clarity": 4,
         "fight_selection": 3
       },
@@ -441,17 +441,17 @@
     {
       "tier": "Tier 3: Underpriced, Right Profile",
       "entity": "Gallego",
-      "market_display": "0.5%",
-      "market_low": 0.45,
-      "market_high": 0.45,
-      "poll_display": "unknown",
-      "poll_low": null,
-      "poll_high": null,
+      "market_display": "0.6%",
+      "market_low": 0.6,
+      "market_high": 0.6,
+      "poll_display": "0% (Rainey, Nov 8–12)",
+      "poll_low": 0,
+      "poll_high": 0,
       "note": "AZ senator, Marine combat vet, Latino, strong 2024 ticket-split overperformance.",
-      "vibes_rationale": "Marine vet origin story, swing-state proof, and fight-without-ideology coding make the profile unusually complete.",
+      "vibes_rationale": "Policy got sharper (32-page economic plan, AI/data-center jobs), but a summer of judgment stories dulled the clean Marine/swing-state hope story.",
       "vibes_dimensions": {
-        "hope_story": 4,
-        "material_specificity": 3,
+        "hope_story": 3.5,
+        "material_specificity": 3.5,
         "authentic_longform": 3,
         "problem_clarity": 3,
         "fight_selection": 4
@@ -524,20 +524,20 @@
       "tier": "Tier 3: Underpriced, Right Profile",
       "entity": "Kelly",
       "mention_test_seed": true,
-      "market_display": "2.0%",
-      "market_low": 2.05,
-      "market_high": 2.05,
+      "market_display": "2.2%",
+      "market_low": 2.25,
+      "market_high": 2.25,
       "poll_display": "5.5% (RCP avg)",
       "poll_low": 5.5,
       "poll_high": 5.5,
       "note": "AZ senator, ex-astronaut, ex-Navy, Giffords; clean competent-adult template, low ambition signal.",
-      "vibes_rationale": "Competent patriotic adult template with broad appeal, but he has not shown much appetite for narrative politics.",
+      "vibes_rationale": "Now has a signature fight he's seeing through (Hegseth retaliation, veterans' speech); long-form still only adequate.",
       "vibes_dimensions": {
         "hope_story": 3,
         "material_specificity": 3,
         "authentic_longform": 2,
         "problem_clarity": 3,
-        "fight_selection": 2
+        "fight_selection": 2.5
       },
       "confidence": "medium",
       "evidence_notes": "Arizona Senate record; Navy/astronaut biography; broad competence brand.",
@@ -565,12 +565,12 @@
     {
       "tier": "Tier 3: Underpriced, Right Profile",
       "entity": "Warnock",
-      "market_display": "4.3%",
-      "market_low": 4.35,
-      "market_high": 4.35,
-      "poll_display": "unknown",
-      "poll_low": null,
-      "poll_high": null,
+      "market_display": "4.8%",
+      "market_low": 4.85,
+      "market_high": 4.85,
+      "poll_display": "0.8% (Prolific, Nov 30–Dec 1)",
+      "poll_low": 0.8,
+      "poll_high": 0.8,
       "note": "Market up to ~4% on the SC-first calendar and the Georgia Democratic sweep, though he barely registers in polls.",
       "vibes_rationale": "Natural moral-patriotic storyteller who can name pain without sounding small or synthetic.",
       "vibes_dimensions": {
@@ -605,62 +605,21 @@
     },
     {
       "tier": "Tier 4: Dark Horses & Wild Cards",
-      "entity": "Whitmer",
+      "entity": "Slotkin",
       "market_display": "0.7%",
       "market_low": 0.65,
       "market_high": 0.65,
-      "poll_display": "4%",
-      "poll_low": 4,
-      "poll_high": 4,
-      "note": "MI gov, strong Electoral College math; stock has slipped and gender handwringing weighs on the read.",
-      "vibes_rationale": "Lived threat, executive record, and fight-picking are real; the story has not fully translated beyond Michigan.",
-      "vibes_dimensions": {
-        "hope_story": 3,
-        "material_specificity": 3,
-        "authentic_longform": 3,
-        "problem_clarity": 4,
-        "fight_selection": 4
-      },
-      "confidence": "high",
-      "evidence_notes": "Michigan executive record; post-kidnapping threat history; national surrogate role.",
-      "liability_notes": "Stock has slipped; gender handwringing; story not fully translated beyond Michigan.",
-      "catalyst_note": "Michigan 2026 results, whether Michigan keeps early-calendar leverage, and whether she turns post-governor status into a future-party tour.",
-      "mention_signal": {
-        "current": {
-          "good": null,
-          "bad": null,
-          "neutral": null,
-          "unclear": null
-        },
-        "previous": {
-          "good": null,
-          "bad": null,
-          "neutral": null,
-          "unclear": null
-        },
-        "sources": [],
-        "examples": [],
-        "confidence": "pending",
-        "note": "Manual mention capture pending."
-      }
-    },
-    {
-      "tier": "Tier 4: Dark Horses & Wild Cards",
-      "entity": "Slotkin",
-      "market_display": "0.9%",
-      "market_low": 0.9,
-      "market_high": 0.9,
       "poll_display": "unknown",
       "poll_low": null,
       "poll_high": null,
       "note": "MI senator, ex-CIA, security-credentialed moderate; pure dark horse.",
-      "vibes_rationale": "CIA-pragmatist-moderate profile is authentic and materially specific, but the positive vision is still unfinished.",
+      "vibes_rationale": "Moved to 'seriously considering' with a concrete AI plan and a fight-versus-flight accountability frame; positive vision still leans on the middle-class framing.",
       "vibes_dimensions": {
         "hope_story": 3,
-        "material_specificity": 3,
+        "material_specificity": 3.5,
         "authentic_longform": 3,
         "problem_clarity": 3,
-        "fight_selection": 3
+        "fight_selection": 3.5
       },
       "confidence": "low",
       "evidence_notes": "Michigan Senate win; national-security biography; moderate pragmatist brand.",
@@ -691,9 +650,9 @@
       "market_display": "0.1%",
       "market_low": 0.15,
       "market_high": 0.15,
-      "poll_display": "unknown",
-      "poll_low": null,
-      "poll_high": null,
+      "poll_display": "0% (Rainey, Nov 8–12)",
+      "poll_low": 0,
+      "poll_high": 0,
       "note": "CT senator with aggressive post-2024 fight-harder messaging.",
       "vibes_rationale": "Fight-picking is strong, but the positive story is weak and the style can read sermonic.",
       "vibes_dimensions": {
@@ -736,13 +695,13 @@
       "poll_low": null,
       "poll_high": null,
       "note": "CO gov, term-limited in 2026, anti-orthodoxy moderate-libertarian Democrat, out gay.",
-      "vibes_rationale": "Independent, relaxed, and anti-orthodox enough for long-form appeal; national emotional story is fuzzy.",
+      "vibes_rationale": "Relaxed, anti-orthodox long-form talker, but the Tina Peters commutation under Trump pressure is a well-sourced fight-selection failure.",
       "vibes_dimensions": {
         "hope_story": 3,
         "material_specificity": 3,
         "authentic_longform": 4,
         "problem_clarity": 3,
-        "fight_selection": 3
+        "fight_selection": 2
       },
       "confidence": "medium",
       "evidence_notes": "Colorado executive record; anti-orthodoxy positioning; relaxed media style.",
@@ -777,12 +736,12 @@
       "poll_low": null,
       "poll_high": null,
       "note": "HI senator, smart progressive policy profile, low national profile.",
-      "vibes_rationale": "Smart and humane policy voice, but low-profile Senate affect does not yet carry the thesis.",
+      "vibes_rationale": "Senate-leadership trajectory, not 2028; sharper costs-plus-corruption problem framing, national story untested.",
       "vibes_dimensions": {
         "hope_story": 2,
         "material_specificity": 3,
         "authentic_longform": 2,
-        "problem_clarity": 3,
+        "problem_clarity": 3.5,
         "fight_selection": 2
       },
       "confidence": "low",
@@ -812,13 +771,13 @@
       "tier": "Tier 4: Dark Horses & Wild Cards",
       "entity": "El-Sayed",
       "note": "Michigan senator-elect (first Muslim U.S. senator); the left's most-discussed heir now that AOC is out.",
-      "vibes_rationale": "Physician/public-health populist with a very specific Medicare-for-All story and strong long-form reps; the national hope story is untested, and the Gaza fight helps in the primary but cuts both ways.",
+      "vibes_rationale": "Proven Michigan win on an explicitly progressive platform, strong long-form reps, and fights he picked (AIPAC, Schumer) and won; risk is the 'too extreme' read in VoteCast.",
       "vibes_dimensions": {
-        "hope_story": 3,
+        "hope_story": 3.5,
         "material_specificity": 4,
         "authentic_longform": 4,
         "problem_clarity": 4,
-        "fight_selection": 3
+        "fight_selection": 3.5
       },
       "confidence": "low",
       "evidence_notes": "Won the open Michigan Senate seat Nov 3, 2026 on an explicitly progressive platform; podcasts and long-form interviews; 2018 MI governor primary run.",
@@ -842,12 +801,12 @@
         "confidence": "pending",
         "note": "Manual mention capture pending."
       },
-      "market_display": "3.9%",
-      "market_low": 3.85,
-      "market_high": 3.85,
-      "poll_display": "unknown",
-      "poll_low": null,
-      "poll_high": null
+      "market_display": "2.0%",
+      "market_low": 2.0,
+      "market_high": 2.0,
+      "poll_display": "0.8% (Emerson open-ended, Nov 14–16)",
+      "poll_low": 0.8,
+      "poll_high": 0.8
     },
     {
       "tier": "Tier 4: Dark Horses & Wild Cards",
@@ -883,12 +842,12 @@
         "confidence": "pending",
         "note": "Manual mention capture pending."
       },
-      "market_display": "2.7%",
-      "market_low": 2.7,
-      "market_high": 2.7,
-      "poll_display": "unknown",
-      "poll_low": null,
-      "poll_high": null
+      "market_display": "2.8%",
+      "market_low": 2.75,
+      "market_high": 2.75,
+      "poll_display": "0.7% (Zogby, Dec 1–2)",
+      "poll_low": 0.7,
+      "poll_high": 0.7
     },
     {
       "tier": "Tier 5: Bench & Long Shots",
@@ -1017,20 +976,20 @@
     {
       "tier": "Tier 5: Bench & Long Shots",
       "entity": "Cuban",
-      "market_display": "0.3%",
-      "market_low": 0.35,
-      "market_high": 0.35,
-      "poll_display": "unknown",
-      "poll_low": null,
-      "poll_high": null,
+      "market_display": "0.5%",
+      "market_low": 0.5,
+      "market_high": 0.5,
+      "poll_display": "1% (Rainey, Nov 8–12)",
+      "poll_low": 1,
+      "poll_high": 1,
       "note": "Businessman-celebrity outsider lane; credible for the genre but still longshot.",
-      "vibes_rationale": "Excellent long-form authenticity and material business language, but office ambition and primary trust are real questions.",
+      "vibes_rationale": "Long-form authentic and concrete on drug prices, but floating a Republican run and aiming at the Democratic left undercuts him as a Democratic vibes carrier.",
       "vibes_dimensions": {
         "hope_story": 2,
         "material_specificity": 3,
         "authentic_longform": 4,
         "problem_clarity": 3,
-        "fight_selection": 3
+        "fight_selection": 2.5
       },
       "confidence": "medium",
       "evidence_notes": "Long-form business/media presence; outsider brand; consumer/business specificity.",
@@ -1059,18 +1018,18 @@
       "tier": "Tier 5: Bench & Long Shots",
       "entity": "Emanuel",
       "market_display": "1.4%",
-      "market_low": 1.35,
-      "market_high": 1.35,
-      "poll_display": "unknown",
-      "poll_low": null,
-      "poll_high": null,
+      "market_low": 1.45,
+      "market_high": 1.45,
+      "poll_display": "1% (Rainey, Nov 8–12)",
+      "poll_low": 1,
+      "poll_high": 1,
       "note": "Reportedly gearing up; probably not viable but reliably appears on lists.",
-      "vibes_rationale": "Authentic about who he is, unfortunately; old-war-room insider is wrong for the moment.",
+      "vibes_rationale": "Moved from war-room posture to a quotable corruption-plus-$20-wage pitch, but the brand is still old-guard and picks fights with his own party's voters.",
       "vibes_dimensions": {
         "hope_story": 1,
-        "material_specificity": 2,
+        "material_specificity": 2.5,
         "authentic_longform": 2,
-        "problem_clarity": 2,
+        "problem_clarity": 2.5,
         "fight_selection": 2
       },
       "confidence": "high",
@@ -1102,17 +1061,17 @@
       "market_display": "0.1%",
       "market_low": 0.15,
       "market_high": 0.15,
-      "poll_display": "unknown",
-      "poll_low": null,
-      "poll_high": null,
+      "poll_display": "1% (Rainey, Nov 8–12)",
+      "poll_low": 1,
+      "poll_high": 1,
       "note": "ESPN/media personality floating political interest; name ID and combat-media skill, but no party or governing base.",
-      "vibes_rationale": "High-filter media combat and authentic voice, but the positive governing story and policy specificity are thin.",
+      "vibes_rationale": "Voice survives long-form, but a soft Trump interview and 'never running' weaken the fight-picker claim; still thin on policy.",
       "vibes_dimensions": {
         "hope_story": 2,
         "material_specificity": 1,
         "authentic_longform": 4,
         "problem_clarity": 2,
-        "fight_selection": 4
+        "fight_selection": 3.5
       },
       "confidence": "low",
       "evidence_notes": "Large media platform; repeated public political commentary; outsider celebrity profile.",
@@ -1139,10 +1098,51 @@
     },
     {
       "tier": "Out: Not Running",
+      "entity": "Whitmer",
+      "market_display": "0.7%",
+      "market_low": 0.65,
+      "market_high": 0.65,
+      "poll_display": "0.5% (Prolific, Nov 30–Dec 1)",
+      "poll_low": 0.5,
+      "poll_high": 0.5,
+      "note": "Ruled out 2028 'full stop' in an AP interview published Dec 10, 2026; kept on the board as the Michigan-governor reference.",
+      "vibes_rationale": "Out for 2028 (AP, Dec 10). Problem clarity and executive record intact, but the cooperate-with-Trump legacy frame and Mackinac flip dent fight and authenticity.",
+      "vibes_dimensions": {
+        "hope_story": 3,
+        "material_specificity": 3,
+        "authentic_longform": 2.5,
+        "problem_clarity": 4,
+        "fight_selection": 3.5
+      },
+      "confidence": "high",
+      "evidence_notes": "Michigan executive record; post-kidnapping threat history; national surrogate role.",
+      "liability_notes": "Stock has slipped; gender handwringing; story not fully translated beyond Michigan.",
+      "catalyst_note": "Michigan 2026 results, whether Michigan keeps early-calendar leverage, and whether she turns post-governor status into a future-party tour.",
+      "mention_signal": {
+        "current": {
+          "good": null,
+          "bad": null,
+          "neutral": null,
+          "unclear": null
+        },
+        "previous": {
+          "good": null,
+          "bad": null,
+          "neutral": null,
+          "unclear": null
+        },
+        "sources": [],
+        "examples": [],
+        "confidence": "pending",
+        "note": "Manual mention capture pending."
+      }
+    },
+    {
+      "tier": "Out: Not Running",
       "entity": "AOC",
-      "market_display": "1.6%",
-      "market_low": 1.55,
-      "market_high": 1.55,
+      "market_display": "0.6%",
+      "market_low": 0.6,
+      "market_high": 0.6,
       "poll_display": "13.4% (RCP avg)",
       "poll_low": 13.4,
       "poll_high": 13.4,
@@ -1182,9 +1182,9 @@
       "party": "Republican",
       "tier": "Tier 1: Succession Fight",
       "entity": "Vance",
-      "market_display": "35.0%",
-      "market_low": 35.05,
-      "market_high": 35.05,
+      "market_display": "34.1%",
+      "market_low": 34.15,
+      "market_high": 34.15,
       "poll_display": "34.0% (RCP avg)",
       "poll_low": 34.0,
       "poll_high": 34.0,
@@ -1219,25 +1219,25 @@
         "confidence": "pending",
         "note": "Manual mention capture pending."
       },
-      "trump_endorsement_chance": 52,
-      "trump_endorsement_display": "52%",
-      "trump_endorsement_note": "Default-heir case: VP, RNC finance role, and clearest loyalty/proximity argument. Main risk is Trump keeping Rubio live or refusing to crown anyone early."
+      "trump_endorsement_chance": 30,
+      "trump_endorsement_display": "30%",
+      "trump_endorsement_note": "Down from 52. Trump after the midterms: 'maybe he won't run' (Nov 4) and on 60 Minutes 'Probably. Not necessarily… maybe I'm better off not getting involved'; NYT reports he's still sore about Vance blaming the Iran war. Still the default heir, but no longer the presumptive one."
     },
     {
       "party": "Republican",
       "tier": "Tier 1: Succession Fight",
       "entity": "Rubio",
-      "market_display": "19.8%",
-      "market_low": 19.75,
-      "market_high": 19.75,
+      "market_display": "20.1%",
+      "market_low": 20.05,
+      "market_high": 20.05,
       "poll_display": "35.4% (RCP avg)",
       "poll_low": 35.4,
       "poll_high": 35.4,
       "note": "Leads the RCP average 35.4-34.0 after the midterms; markets price him ~20%, well behind Vance.",
-      "vibes_rationale": "High fluency and institutional polish; the question is whether MAGA voters read him as heir, rival, or running mate.",
+      "vibes_rationale": "Disciplined loyalist who now owns the Iran war; coherent and Trump-pleasing, but no material story on costs.",
       "vibes_dimensions": {
         "hope_story": 3,
-        "material_specificity": 4,
+        "material_specificity": 3.5,
         "authentic_longform": 3,
         "problem_clarity": 3,
         "fight_selection": 3
@@ -1264,17 +1264,17 @@
         "confidence": "pending",
         "note": "Manual mention capture pending."
       },
-      "trump_endorsement_chance": 29,
-      "trump_endorsement_display": "29%",
-      "trump_endorsement_note": "Live alternative case: administration visibility, disciplined loyalty posture, and donor/media momentum. Needs clear Trump permission because old 2016 residue and Vance-default status still matter."
+      "trump_endorsement_chance": 28,
+      "trump_endorsement_display": "28%",
+      "trump_endorsement_note": "Roughly flat (29→28) in absolute terms but much closer to Vance: Trump praises his defense of the war ('Marco is right up there', Fox, Nov 21) and House Republicans/donors are floating him. Trump is more noncommittal overall."
     },
     {
       "party": "Republican",
       "tier": "Tier 1: Succession Fight",
       "entity": "DeSantis",
-      "market_display": "15.8%",
-      "market_low": 15.85,
-      "market_high": 15.85,
+      "market_display": "13.7%",
+      "market_low": 13.65,
+      "market_high": 13.65,
       "poll_display": "10.2% (RCP avg)",
       "poll_low": 10.2,
       "poll_high": 10.2,
@@ -1309,9 +1309,9 @@
         "confidence": "pending",
         "note": "Manual mention capture pending."
       },
-      "trump_endorsement_chance": 0.5,
+      "trump_endorsement_chance": 0.3,
       "trump_endorsement_display": "<1%",
-      "trump_endorsement_note": "Near-zero endorsement case: the 2024 rivalry, Trump's personal grievance style, and DeSantis's attempt to inherit the movement without permission make a direct Trump blessing highly unlikely."
+      "trump_endorsement_note": "Trimmed from 0.5. Running openly against the Trump-era playbook: called the midterms 'close to an extinction-level event' and accused Trump of gaslighting. No sign of a thaw."
     },
     {
       "party": "Republican",
@@ -1320,9 +1320,9 @@
       "market_display": "0.9%",
       "market_low": 0.95,
       "market_high": 0.95,
-      "poll_display": "14-15%",
-      "poll_low": 14,
-      "poll_high": 15,
+      "poll_display": "7% (Rainey, Nov 8–12)",
+      "poll_low": 7,
+      "poll_high": 7,
       "note": "Name-ID heir with online-faction pull; more likely kingmaker or media force than disciplined nominee.",
       "vibes_rationale": "Authentic to the base and fluent online, but the governing story and campaign discipline are thin.",
       "vibes_dimensions": {
@@ -1354,73 +1354,28 @@
         "confidence": "pending",
         "note": "Manual mention capture pending."
       },
-      "trump_endorsement_chance": 7,
-      "trump_endorsement_display": "7%",
-      "trump_endorsement_note": "Family-name path exists and relationship evidence matters more than polling here, but a formal run still looks less likely than kingmaker/media influence. Chance rises only if he signals real appetite."
-    },
-    {
-      "party": "Republican",
-      "tier": "Tier 2: MAGA Bench",
-      "entity": "Kennedy Jr.",
-      "market_display": "0.3%",
-      "market_low": 0.35,
-      "market_high": 0.35,
-      "poll_display": "2.7% (RCP avg)",
-      "poll_low": 2.7,
-      "poll_high": 2.7,
-      "note": "Real nominee market is ~0.4%. A phantom duplicate Polymarket line quoting 49% (no bids, $15 liquidity) is excluded.",
-      "vibes_rationale": "High authenticity and heterodox appeal, but message coherence and party fit are unstable.",
-      "vibes_dimensions": {
-        "hope_story": 2,
-        "material_specificity": 2,
-        "authentic_longform": 4,
-        "problem_clarity": 2,
-        "fight_selection": 2
-      },
-      "confidence": "low",
-      "evidence_notes": "Shows up in some GOP preference lists; cross-partisan name ID.",
-      "liability_notes": "Party fit, administrative baggage, and unpredictable coalition shape.",
-      "catalyst_note": "Health/agency fights, Trump relationship, and whether anti-establishment Republicans treat him as useful pressure or actual nominee.",
-      "mention_signal": {
-        "current": {
-          "good": null,
-          "bad": null,
-          "neutral": null,
-          "unclear": null
-        },
-        "previous": {
-          "good": null,
-          "bad": null,
-          "neutral": null,
-          "unclear": null
-        },
-        "sources": [],
-        "examples": [],
-        "confidence": "pending",
-        "note": "Manual mention capture pending."
-      },
-      "trump_endorsement_chance": 2,
-      "trump_endorsement_display": "2%",
-      "trump_endorsement_note": "Useful heterodox ally, weak party-fit case. Track agency/health fights and whether Trump treats him as a movement partner rather than a GOP nominee."
+      "trump_endorsement_chance": 3,
+      "trump_endorsement_display": "3%",
+      "trump_endorsement_note": "Down from 7. Still 'ZERO interest in running in '28', and sided with Vance's war-blame post against his father's framing; a family-name tail only."
     },
     {
       "party": "Republican",
       "tier": "Tier 2: MAGA Bench",
       "entity": "Cruz",
-      "market_display": "2.9%",
-      "market_low": 2.85,
-      "market_high": 2.85,
+      "market_display": "2.6%",
+      "market_low": 2.65,
+      "market_high": 2.65,
       "poll_display": "2.8% (RCP avg)",
       "poll_low": 2.8,
       "poll_high": 2.8,
       "note": "Known Iowa-capable conservative operator; probably more ceiling than floor.",
-      "vibes_rationale": "Clear ideological combat and debate skill, but low warmth and old-brand fatigue limit expansion.",
+      "vibes_rationale": "Sharpest cost-of-living diagnosis in the GOP blame fight, but warmth is absent and the tariff critique came late and hedged.",
       "vibes_dimensions": {
         "hope_story": 1,
         "material_specificity": 3,
         "authentic_longform": 2,
-        "problem_clarity": 3,
-        "fight_selection": 4
+        "problem_clarity": 3.5,
+        "fight_selection": 3.5
       },
       "confidence": "medium",
       "evidence_notes": "2016 runner-up infrastructure memory; recurring low-single-digit polling.",
@@ -1444,54 +1399,9 @@
         "confidence": "pending",
         "note": "Manual mention capture pending."
       },
-      "trump_endorsement_chance": 2,
-      "trump_endorsement_display": "2%",
-      "trump_endorsement_note": "Known conservative operator, but low warmth and 2016 history make him a long-shot recipient unless the succession race collapses."
-    },
-    {
-      "party": "Republican",
-      "tier": "Tier 3: Outside Pressure",
-      "entity": "Haley",
-      "market_display": "0.3%",
-      "market_low": 0.35,
-      "market_high": 0.35,
-      "poll_display": "2.3% (RCP avg)",
-      "poll_low": 2.3,
-      "poll_high": 2.3,
-      "note": "Anti-chaos / old-GOP option with residual 2024 donor network; difficult path unless the Trump succession breaks badly.",
-      "vibes_rationale": "Polished and clear, but her coalition is too anti-MAGA-coded for the current primary without a major failure cascade.",
-      "vibes_dimensions": {
-        "hope_story": 2,
-        "material_specificity": 3,
-        "authentic_longform": 2,
-        "problem_clarity": 3,
-        "fight_selection": 2
-      },
-      "confidence": "medium",
-      "evidence_notes": "2024 campaign; early-state name ID; low but measurable polling.",
-      "liability_notes": "Base trust problem; hard to reenter if party treats 2024 as settled.",
-      "catalyst_note": "A Vance/Rubio collapse, donor panic, foreign-policy crisis, or early New Hampshire polls that reopen the anti-chaos lane.",
-      "mention_signal": {
-        "current": {
-          "good": null,
-          "bad": null,
-          "neutral": null,
-          "unclear": null
-        },
-        "previous": {
-          "good": null,
-          "bad": null,
-          "neutral": null,
-          "unclear": null
-        },
-        "sources": [],
-        "examples": [],
-        "confidence": "pending",
-        "note": "Manual mention capture pending."
-      },
-      "trump_endorsement_chance": 0.5,
-      "trump_endorsement_display": "<1%",
-      "trump_endorsement_note": "Residual 2024 opposition lane and base-trust problem make a Trump endorsement close to zero without a major party shock."
+      "trump_endorsement_chance": 1.5,
+      "trump_endorsement_display": "1.5%",
+      "trump_endorsement_note": "Down from 2. Publicly blamed tariffs and the Iran war for the wipeout (Nov 4), the kind of disloyalty Trump punishes; no Trump praise since."
     },
     {
       "party": "Republican",
@@ -1504,13 +1414,13 @@
       "poll_low": 2,
       "poll_high": 3,
       "note": "Media-native insurgent who can pressure the discourse even if the nomination path is narrow.",
-      "vibes_rationale": "Very high long-form energy and ideological specificity; also high performative-combat risk.",
+      "vibes_rationale": "Fluent long-form performer whose only electoral test ended in a lopsided home-state loss built around a personal attack ad.",
       "vibes_dimensions": {
         "hope_story": 2,
         "material_specificity": 3,
         "authentic_longform": 4,
         "problem_clarity": 3,
-        "fight_selection": 4
+        "fight_selection": 3
       },
       "confidence": "medium",
       "evidence_notes": "2024 debate/media profile; recurring low-single-digit polling.",
@@ -1534,54 +1444,9 @@
         "confidence": "pending",
         "note": "Manual mention capture pending."
       },
-      "trump_endorsement_chance": 4,
-      "trump_endorsement_display": "4%",
-      "trump_endorsement_note": "Loyal media-native pressure candidate. More plausible as surrogate or attack dog unless Trump wants a disruptive non-Vance/non-Rubio option."
-    },
-    {
-      "party": "Republican",
-      "tier": "Tier 3: Outside Pressure",
-      "entity": "Tucker Carlson",
-      "market_display": "3.1%",
-      "market_low": 3.15,
-      "market_high": 3.15,
-      "poll_display": "3.0% (RCP avg)",
-      "poll_low": 3.0,
-      "poll_high": 3.0,
-      "note": "Market-visible media figure and factional pressure point; has publicly denied interest, so this is mostly tail-risk tracking.",
-      "vibes_rationale": "Dominant long-form media presence and anti-establishment clarity, but candidate discipline and actual appetite are unproven.",
-      "vibes_dimensions": {
-        "hope_story": 2,
-        "material_specificity": 2,
-        "authentic_longform": 4,
-        "problem_clarity": 4,
-        "fight_selection": 4
-      },
-      "confidence": "low",
-      "evidence_notes": "Market pages keep him in the mix despite denial; low polling when listed.",
-      "liability_notes": "No campaign structure, explicit non-run signals, and hard ceiling with institutional Republicans.",
-      "catalyst_note": "Run/pass restatements, feud with administration figures, and whether markets keep pricing media influence as candidacy risk.",
-      "mention_signal": {
-        "current": {
-          "good": null,
-          "bad": null,
-          "neutral": null,
-          "unclear": null
-        },
-        "previous": {
-          "good": null,
-          "bad": null,
-          "neutral": null,
-          "unclear": null
-        },
-        "sources": [],
-        "examples": [],
-        "confidence": "pending",
-        "note": "Manual mention capture pending."
-      },
       "trump_endorsement_chance": 1,
       "trump_endorsement_display": "1%",
-      "trump_endorsement_note": "Factional media influence is real; formal candidate appetite and Trump permission are both thin."
+      "trump_endorsement_note": "Down from 4. Trump endorsed him for governor and watched him lose Ohio by ~8; Trump doesn't reward losers he backed, and he's now a damaged Vance ally."
     },
     {
       "party": "Republican",
@@ -1602,7 +1467,7 @@
       "catalyst_note": "Whether he files in early 2027 and whether Rand Paul runs too (splitting the Kentucky libertarian lane).",
       "trump_endorsement_chance": 0,
       "trump_endorsement_display": "0%",
-      "trump_endorsement_note": "Trump backed the challenger who beat him; there's no plausible endorsement path.",
+      "trump_endorsement_note": "Unchanged. Trump backed the challenger who beat him; Massie is pushing impeachment articles against Trump's defense secretary.",
       "mention_signal": {
         "current": {
           "good": null,
@@ -1621,20 +1486,20 @@
         "confidence": "pending",
         "note": "Manual mention capture pending."
       },
-      "market_display": "2.1%",
-      "market_low": 2.15,
-      "market_high": 2.15,
-      "poll_display": "unknown",
-      "poll_low": null,
-      "poll_high": null
+      "market_display": "2.5%",
+      "market_low": 2.55,
+      "market_high": 2.55,
+      "poll_display": "7% (Emerson open-ended, Nov 14–16)",
+      "poll_low": 7,
+      "poll_high": 7
     },
     {
       "party": "Republican",
       "tier": "Tier 4: Governors & Wild Cards",
       "entity": "Youngkin",
       "market_display": "1.6%",
-      "market_low": 1.6,
-      "market_high": 1.6,
+      "market_low": 1.55,
+      "market_high": 1.55,
       "poll_display": "1.0% (RCP avg)",
       "poll_low": 1.0,
       "poll_high": 1.0,
@@ -1671,7 +1536,142 @@
       },
       "trump_endorsement_chance": 1,
       "trump_endorsement_display": "1%",
-      "trump_endorsement_note": "Governor/electability lane needs a party mood shift and explicit Trump tolerance; currently more donor fantasy than succession favorite."
+      "trump_endorsement_note": "Unchanged. Donor interest only ('taking calls from donors', AP Dec 6); no Trump comment since the midterms."
+    },
+    {
+      "party": "Republican",
+      "tier": "Out: Not Running",
+      "entity": "Kennedy Jr.",
+      "market_display": "0.3%",
+      "market_low": 0.35,
+      "market_high": 0.35,
+      "poll_display": "2.7% (RCP avg)",
+      "poll_low": 2.7,
+      "poll_high": 2.7,
+      "note": "Ruled out 2028 in a Fox interview (Dec 5, 2026) and earlier on X: 'my loyalty is to President Trump.' Allied PACs keep organizing. The real nominee market is ~0.3%; an empty duplicate Polymarket line is excluded.",
+      "vibes_rationale": "Out for 2028 (Dec 5). Authentic and media-fluent with one concrete food deliverable, but the vaccine fight went badly wrong (measles elimination lost).",
+      "vibes_dimensions": {
+        "hope_story": 2,
+        "material_specificity": 2.5,
+        "authentic_longform": 4,
+        "problem_clarity": 2,
+        "fight_selection": 1.5
+      },
+      "confidence": "low",
+      "evidence_notes": "Shows up in some GOP preference lists; cross-partisan name ID.",
+      "liability_notes": "Party fit, administrative baggage, and unpredictable coalition shape.",
+      "catalyst_note": "Health/agency fights, Trump relationship, and whether anti-establishment Republicans treat him as useful pressure or actual nominee.",
+      "mention_signal": {
+        "current": {
+          "good": null,
+          "bad": null,
+          "neutral": null,
+          "unclear": null
+        },
+        "previous": {
+          "good": null,
+          "bad": null,
+          "neutral": null,
+          "unclear": null
+        },
+        "sources": [],
+        "examples": [],
+        "confidence": "pending",
+        "note": "Manual mention capture pending."
+      },
+      "trump_endorsement_chance": 0.5,
+      "trump_endorsement_display": "<1%",
+      "trump_endorsement_note": "Down from 2. Ruled out a 2028 run (Fox, Dec 5); relationship with Trump intact, but a movement partner rather than a successor."
+    },
+    {
+      "party": "Republican",
+      "tier": "Out: Not Running",
+      "entity": "Haley",
+      "market_display": "0.3%",
+      "market_low": 0.35,
+      "market_high": 0.35,
+      "poll_display": "2.3% (RCP avg)",
+      "poll_low": 2.3,
+      "poll_high": 2.3,
+      "note": "Ruled out 2028 again on Meet the Press (Nov 29, 2026): 'Well, I'm not running.' Kept as the old-GOP/anti-chaos reference.",
+      "vibes_rationale": "Polished and clear, but her coalition is too anti-MAGA-coded for the current primary without a major failure cascade.",
+      "vibes_dimensions": {
+        "hope_story": 2,
+        "material_specificity": 3,
+        "authentic_longform": 2,
+        "problem_clarity": 3,
+        "fight_selection": 2
+      },
+      "confidence": "medium",
+      "evidence_notes": "2024 campaign; early-state name ID; low but measurable polling.",
+      "liability_notes": "Base trust problem; hard to reenter if party treats 2024 as settled.",
+      "catalyst_note": "A Vance/Rubio collapse, donor panic, foreign-policy crisis, or early New Hampshire polls that reopen the anti-chaos lane.",
+      "mention_signal": {
+        "current": {
+          "good": null,
+          "bad": null,
+          "neutral": null,
+          "unclear": null
+        },
+        "previous": {
+          "good": null,
+          "bad": null,
+          "neutral": null,
+          "unclear": null
+        },
+        "sources": [],
+        "examples": [],
+        "confidence": "pending",
+        "note": "Manual mention capture pending."
+      },
+      "trump_endorsement_chance": 0.2,
+      "trump_endorsement_display": "<1%",
+      "trump_endorsement_note": "Down from 0.5. Ruled out 2028 on Meet the Press (Nov 29) and criticized Trump's Iran negotiations as a 'waste of time'."
+    },
+    {
+      "party": "Republican",
+      "tier": "Out: Left GOP",
+      "entity": "Tucker Carlson",
+      "market_display": "3.2%",
+      "market_low": 3.25,
+      "market_high": 3.25,
+      "poll_display": "3.0% (RCP avg)",
+      "poll_low": 3.0,
+      "poll_high": 3.0,
+      "note": "Left the Republican Party June 18, 2026 over the Iran war and says he's helping build a third party, so a GOP primary run is off the table; a third-party bid would not show up here.",
+      "vibes_rationale": "Dominant long-form media presence and anti-establishment clarity, but candidate discipline and actual appetite are unproven.",
+      "vibes_dimensions": {
+        "hope_story": 2,
+        "material_specificity": 2,
+        "authentic_longform": 4,
+        "problem_clarity": 4,
+        "fight_selection": 4
+      },
+      "confidence": "low",
+      "evidence_notes": "Market pages keep him in the mix despite denial; low polling when listed.",
+      "liability_notes": "No campaign structure, explicit non-run signals, and hard ceiling with institutional Republicans.",
+      "catalyst_note": "Run/pass restatements, feud with administration figures, and whether markets keep pricing media influence as candidacy risk.",
+      "mention_signal": {
+        "current": {
+          "good": null,
+          "bad": null,
+          "neutral": null,
+          "unclear": null
+        },
+        "previous": {
+          "good": null,
+          "bad": null,
+          "neutral": null,
+          "unclear": null
+        },
+        "sources": [],
+        "examples": [],
+        "confidence": "pending",
+        "note": "Manual mention capture pending."
+      },
+      "trump_endorsement_chance": 0,
+      "trump_endorsement_display": "0%",
+      "trump_endorsement_note": "Down from 1. Left the GOP June 18 and is building a third party; Trump: 'Tucker has lost his way… he's not MAGA'."
     }
   ],
   "vibes_check": {
@@ -2393,6 +2393,427 @@
       "why": "Fight selection 3→4: broke with the White House on the eve of the midterms, calling the Iran war a ‘big, big drag’ and saying Republicans who deny the gas-price hit are ‘gaslighting’ voters, and the results bore him out. Long-form 2→3: made the break candidly in an extended Stephen A. Smith SiriusXM conversation, not a scripted statement.",
       "sources": [
         "https://www.actionnetwork.com/politics/ron-desantis-2028-republican-nomination-odds",
+        "https://www.cnbc.com/2026/11/10/trump-vance-rubio-republican-desantis-midterms.html"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "party": "Democratic",
+      "entity": "El-Sayed",
+      "from": {
+        "hope_story": 3,
+        "material_specificity": 4,
+        "authentic_longform": 4,
+        "problem_clarity": 4,
+        "fight_selection": 3
+      },
+      "to": {
+        "hope_story": 3.5,
+        "material_specificity": 4,
+        "authentic_longform": 4,
+        "problem_clarity": 4,
+        "fight_selection": 3.5
+      },
+      "why": "Hope story 3→3.5: He won the open Michigan seat 52.5-45.5 on an explicitly progressive platform after Trump and Republicans tried to tie him to terrorism. His victory line was forward-looking (\"we did what they said couldn't be done... Now the real work begins\"). After the election he moved to an optimistic national pitch: offering Trump a 'TrumpCare for All' version of Medicare for All on Meet the Press (Nov 22), and saying in a Nov 13 interview that he wants to build momentum toward 2028. This partly tests the national hope story the old rationale called untested. Fight selection 3→3.5: He beat Rep. Haley Stevens in the August primary despite nearly $30M of AIPAC spending against him, then beat Mike Rogers after Stevens endorsed Rogers and Trump-aligned attacks. Afterward he recruited Van Hollen to challenge Schumer for leader (per The Daily). These are institutional fights he picked and won. Held at 3.5 rather than 4 because the TrumpCare overture is a co-optation bet, not a fight, and could read as soft.",
+      "sources": [
+        "https://www.theguardian.com/us-news/2026/nov/22/abdul-el-sayed-trump-care-health-proposal-name",
+        "https://qz.com/el-sayed-won-michigan-senate-race-rogers-110926"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "party": "Democratic",
+      "entity": "Cuban",
+      "from": {
+        "hope_story": 2,
+        "material_specificity": 3,
+        "authentic_longform": 4,
+        "problem_clarity": 3,
+        "fight_selection": 3
+      },
+      "to": {
+        "hope_story": 2,
+        "material_specificity": 3,
+        "authentic_longform": 4,
+        "problem_clarity": 3,
+        "fight_selection": 2.5
+      },
+      "why": "Fight selection 3→2.5: On the Pivot podcast with Kara Swisher (Aug 21, 2026) he said that if he ran, he'd run as a Republican: 'I can't win as a Democrat.' He framed this as a fight with the Democratic Party's socialist wing, and said the competitive side 'likes that part, but doesn't like the governing part at all.' That is a fight aimed at the would-be party's own voters, not at a system, and he signals no follow-through.",
+      "sources": [
+        "https://www.youtube.com/watch?v=4Scbz7okkc4"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "party": "Democratic",
+      "entity": "Emanuel",
+      "from": {
+        "hope_story": 1,
+        "material_specificity": 2,
+        "authentic_longform": 2,
+        "problem_clarity": 2,
+        "fight_selection": 2
+      },
+      "to": {
+        "hope_story": 1,
+        "material_specificity": 2.5,
+        "authentic_longform": 2,
+        "problem_clarity": 2.5,
+        "fight_selection": 2
+      },
+      "why": "Material specificity 2→2.5: At a New England Council event in Boston (Dec 8) he laid out a concrete 2027 roadmap: a $20 minimum wage by 2030, repeal of the Canadian tariffs, a comprehensive ethics and lobbying reform package, and prediction-market regulation. He also endorsed the bipartisan Dignity Act (H.R. 4393) on immigration. This is more concrete than the earlier generic 'affordability' framing. Problem clarity 2→2.5: In the same Boston talk: 'The Republicans lost in November. We didn't win... What we do in 2027 will determine whether we have won.' On swing voters: 'We're renting them. Our job in the next year is making them permanent residents.' He named corruption the 'number one issue' for voters in both parties. The lines are memorable, but half of the framing is about party strategy rather than voters' lives, so a half point only.",
+      "sources": [
+        "https://www.yahoo.com/news/politics/articles/emanuel-outlines-plan-dems-swing-162637984.html",
+        "https://www.statehousenews.com/news/federal_local/emanuel-outlines-plan-for-dems-to-make-swing-voters-permanent-residents/article_252848f5-e25a-473d-ab8f-fe03865b1b5b.html"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "party": "Democratic",
+      "entity": "Stephen A. Smith",
+      "from": {
+        "hope_story": 2,
+        "material_specificity": 1,
+        "authentic_longform": 4,
+        "problem_clarity": 2,
+        "fight_selection": 4
+      },
+      "to": {
+        "hope_story": 2,
+        "material_specificity": 1,
+        "authentic_longform": 4,
+        "problem_clarity": 2,
+        "fight_selection": 3.5
+      },
+      "why": "Fight selection 4→3.5: In a roughly 40-minute Nov 12, 2026 White House sit-down for his YouTube show, Trump read a prepared list of accomplishments for Black Americans for about 5 minutes, and Smith let the false and misleading claims pass without real-time pushback. He defended that choice on Nov 18 and posted a fact-check video afterward that reached a far smaller audience. He told NPR (Dec 10) he was 'stuck.' He also took himself out of the arena: POLITICO (Sept 3) said 'not running for president in 2028', and NPR (Dec 10) said never, citing FCC equal-time rules and money. Partly offsetting: in June 2026 he criticized Trump's economy and Middle East policy and drew Trump's 'arrogant fool' attack.",
+      "sources": [
+        "https://www.npr.org/2026/12/10/nx-s1-5950391/stephen-a-smith-politics-sports-president-trump"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "party": "Democratic",
+      "entity": "Newsom",
+      "from": {
+        "hope_story": 2,
+        "material_specificity": 3,
+        "authentic_longform": 1,
+        "problem_clarity": 2,
+        "fight_selection": 2
+      },
+      "to": {
+        "hope_story": 2,
+        "material_specificity": 3,
+        "authentic_longform": 1.5,
+        "problem_clarity": 2,
+        "fight_selection": 2
+      },
+      "why": "Long-form authenticity 1→1.5: Sustained unscripted exposure in window with no reported blow-ups: long-form PBS NewsHour 'Settle In' interview on his podcast strategy (Sep 10); notably candid CNN answer that he wouldn't run if Harris does ('Mutual assured destruction... I wouldn't do that to people'), conceding the opposing case is 'objectively true' (Sep 14); election-night interview with YouTuber Adam Mockler (Nov 3). Partial evidence only: these are friendly or neutral venues, and the polish critique still stands, so +0.5 rather than +1.",
+      "sources": [
+        "https://www.nbcnews.com/politics/2028-election/gavin-newsom-says-wont-run-2028-kamala-harris-rcna597825"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "party": "Democratic",
+      "entity": "Shapiro",
+      "from": {
+        "hope_story": 3,
+        "material_specificity": 3,
+        "authentic_longform": 2,
+        "problem_clarity": 3,
+        "fight_selection": 3
+      },
+      "to": {
+        "hope_story": 3,
+        "material_specificity": 3.5,
+        "authentic_longform": 2,
+        "problem_clarity": 3,
+        "fight_selection": 3
+      },
+      "why": "Material specificity 3→3.5: Reelection campaign ran on concrete pocketbook items: capped what Pennsylvania consumers pay for power through 2029 amid the data-center boom, asked utility regulators to make data centers pay their own power costs (Oct 16), and pushed a $15 minimum wage and long-term transit funding. Second term won 60-38 over Trump-endorsed Garrity, with the state Senate flipped. Half-point only, because the data-center stance is a reversal of his own early boosterism (NBC, Sep 22).",
+      "sources": [
+        "https://www.inquirer.com/politics/pennsylvania/josh-shapiro-data-center-support-election-20260811.html"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "party": "Democratic",
+      "entity": "Moore",
+      "from": {
+        "hope_story": 4,
+        "material_specificity": 3,
+        "authentic_longform": 3,
+        "problem_clarity": 3,
+        "fight_selection": 3
+      },
+      "to": {
+        "hope_story": 4,
+        "material_specificity": 3,
+        "authentic_longform": 2.5,
+        "problem_clarity": 3,
+        "fight_selection": 3
+      },
+      "why": "Long-form authenticity 3→2.5: In the Oct 6 gubernatorial debate against Dan Cox, Moore refused to commit to serving a full second term, despite telling Meet the Press in Sept 2025 'I'll be serving a full term' and 'I'm not running for president'. Daily Record coverage: the candidates 'trade barbs but deflect questions'. A Baltimore Sun staff commentary (Oct 7) called his answers 'canned and stilted' and said he looked 'flustered'. Caveat: the Sun's opinion side now leans right, so this is a half-point move, not a full one. Since winning reelection he has said he is 'still sorting it out' on 2028 (Nov 15–19).",
+      "sources": [
+        "https://www.baltimoresun.com/2026/10/07/wes-moore-debate-spotlight/"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "party": "Democratic",
+      "entity": "Beshear",
+      "from": {
+        "hope_story": 4,
+        "material_specificity": 4,
+        "authentic_longform": 3,
+        "problem_clarity": 4,
+        "fight_selection": 3
+      },
+      "to": {
+        "hope_story": 4,
+        "material_specificity": 4,
+        "authentic_longform": 3.5,
+        "problem_clarity": 4,
+        "fight_selection": 3
+      },
+      "why": "Long-form authenticity 3→3.5: A heavy long-form run around his September book, Go and Do Likewise: How We Heal a Broken Country. Appearances included USA Today's The Excerpt (Sep 22), WVXU (Sep 23), Sophia Bush's Work in Progress podcast (Sep 23) and NPR Morning Edition (Sep 28), plus his own weekly podcast and Substack live conversations with sold-out 700+ audiences on faith and red-state politics. No reported stumbles. Half-point only, because the venues were friendly rather than hostile.",
+      "sources": [
+        "https://www.npr.org/2026/09/28/nx-s1-5718153/kentucky-gov-andy-beshear-discusses-his-new-book-go-and-do-likewise"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "party": "Democratic",
+      "entity": "Gallego",
+      "from": {
+        "hope_story": 4,
+        "material_specificity": 3,
+        "authentic_longform": 3,
+        "problem_clarity": 3,
+        "fight_selection": 4
+      },
+      "to": {
+        "hope_story": 3.5,
+        "material_specificity": 3.5,
+        "authentic_longform": 3,
+        "problem_clarity": 3,
+        "fight_selection": 4
+      },
+      "why": "Material specificity 3→3.5: Rolled out a detailed 32-page national economic plan, 'Saving the Middle Class and Restoring the American Dream', built on five pillars (wages and benefits, blue-collar jobs, AI-era worker trust, entrepreneurship outside superstar cities, faster job placement). Concrete items include an FDR-style public-service jobs program funded by data-center taxes and an AI-revenue excise tax, a 'robot tax', human review of AI hiring and firing decisions, and letting individuals charge tech firms for their data. He grounded it in a personal example (his son's Little League lacks coaches). Hope story 4→3.5: Months of personal-judgment scandal put a dent in the up-from-the-bootstraps Marine story: fallout from the Swalwell scandal, rescinding his early endorsement of Graham Platner (July 6), a POLITICO story on using campaign funds for childcare and luxury trips that prompted a DOJ investigation, and an NY Post story on his past dating life. He cut back presidential-style travel in July and August, and a July KTAR interview was so consumed by scandal he compared it to a 'body cavity search.' He was back on the trail by September and a Senate Ethics probe cleared him, so this is a half-point drop, not a full point.",
+      "sources": [
+        "https://www.nbcnews.com/politics/2028-election/sen-ruben-gallego-economic-plan-weighs-2028-presidential-run-democrat-rcna601732",
+        "https://www.yahoo.com/news/politics/articles/ruben-gallego-still-viable-president-180909353.html"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "party": "Democratic",
+      "entity": "Kelly",
+      "from": {
+        "hope_story": 3,
+        "material_specificity": 3,
+        "authentic_longform": 2,
+        "problem_clarity": 3,
+        "fight_selection": 2
+      },
+      "to": {
+        "hope_story": 3,
+        "material_specificity": 3,
+        "authentic_longform": 2,
+        "problem_clarity": 3,
+        "fight_selection": 2.5
+      },
+      "why": "Fight selection 2→2.5: Through the fall he barnstormed battleground states for Democrats (The Hill, Oct 20), attacking the Iran war and cost of living ('$4.50 a gallon... people can't afford groceries and rent'). He kept pressing his lawsuit against Hegseth over the 'illegal orders' censure and retirement-grade demotion: the injunction was still in force and the D.C. Circuit case still active into December (Law360, Dec 5), with Kelly vowing he 'will not back down.' Most of the Hegseth fight (the Nov 2025 video, the Jan 2026 suit, the Feb 12 injunction, the May 7 oral argument) predates this window. So only a half-point for sustaining it and adding the Iran/cost fight. Arguably the May baseline underweighted this fight.",
+      "sources": [
+        "https://thehill.com/homenews/senate/6159329-mark-kelly-potential-democratic-presidential-candidate/"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "party": "Democratic",
+      "entity": "Whitmer",
+      "from": {
+        "hope_story": 3,
+        "material_specificity": 3,
+        "authentic_longform": 3,
+        "problem_clarity": 4,
+        "fight_selection": 4
+      },
+      "to": {
+        "hope_story": 3,
+        "material_specificity": 3,
+        "authentic_longform": 2.5,
+        "problem_clarity": 4,
+        "fight_selection": 3.5
+      },
+      "why": "Fight selection 4→3.5: In the AP interview where she ruled out 2028, she presented her cooperation with Trump (White House visits for disaster aid and Selfridge Air National Guard base funding, a post-2024 letter offering to work with him) as a success model. She said newly elected Democrats (El-Sayed, Talarico, Benson) may have 'saw the success that we had' working with the administration. That deliberately softens her fight-picking brand. Long-form authenticity 3→2.5: At the Mackinac Policy Conference, in a live on-stage interview, she said plainly she won't run for president in 2028. Hours later she walked it back to 'nothing to announce', which made a candid unscripted moment look staff-managed. (She then re-ruled it out on Oct 25 and Dec 10.)",
+      "sources": [
+        "https://apnews.com/article/gretchen-whitmer-2028-trump-democrats-michigan-b9d0fbf16190784897455ade1e518211",
+        "https://www.politico.com/news/2026/05/28/gretchen-whitmer-2028-president-00940998"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "party": "Democratic",
+      "entity": "Slotkin",
+      "from": {
+        "hope_story": 3,
+        "material_specificity": 3,
+        "authentic_longform": 3,
+        "problem_clarity": 3,
+        "fight_selection": 3
+      },
+      "to": {
+        "hope_story": 3,
+        "material_specificity": 3.5,
+        "authentic_longform": 3,
+        "problem_clarity": 3,
+        "fight_selection": 3.5
+      },
+      "why": "Material specificity 3→3.5: Rolled out a formal AI plan: an AI safety governance and oversight structure, an AI Bill of Rights, corporate and government duties to keep humans in control, and a proposed bicameral Joint Select Committee on AI modeled on the 1946 atomic-energy committee. This came after her Nov 13 'What's Next' speech in Denver, which called for action on health care, drug prices and housing. Fight selection 3→3.5: In a live Vox 'America, Actually' recording with Astead Herndon at UChicago's Institute of Politics, she framed the party divide as 'fight versus flight', called herself 'Team Fight', and laid out an accountability agenda of signature corruption cases plus Trump-proofing reforms if Democrats won Congress. She took the same framing on the trail for progressive Abdul El-Sayed. One clip drew right-wing 'intimidation' attacks, but the fight is aimed at the administration, not voters.",
+      "sources": [
+        "https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability",
+        "https://www.yahoo.com/news/politics/articles/democrat-accountability-plan-trump-fuming-173000446.html"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "party": "Democratic",
+      "entity": "Polis",
+      "from": {
+        "hope_story": 3,
+        "material_specificity": 3,
+        "authentic_longform": 4,
+        "problem_clarity": 3,
+        "fight_selection": 3
+      },
+      "to": {
+        "hope_story": 3,
+        "material_specificity": 3,
+        "authentic_longform": 4,
+        "problem_clarity": 3,
+        "fight_selection": 2
+      },
+      "why": "Fight selection 3→2: Commuted the 9-year sentence of election-denier ex-clerk Tina Peters, effective June 1, after months of Trump pressure that included Trump attacks and federal funding threats over Peters. He overrode two unanimous denials by his own clemency advisory board and fired board members on July 2 for alleged confidentiality breaches. A Colorado Sun investigation (Dec 6–7) found he bypassed his own process to free her early. Commuting the sentence of an election-denial icon under presidential pressure is the opposite of seeing a fight through against abusers, hence a full-point drop.",
+      "sources": [
+        "https://coloradosun.com/2026/12/07/tina-peters-jared-polis-clemency-investigation-key-takeaways/"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "party": "Democratic",
+      "entity": "Schatz",
+      "from": {
+        "hope_story": 2,
+        "material_specificity": 3,
+        "authentic_longform": 2,
+        "problem_clarity": 3,
+        "fight_selection": 2
+      },
+      "to": {
+        "hope_story": 2,
+        "material_specificity": 3,
+        "authentic_longform": 2,
+        "problem_clarity": 3.5,
+        "fight_selection": 2
+      },
+      "why": "Problem clarity 3→3.5: In a Hawai'i Public Radio interview he named the midterm mandate plainly: 'The first is costs, and the second is corruption... when it is flat out corruption that actually jacks up your prices, then you are legitimately furious.' He tied it to concrete asks: end the war, and reverse the Medicaid and SNAP cuts and restore the ACA subsidies. It's a memorable fusion of the two problems.",
+      "sources": [
+        "https://www.hawaiipublicradio.org/the-conversation/2026-11-16/sen-schatz-shares-his-ambitions-for-the-next-democrat-led-congress"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "party": "Republican",
+      "entity": "Rubio",
+      "from": {
+        "hope_story": 3,
+        "material_specificity": 4,
+        "authentic_longform": 3,
+        "problem_clarity": 3,
+        "fight_selection": 3
+      },
+      "to": {
+        "hope_story": 3,
+        "material_specificity": 3.5,
+        "authentic_longform": 3,
+        "problem_clarity": 3,
+        "fight_selection": 3
+      },
+      "why": "Material specificity 4→3.5: In the post-midterm blame fight, Rubio's whole public message was security framing: Trump 'identified a very real threat... doing it isn't necessarily popular, but necessary.' He offered nothing on gas, groceries or costs, while 49% of House voters cited cost of living (CNBC Voter Poll). In the May NBC interview, asked why Americans keep paying more, he answered 'It's only been weeks.' His national output now is foreign policy (Cuba, Venezuela, NATO) with no cost-of-living specifics, so the 4 rested on his older Senate family-policy record. Moderate-confidence half-point trim.",
+      "sources": [
+        "https://apnews.com/article/iran-war-rubio-vance-trump-midterm-election-f7b507b55634985d6013d36265b3fbc0"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "party": "Republican",
+      "entity": "Kennedy Jr.",
+      "from": {
+        "hope_story": 2,
+        "material_specificity": 2,
+        "authentic_longform": 4,
+        "problem_clarity": 2,
+        "fight_selection": 2
+      },
+      "to": {
+        "hope_story": 2,
+        "material_specificity": 2.5,
+        "authentic_longform": 4,
+        "problem_clarity": 2,
+        "fight_selection": 1.5
+      },
+      "why": "Fight selection 2→1.5: His signature fight, vaccines, went badly wrong. The US lost measles elimination status in November 2026, and GOP HELP chair Bill Cassidy said on Face the Nation: 'If I were president, I would choose someone else because there needs to be accountability for higher healthcare costs, more measles deaths, losing elimination status and no progress on processed foods.' Kennedy's post-midterm response was to boast that 'the Senate no longer has any leverage over me' (MAHA Action event, Nov 9). Material specificity 2→2.5: He announced proposed school-lunch standards and a push to legally define ultra-processed foods, which is a concrete, feelable deliverable on his food agenda (Fox interview). Half point only, because Cassidy says the processed-food agenda has otherwise produced 'no progress.'",
+      "sources": [
+        "https://x.com/FaceTheNation/status/2122012915284783216",
+        "https://www.foxnews.com/media/rfk-jr-announces-plans-update-school-lunch-standards-says-new-rules-revolutionize-how-kids-eat"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "party": "Republican",
+      "entity": "Cruz",
+      "from": {
+        "hope_story": 1,
+        "material_specificity": 3,
+        "authentic_longform": 2,
+        "problem_clarity": 3,
+        "fight_selection": 4
+      },
+      "to": {
+        "hope_story": 1,
+        "material_specificity": 3,
+        "authentic_longform": 2,
+        "problem_clarity": 3.5,
+        "fight_selection": 3.5
+      },
+      "why": "Problem clarity 3→3.5: On his Verdict podcast the day after the election he named the problem in plain, memorable terms: 'Food is too high, gas is too high, diesel is too high, insurance is too high, life is too high... Too many Republican politicians seem like they didn't understand or they didn't care.' He also called it a 'Watergate-level repudiation' and blamed tariffs and the Iran war dragging on 'too long' (NBC/AP/USA Today). That's the clearest cost-of-living diagnosis in the GOP field. Fight selection 4→3.5: He chose the right post-election target, Trump's tariffs, but he hasn't seen it through: CNN notes he 'has repeatedly backed Trump's tariff agenda in Congress,' and HuffPost counted only about 40 of roughly 2,000 words in his post-mortem as criticism of Trump. That's a late, hedged fight rather than a sustained one.",
+      "sources": [
+        "https://www.yahoo.com/news/politics/articles/watergate-level-repudiation-ted-cruz-032137079.html",
+        "https://www.cnn.com/2026/11/13/economy/trumps-tariffs-new-threat"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "party": "Republican",
+      "entity": "Ramaswamy",
+      "from": {
+        "hope_story": 2,
+        "material_specificity": 3,
+        "authentic_longform": 4,
+        "problem_clarity": 3,
+        "fight_selection": 4
+      },
+      "to": {
+        "hope_story": 2,
+        "material_specificity": 3,
+        "authentic_longform": 4,
+        "problem_clarity": 3,
+        "fight_selection": 3
+      },
+      "why": "Fight selection 4→3: Strong evidence for a full point. He lost the Ohio governor race to Democrat Amy Acton by about 8 points, the first GOP loss for that office in 20 years (Slate). The campaign's defining fight was a widely panned ad featuring Acton's estranged mother, which Vance defended (CNBC, Oct 22 and Nov 10). Daily Mail and others say the ad 'torpedoed' the campaign. Going after the opponent's family is the wrong fight under the rubric, and it ended in a loss.",
+      "sources": [
         "https://www.cnbc.com/2026/11/10/trump-vance-rubio-republican-desantis-midterms.html"
       ]
     }

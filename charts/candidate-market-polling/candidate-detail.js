@@ -158,7 +158,7 @@ function historyRows(history, candidateName, profile) {
     return `<em class="${d > 0 ? "up" : d < 0 ? "down" : ""}">${d > 0 ? "+" : d < 0 ? "−" : "±"}${Math.abs(d).toFixed(1)}</em>`;
   };
   return `
-    <div class="hist-legend"><span><i class="market"></i>Market</span><span><i class="poll"></i>Poll</span></div>
+    <div class="hist-legend"><span><i class="market"></i>Market</span><span><i class="poll"></i>Poll</span><span><i class="vibes"></i>Vibes</span></div>
     ${rows.map((row, i) => {
       const prev = rows[i - 1];
       return `
@@ -167,10 +167,27 @@ function historyRows(history, candidateName, profile) {
           <div class="hist-bars">
             <div class="hist-line"><div class="track"><i class="fill market" style="--w:${width(row.market_midpoint)}"></i></div><strong>${fmt(row.market_midpoint)}</strong>${delta(row.market_midpoint, prev?.market_midpoint)}</div>
             <div class="hist-line"><div class="track"><i class="fill poll ${row.poll_midpoint == null ? "unknown" : ""}" style="--w:${width(row.poll_midpoint)}"></i></div><strong>${fmt(row.poll_midpoint)}</strong>${delta(row.poll_midpoint, prev?.poll_midpoint)}</div>
+            <div class="hist-line"><div class="track"><i class="fill vibes" style="--w:${row.vibes_score == null ? "0%" : `${row.vibes_score / 4 * 100}%`}"></i></div><strong>${row.vibes_score == null ? "–" : `${row.vibes_score.toFixed(1)}/4`}</strong>${row.vibes_score != null && prev?.vibes_score != null ? delta(row.vibes_score, prev.vibes_score) : ""}</div>
           </div>
         </div>`;
     }).join("")}
   `;
+}
+
+function rescoreLog(snapshot, row) {
+  const names = { hope_story: "Hope", material_specificity: "Material", authentic_longform: "Longform", problem_clarity: "Problem", fight_selection: "Fights" };
+  const items = (snapshot.vibes_changes || []).filter(item => item.entity === row.entity && (item.party || "Democratic") === (row.party || "Democratic"));
+  if (!items.length) return `<p class="empty rescore-empty">Vibes ingredients unchanged since they were first scored.</p>`;
+  return `
+    <div class="rescore-log">
+      <span class="section-kicker">Vibes re-scores</span>
+      ${items.slice().reverse().map(item => {
+        const moved = Object.keys(names).filter(key => item.from?.[key] !== item.to?.[key])
+          .map(key => `<span class="rescore-chip">${names[key]} ${item.from[key]} → ${item.to[key]}</span>`).join("");
+        const links = (item.sources || []).map((url, i) => `<a href="${escapeHtml(url)}" rel="noopener" target="_blank">source ${i + 1}</a>`).join(" · ");
+        return `<div class="rescore-item"><b>${escapeHtml(new Date(item.date + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }))}</b>${moved}<p>${escapeHtml(item.why)}</p>${links ? `<p class="rescore-src">${links}</p>` : ""}</div>`;
+      }).join("")}
+    </div>`;
 }
 
 function candidateImpactFor(snapshot, candidateName) {
@@ -276,8 +293,9 @@ function render(snapshot, history) {
 
         <section class="panel">
           <span class="section-kicker">Across captures</span>
-          <h2>Market &amp; Poll History</h2>
+          <h2>Market, Poll &amp; Vibes</h2>
           <div class="timeline">${historyRows(history, row.entity, profile)}</div>
+          ${rescoreLog(snapshot, row)}
         </section>
 
         <aside class="panel">
